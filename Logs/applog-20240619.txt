@@ -1,0 +1,408 @@
+2024-06-19 00:55:34.969 +05:30 [DBG] Registered model binder providers, in the following order: ["Microsoft.AspNetCore.Mvc.ModelBinding.Binders.BinderTypeModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.ServicesModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.BodyModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.HeaderModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.FloatingPointTypeModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.EnumTypeModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.DateTimeModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.SimpleTypeModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.TryParseModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.CancellationTokenModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.ByteArrayModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.FormFileModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.FormCollectionModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.KeyValuePairModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.DictionaryModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.ArrayModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.CollectionModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.ComplexObjectModelBinderProvider"]
+2024-06-19 00:55:35.071 +05:30 [DBG] Hosting starting
+2024-06-19 00:55:35.397 +05:30 [INF] Now listening on: https://localhost:7169
+2024-06-19 00:55:35.399 +05:30 [INF] Now listening on: http://localhost:5064
+2024-06-19 00:55:35.400 +05:30 [DBG] Loaded hosting startup assembly Backend
+2024-06-19 00:55:35.401 +05:30 [DBG] Loaded hosting startup assembly Microsoft.AspNetCore.Watch.BrowserRefresh
+2024-06-19 00:55:35.402 +05:30 [DBG] Loaded hosting startup assembly Microsoft.WebTools.BrowserLink.Net
+2024-06-19 00:55:35.403 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2024-06-19 00:55:35.405 +05:30 [INF] Hosting environment: Development
+2024-06-19 00:55:35.406 +05:30 [INF] Content root path: D:\TeachingSoftware\eLearningServer
+2024-06-19 00:55:35.407 +05:30 [DBG] Hosting started
+2024-06-19 00:55:35.696 +05:30 [DBG] Connection id "0HN4FPHMRPMLG" accepted.
+2024-06-19 00:55:35.699 +05:30 [DBG] Connection id "0HN4FPHMRPMLG" started.
+2024-06-19 00:55:35.701 +05:30 [DBG] Connection id "0HN4FPHMRPMLH" accepted.
+2024-06-19 00:55:35.702 +05:30 [DBG] Connection id "0HN4FPHMRPMLH" started.
+2024-06-19 00:55:35.726 +05:30 [DBG] Connection id "0HN4FPHMRPMLG" received FIN.
+2024-06-19 00:55:35.726 +05:30 [DBG] Connection id "0HN4FPHMRPMLH" received FIN.
+2024-06-19 00:55:35.765 +05:30 [DBG] Failed to authenticate HTTPS connection.
+System.IO.IOException: Received an unexpected EOF or 0 bytes from the transport stream.
+   at System.Net.Security.SslStream.ReceiveHandshakeFrameAsync[TIOAdapter](CancellationToken cancellationToken)
+   at System.Net.Security.SslStream.ForceAuthenticationAsync[TIOAdapter](Boolean receiveFirst, Byte[] reAuthenticationData, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Https.Internal.HttpsConnectionMiddleware.OnConnectionAsync(ConnectionContext context)
+2024-06-19 00:55:35.765 +05:30 [DBG] Failed to authenticate HTTPS connection.
+System.IO.IOException: Received an unexpected EOF or 0 bytes from the transport stream.
+   at System.Net.Security.SslStream.ReceiveHandshakeFrameAsync[TIOAdapter](CancellationToken cancellationToken)
+   at System.Net.Security.SslStream.ForceAuthenticationAsync[TIOAdapter](Boolean receiveFirst, Byte[] reAuthenticationData, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Https.Internal.HttpsConnectionMiddleware.OnConnectionAsync(ConnectionContext context)
+2024-06-19 00:55:35.796 +05:30 [DBG] Connection id "0HN4FPHMRPMLG" stopped.
+2024-06-19 00:55:35.796 +05:30 [DBG] Connection id "0HN4FPHMRPMLH" stopped.
+2024-06-19 00:55:35.802 +05:30 [DBG] Connection id "0HN4FPHMRPMLG" sending FIN because: "The Socket transport's send loop completed gracefully."
+2024-06-19 00:55:35.802 +05:30 [DBG] Connection id "0HN4FPHMRPMLH" sending FIN because: "The Socket transport's send loop completed gracefully."
+2024-06-19 00:55:36.014 +05:30 [DBG] Connection id "0HN4FPHMRPMLI" accepted.
+2024-06-19 00:55:36.016 +05:30 [DBG] Connection id "0HN4FPHMRPMLI" started.
+2024-06-19 00:55:36.111 +05:30 [DBG] Connection 0HN4FPHMRPMLI established using the following protocol: "Tls13"
+2024-06-19 00:55:36.203 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7169/swagger/index.html - null null
+2024-06-19 00:55:36.238 +05:30 [DBG] Wildcard detected, all requests with hosts will be allowed.
+2024-06-19 00:55:36.334 +05:30 [DBG] Response markup is scheduled to include browser refresh script injection.
+2024-06-19 00:55:36.474 +05:30 [DBG] Response markup was updated to include browser refresh script injection.
+2024-06-19 00:55:36.475 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7169/_framework/aspnetcore-browser-refresh.js - null null
+2024-06-19 00:55:36.476 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7169/_vs/browserLink - null null
+2024-06-19 00:55:36.486 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7169/swagger/index.html - 200 null text/html;charset=utf-8 284.356ms
+2024-06-19 00:55:36.508 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7169/_framework/aspnetcore-browser-refresh.js - 200 13750 application/javascript; charset=utf-8 33.7841ms
+2024-06-19 00:55:36.530 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7169/_vs/browserLink - 200 null text/javascript; charset=UTF-8 53.329ms
+2024-06-19 00:55:36.629 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7169/swagger/v1/swagger.json - null null
+2024-06-19 00:55:36.709 +05:30 [ERR] An unhandled exception has occurred while executing the request.
+Swashbuckle.AspNetCore.SwaggerGen.SwaggerGeneratorException: Ambiguous HTTP method for action - Backend.Controllers.DemoController.ConfirmDemo (Backend). Actions require an explicit HttpMethod binding for Swagger/OpenAPI 3.0
+   at Swashbuckle.AspNetCore.SwaggerGen.SwaggerGenerator.GenerateOperations(IEnumerable`1 apiDescriptions, SchemaRepository schemaRepository)
+   at Swashbuckle.AspNetCore.SwaggerGen.SwaggerGenerator.GeneratePaths(IEnumerable`1 apiDescriptions, SchemaRepository schemaRepository)
+   at Swashbuckle.AspNetCore.SwaggerGen.SwaggerGenerator.GetSwaggerDocumentWithoutFilters(String documentName, String host, String basePath)
+   at Swashbuckle.AspNetCore.SwaggerGen.SwaggerGenerator.GetSwaggerAsync(String documentName, String host, String basePath)
+   at Swashbuckle.AspNetCore.Swagger.SwaggerMiddleware.Invoke(HttpContext httpContext, ISwaggerProvider swaggerProvider)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Diagnostics.DeveloperExceptionPageMiddlewareImpl.Invoke(HttpContext context)
+2024-06-19 00:55:36.720 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7169/swagger/v1/swagger.json - 500 null text/plain; charset=utf-8 90.6586ms
+2024-06-19 00:55:37.502 +05:30 [DBG] Connection id "0HN4FPHMRPMLI" received FIN.
+2024-06-19 00:55:37.510 +05:30 [DBG] The connection queue processing loop for 0HN4FPHMRPMLI completed.
+2024-06-19 00:55:37.516 +05:30 [DBG] Connection id "0HN4FPHMRPMLI" is closed. The last processed stream ID was 7.
+2024-06-19 00:55:37.518 +05:30 [DBG] Connection id "0HN4FPHMRPMLI" sending FIN because: "The Socket transport's send loop completed gracefully."
+2024-06-19 00:55:37.531 +05:30 [DBG] Connection id "0HN4FPHMRPMLI" stopped.
+2024-06-19 00:56:51.003 +05:30 [DBG] Registered model binder providers, in the following order: ["Microsoft.AspNetCore.Mvc.ModelBinding.Binders.BinderTypeModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.ServicesModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.BodyModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.HeaderModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.FloatingPointTypeModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.EnumTypeModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.DateTimeModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.SimpleTypeModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.TryParseModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.CancellationTokenModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.ByteArrayModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.FormFileModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.FormCollectionModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.KeyValuePairModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.DictionaryModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.ArrayModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.CollectionModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.ComplexObjectModelBinderProvider"]
+2024-06-19 00:56:51.133 +05:30 [DBG] Hosting starting
+2024-06-19 00:56:51.327 +05:30 [INF] Now listening on: https://localhost:7169
+2024-06-19 00:56:51.328 +05:30 [INF] Now listening on: http://localhost:5064
+2024-06-19 00:56:51.329 +05:30 [DBG] Loaded hosting startup assembly Backend
+2024-06-19 00:56:51.330 +05:30 [DBG] Loaded hosting startup assembly Microsoft.AspNetCore.Watch.BrowserRefresh
+2024-06-19 00:56:51.330 +05:30 [DBG] Loaded hosting startup assembly Microsoft.WebTools.BrowserLink.Net
+2024-06-19 00:56:51.331 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2024-06-19 00:56:51.332 +05:30 [INF] Hosting environment: Development
+2024-06-19 00:56:51.333 +05:30 [INF] Content root path: D:\TeachingSoftware\eLearningServer
+2024-06-19 00:56:51.333 +05:30 [DBG] Hosting started
+2024-06-19 00:56:51.684 +05:30 [DBG] Connection id "0HN4FPIDGF870" received FIN.
+2024-06-19 00:56:51.690 +05:30 [DBG] Connection id "0HN4FPIDGF870" accepted.
+2024-06-19 00:56:51.691 +05:30 [DBG] Connection id "0HN4FPIDGF870" started.
+2024-06-19 00:56:51.715 +05:30 [DBG] Failed to authenticate HTTPS connection.
+System.IO.IOException: Received an unexpected EOF or 0 bytes from the transport stream.
+   at System.Net.Security.SslStream.ReceiveHandshakeFrameAsync[TIOAdapter](CancellationToken cancellationToken)
+   at System.Net.Security.SslStream.ForceAuthenticationAsync[TIOAdapter](Boolean receiveFirst, Byte[] reAuthenticationData, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Https.Internal.HttpsConnectionMiddleware.OnConnectionAsync(ConnectionContext context)
+2024-06-19 00:56:51.740 +05:30 [DBG] Connection id "0HN4FPIDGF870" stopped.
+2024-06-19 00:56:51.746 +05:30 [DBG] Connection id "0HN4FPIDGF870" sending FIN because: "The Socket transport's send loop completed gracefully."
+2024-06-19 00:56:52.006 +05:30 [DBG] Connection id "0HN4FPIDGF871" accepted.
+2024-06-19 00:56:52.009 +05:30 [DBG] Connection id "0HN4FPIDGF871" started.
+2024-06-19 00:56:52.088 +05:30 [DBG] Connection 0HN4FPIDGF871 established using the following protocol: "Tls13"
+2024-06-19 00:56:52.216 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7169/swagger/index.html - null null
+2024-06-19 00:56:52.251 +05:30 [DBG] Wildcard detected, all requests with hosts will be allowed.
+2024-06-19 00:56:52.368 +05:30 [DBG] Response markup is scheduled to include browser refresh script injection.
+2024-06-19 00:56:52.481 +05:30 [DBG] Response markup was updated to include browser refresh script injection.
+2024-06-19 00:56:52.487 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7169/_framework/aspnetcore-browser-refresh.js - null null
+2024-06-19 00:56:52.487 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7169/_vs/browserLink - null null
+2024-06-19 00:56:52.502 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7169/swagger/index.html - 200 null text/html;charset=utf-8 277.7106ms
+2024-06-19 00:56:52.537 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7169/_framework/aspnetcore-browser-refresh.js - 200 13750 application/javascript; charset=utf-8 50.4594ms
+2024-06-19 00:56:52.550 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7169/_vs/browserLink - 200 null text/javascript; charset=UTF-8 63.4131ms
+2024-06-19 00:56:52.642 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7169/swagger/v1/swagger.json - null null
+2024-06-19 00:56:52.738 +05:30 [ERR] An unhandled exception has occurred while executing the request.
+Swashbuckle.AspNetCore.SwaggerGen.SwaggerGeneratorException: Ambiguous HTTP method for action - Backend.Controllers.DemoController.ConfirmDemo (Backend). Actions require an explicit HttpMethod binding for Swagger/OpenAPI 3.0
+   at Swashbuckle.AspNetCore.SwaggerGen.SwaggerGenerator.GenerateOperations(IEnumerable`1 apiDescriptions, SchemaRepository schemaRepository)
+   at Swashbuckle.AspNetCore.SwaggerGen.SwaggerGenerator.GeneratePaths(IEnumerable`1 apiDescriptions, SchemaRepository schemaRepository)
+   at Swashbuckle.AspNetCore.SwaggerGen.SwaggerGenerator.GetSwaggerDocumentWithoutFilters(String documentName, String host, String basePath)
+   at Swashbuckle.AspNetCore.SwaggerGen.SwaggerGenerator.GetSwaggerAsync(String documentName, String host, String basePath)
+   at Swashbuckle.AspNetCore.Swagger.SwaggerMiddleware.Invoke(HttpContext httpContext, ISwaggerProvider swaggerProvider)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Diagnostics.DeveloperExceptionPageMiddlewareImpl.Invoke(HttpContext context)
+2024-06-19 00:56:52.753 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7169/swagger/v1/swagger.json - 500 null text/plain; charset=utf-8 110.6199ms
+2024-06-19 00:56:57.576 +05:30 [DBG] Connection id "0HN4FPIDGF871" received FIN.
+2024-06-19 00:56:57.586 +05:30 [DBG] The connection queue processing loop for 0HN4FPIDGF871 completed.
+2024-06-19 00:56:57.590 +05:30 [DBG] Connection id "0HN4FPIDGF871" is closed. The last processed stream ID was 7.
+2024-06-19 00:56:57.591 +05:30 [DBG] Connection id "0HN4FPIDGF871" sending FIN because: "The Socket transport's send loop completed gracefully."
+2024-06-19 00:56:57.600 +05:30 [DBG] Connection id "0HN4FPIDGF871" stopped.
+2024-06-19 00:58:07.365 +05:30 [DBG] Registered model binder providers, in the following order: ["Microsoft.AspNetCore.Mvc.ModelBinding.Binders.BinderTypeModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.ServicesModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.BodyModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.HeaderModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.FloatingPointTypeModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.EnumTypeModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.DateTimeModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.SimpleTypeModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.TryParseModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.CancellationTokenModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.ByteArrayModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.FormFileModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.FormCollectionModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.KeyValuePairModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.DictionaryModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.ArrayModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.CollectionModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.ComplexObjectModelBinderProvider"]
+2024-06-19 00:58:07.458 +05:30 [DBG] Hosting starting
+2024-06-19 00:58:07.763 +05:30 [INF] Now listening on: https://localhost:7169
+2024-06-19 00:58:07.765 +05:30 [INF] Now listening on: http://localhost:5064
+2024-06-19 00:58:07.765 +05:30 [DBG] Loaded hosting startup assembly Backend
+2024-06-19 00:58:07.766 +05:30 [DBG] Loaded hosting startup assembly Microsoft.AspNetCore.Watch.BrowserRefresh
+2024-06-19 00:58:07.767 +05:30 [DBG] Loaded hosting startup assembly Microsoft.WebTools.BrowserLink.Net
+2024-06-19 00:58:07.768 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2024-06-19 00:58:07.769 +05:30 [INF] Hosting environment: Development
+2024-06-19 00:58:07.770 +05:30 [INF] Content root path: D:\TeachingSoftware\eLearningServer
+2024-06-19 00:58:07.770 +05:30 [DBG] Hosting started
+2024-06-19 00:58:08.051 +05:30 [DBG] Connection id "0HN4FPJ48OOSF" received FIN.
+2024-06-19 00:58:08.113 +05:30 [DBG] Connection id "0HN4FPJ48OOSF" accepted.
+2024-06-19 00:58:08.120 +05:30 [DBG] Connection id "0HN4FPJ48OOSF" started.
+2024-06-19 00:58:08.155 +05:30 [DBG] Failed to authenticate HTTPS connection.
+System.IO.IOException: Received an unexpected EOF or 0 bytes from the transport stream.
+   at System.Net.Security.SslStream.ReceiveHandshakeFrameAsync[TIOAdapter](CancellationToken cancellationToken)
+   at System.Net.Security.SslStream.ForceAuthenticationAsync[TIOAdapter](Boolean receiveFirst, Byte[] reAuthenticationData, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Https.Internal.HttpsConnectionMiddleware.OnConnectionAsync(ConnectionContext context)
+2024-06-19 00:58:08.234 +05:30 [DBG] Connection id "0HN4FPJ48OOSF" stopped.
+2024-06-19 00:58:08.239 +05:30 [DBG] Connection id "0HN4FPJ48OOSF" sending FIN because: "The Socket transport's send loop completed gracefully."
+2024-06-19 00:58:08.379 +05:30 [DBG] Connection id "0HN4FPJ48OOSG" accepted.
+2024-06-19 00:58:08.381 +05:30 [DBG] Connection id "0HN4FPJ48OOSG" started.
+2024-06-19 00:58:08.449 +05:30 [DBG] Connection 0HN4FPJ48OOSG established using the following protocol: "Tls13"
+2024-06-19 00:58:08.515 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7169/swagger/index.html - null null
+2024-06-19 00:58:08.545 +05:30 [DBG] Wildcard detected, all requests with hosts will be allowed.
+2024-06-19 00:58:08.644 +05:30 [DBG] Response markup is scheduled to include browser refresh script injection.
+2024-06-19 00:58:08.796 +05:30 [DBG] Response markup was updated to include browser refresh script injection.
+2024-06-19 00:58:08.801 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7169/swagger/index.html - 200 null text/html;charset=utf-8 285.7514ms
+2024-06-19 00:58:08.810 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7169/_vs/browserLink - null null
+2024-06-19 00:58:08.809 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7169/_framework/aspnetcore-browser-refresh.js - null null
+2024-06-19 00:58:08.834 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7169/_framework/aspnetcore-browser-refresh.js - 200 13750 application/javascript; charset=utf-8 25.5762ms
+2024-06-19 00:58:08.856 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7169/_vs/browserLink - 200 null text/javascript; charset=UTF-8 46.4455ms
+2024-06-19 00:58:08.973 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7169/swagger/v1/swagger.json - null null
+2024-06-19 00:58:09.087 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7169/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 113.8494ms
+2024-06-19 00:58:12.696 +05:30 [DBG] Connection id "0HN4FPJ48OOSG" received FIN.
+2024-06-19 00:58:12.701 +05:30 [DBG] The connection queue processing loop for 0HN4FPJ48OOSG completed.
+2024-06-19 00:58:12.705 +05:30 [DBG] Connection id "0HN4FPJ48OOSG" is closed. The last processed stream ID was 7.
+2024-06-19 00:58:12.706 +05:30 [DBG] Connection id "0HN4FPJ48OOSG" sending FIN because: "The Socket transport's send loop completed gracefully."
+2024-06-19 00:58:12.711 +05:30 [DBG] Connection id "0HN4FPJ48OOSG" stopped.
+2024-06-19 00:58:25.540 +05:30 [DBG] Connection id "0HN4FPJ48OOSH" accepted.
+2024-06-19 00:58:25.548 +05:30 [DBG] Connection id "0HN4FPJ48OOSH" started.
+2024-06-19 00:58:25.561 +05:30 [DBG] Connection 0HN4FPJ48OOSH established using the following protocol: "Tls13"
+2024-06-19 00:58:25.576 +05:30 [INF] Request starting HTTP/2 POST https://localhost:7169/api/Demo/ConfirmDemo - application/json 181
+2024-06-19 00:58:25.584 +05:30 [DBG] POST requests are not supported
+2024-06-19 00:58:35.452 +05:30 [INF] Pipeline has started
+2024-06-19 00:58:57.673 +05:30 [DBG] 1 candidate(s) found for the request path '/api/Demo/ConfirmDemo'
+2024-06-19 00:58:57.678 +05:30 [DBG] Endpoint 'Backend.Controllers.DemoController.ConfirmDemo (Backend)' with route pattern 'api/Demo/ConfirmDemo' is valid for the request path '/api/Demo/ConfirmDemo'
+2024-06-19 00:58:57.680 +05:30 [DBG] Request matched endpoint 'Backend.Controllers.DemoController.ConfirmDemo (Backend)'
+2024-06-19 00:58:57.683 +05:30 [INF] Executing endpoint 'Backend.Controllers.DemoController.ConfirmDemo (Backend)'
+2024-06-19 00:58:57.714 +05:30 [INF] Route matched with {action = "ConfirmDemo", controller = "Demo"}. Executing controller action with signature System.Threading.Tasks.Task ConfirmDemo(Backend.Models.Demo) on controller Backend.Controllers.DemoController (Backend).
+2024-06-19 00:58:57.717 +05:30 [DBG] Execution plan of authorization filters (in the following order): ["None"]
+2024-06-19 00:58:57.718 +05:30 [DBG] Execution plan of resource filters (in the following order): ["None"]
+2024-06-19 00:58:57.721 +05:30 [DBG] Execution plan of action filters (in the following order): ["Microsoft.AspNetCore.Mvc.ModelBinding.UnsupportedContentTypeFilter (Order: -3000)","Microsoft.AspNetCore.Mvc.Infrastructure.ModelStateInvalidFilter (Order: -2000)"]
+2024-06-19 00:58:57.722 +05:30 [DBG] Execution plan of exception filters (in the following order): ["None"]
+2024-06-19 00:58:57.723 +05:30 [DBG] Execution plan of result filters (in the following order): ["Microsoft.AspNetCore.Mvc.Infrastructure.ClientErrorResultFilter (Order: -2000)"]
+2024-06-19 00:58:57.725 +05:30 [DBG] Executing controller factory for controller Backend.Controllers.DemoController (Backend)
+2024-06-19 00:58:57.727 +05:30 [DBG] Executed controller factory for controller Backend.Controllers.DemoController (Backend)
+2024-06-19 00:58:57.741 +05:30 [DBG] Attempting to bind parameter 'request' of type 'Backend.Models.Demo' ...
+2024-06-19 00:58:57.744 +05:30 [DBG] Attempting to bind parameter 'request' of type 'Backend.Models.Demo' using the name '' in request data ...
+2024-06-19 00:58:57.746 +05:30 [DBG] Selected input formatter 'Microsoft.AspNetCore.Mvc.Formatters.SystemTextJsonInputFormatter' for content type 'application/json'.
+2024-06-19 00:58:57.758 +05:30 [DBG] Connection id "0HN4FPJ48OOSH", Request id "0HN4FPJ48OOSH:00000001": started reading request body.
+2024-06-19 00:58:57.759 +05:30 [DBG] Connection id "0HN4FPJ48OOSH", Request id "0HN4FPJ48OOSH:00000001": done reading request body.
+2024-06-19 00:58:57.768 +05:30 [DBG] JSON input formatter succeeded, deserializing to type 'Backend.Models.Demo'
+2024-06-19 00:58:57.769 +05:30 [DBG] Done attempting to bind parameter 'request' of type 'Backend.Models.Demo'.
+2024-06-19 00:58:57.770 +05:30 [DBG] Done attempting to bind parameter 'request' of type 'Backend.Models.Demo'.
+2024-06-19 00:58:57.771 +05:30 [DBG] Attempting to validate the bound parameter 'request' of type 'Backend.Models.Demo' ...
+2024-06-19 00:58:57.779 +05:30 [DBG] Done attempting to validate the bound parameter 'request' of type 'Backend.Models.Demo'.
+2024-06-19 00:58:57.847 +05:30 [INF] Executed action Backend.Controllers.DemoController.ConfirmDemo (Backend) in 119.934ms
+2024-06-19 00:58:57.850 +05:30 [INF] Executed endpoint 'Backend.Controllers.DemoController.ConfirmDemo (Backend)'
+2024-06-19 00:58:57.875 +05:30 [ERR] HTTP POST /api/Demo/ConfirmDemo responded 500 in 32287.3820 ms
+System.NotImplementedException: The method or operation is not implemented.
+   at Backend.Repositories.DemoRepository.ConfirmDemo(Demo request) in D:\TeachingSoftware\eLearningServer\Repositories\DemoRepository.cs:line 13
+   at Backend.Controllers.DemoController.ConfirmDemo(Demo request) in D:\TeachingSoftware\eLearningServer\Controllers\DemoController.cs:line 27
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.TaskResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeActionMethodAsync>g__Awaited|12_0(ControllerActionInvoker invoker, ValueTask`1 actionResultValueTask)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeNextActionFilterAsync>g__Awaited|10_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.InvokeInnerFilterAsync()
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Routing.EndpointMiddleware.<Invoke>g__AwaitRequestTask|7_0(Endpoint endpoint, Task requestTask, ILogger logger)
+   at Backend.Middlewares.CustomMiddleware.InvokeAsync(HttpContext context, RequestDelegate next) in D:\TeachingSoftware\eLearningServer\Middlewares\CustomMiddleware.cs:line 19
+   at Microsoft.AspNetCore.Builder.UseMiddlewareExtensions.InterfaceMiddlewareBinder.<>c__DisplayClass2_0.<<CreateMiddleware>b__0>d.MoveNext()
+--- End of stack trace from previous location ---
+   at Serilog.AspNetCore.RequestLoggingMiddleware.Invoke(HttpContext httpContext)
+2024-06-19 00:58:57.899 +05:30 [ERR] An unhandled exception has occurred while executing the request.
+System.NotImplementedException: The method or operation is not implemented.
+   at Backend.Repositories.DemoRepository.ConfirmDemo(Demo request) in D:\TeachingSoftware\eLearningServer\Repositories\DemoRepository.cs:line 13
+   at Backend.Controllers.DemoController.ConfirmDemo(Demo request) in D:\TeachingSoftware\eLearningServer\Controllers\DemoController.cs:line 27
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.TaskResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeActionMethodAsync>g__Awaited|12_0(ControllerActionInvoker invoker, ValueTask`1 actionResultValueTask)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeNextActionFilterAsync>g__Awaited|10_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.InvokeInnerFilterAsync()
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Routing.EndpointMiddleware.<Invoke>g__AwaitRequestTask|7_0(Endpoint endpoint, Task requestTask, ILogger logger)
+   at Backend.Middlewares.CustomMiddleware.InvokeAsync(HttpContext context, RequestDelegate next) in D:\TeachingSoftware\eLearningServer\Middlewares\CustomMiddleware.cs:line 19
+   at Microsoft.AspNetCore.Builder.UseMiddlewareExtensions.InterfaceMiddlewareBinder.<>c__DisplayClass2_0.<<CreateMiddleware>b__0>d.MoveNext()
+--- End of stack trace from previous location ---
+   at Serilog.AspNetCore.RequestLoggingMiddleware.Invoke(HttpContext httpContext)
+   at Swashbuckle.AspNetCore.SwaggerUI.SwaggerUIMiddleware.Invoke(HttpContext httpContext)
+   at Swashbuckle.AspNetCore.Swagger.SwaggerMiddleware.Invoke(HttpContext httpContext, ISwaggerProvider swaggerProvider)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Diagnostics.DeveloperExceptionPageMiddlewareImpl.Invoke(HttpContext context)
+2024-06-19 00:58:57.910 +05:30 [INF] Request finished HTTP/2 POST https://localhost:7169/api/Demo/ConfirmDemo - 500 null text/plain; charset=utf-8 32333.8261ms
+2024-06-19 00:59:02.776 +05:30 [DBG] Connection id "0HN4FPJ48OOSH" received FIN.
+2024-06-19 00:59:02.779 +05:30 [DBG] Connection id "0HN4FPJ48OOSH" is closed. The last processed stream ID was 1.
+2024-06-19 00:59:02.780 +05:30 [DBG] The connection queue processing loop for 0HN4FPJ48OOSH completed.
+2024-06-19 00:59:02.783 +05:30 [DBG] Connection id "0HN4FPJ48OOSH" sending FIN because: "The Socket transport's send loop completed gracefully."
+2024-06-19 00:59:02.790 +05:30 [DBG] Connection id "0HN4FPJ48OOSH" stopped.
+2024-06-19 00:59:36.674 +05:30 [DBG] Connection id "0HN4FPJ48OOSI" accepted.
+2024-06-19 00:59:36.718 +05:30 [DBG] Connection id "0HN4FPJ48OOSI" started.
+2024-06-19 00:59:36.752 +05:30 [DBG] Connection 0HN4FPJ48OOSI established using the following protocol: "Tls13"
+2024-06-19 00:59:36.761 +05:30 [INF] Request starting HTTP/2 POST https://localhost:7169/api/Demo/ConfirmDemo - application/json 181
+2024-06-19 00:59:36.764 +05:30 [DBG] POST requests are not supported
+2024-06-19 00:59:42.657 +05:30 [INF] Pipeline has started
+2024-06-19 00:59:47.568 +05:30 [DBG] 1 candidate(s) found for the request path '/api/Demo/ConfirmDemo'
+2024-06-19 00:59:47.596 +05:30 [DBG] Endpoint 'Backend.Controllers.DemoController.ConfirmDemo (Backend)' with route pattern 'api/Demo/ConfirmDemo' is valid for the request path '/api/Demo/ConfirmDemo'
+2024-06-19 00:59:47.597 +05:30 [DBG] Request matched endpoint 'Backend.Controllers.DemoController.ConfirmDemo (Backend)'
+2024-06-19 00:59:47.599 +05:30 [INF] Executing endpoint 'Backend.Controllers.DemoController.ConfirmDemo (Backend)'
+2024-06-19 00:59:47.599 +05:30 [INF] Route matched with {action = "ConfirmDemo", controller = "Demo"}. Executing controller action with signature System.Threading.Tasks.Task ConfirmDemo(Backend.Models.Demo) on controller Backend.Controllers.DemoController (Backend).
+2024-06-19 00:59:47.601 +05:30 [DBG] Execution plan of authorization filters (in the following order): ["None"]
+2024-06-19 00:59:47.602 +05:30 [DBG] Execution plan of resource filters (in the following order): ["None"]
+2024-06-19 00:59:47.603 +05:30 [DBG] Execution plan of action filters (in the following order): ["Microsoft.AspNetCore.Mvc.ModelBinding.UnsupportedContentTypeFilter (Order: -3000)","Microsoft.AspNetCore.Mvc.Infrastructure.ModelStateInvalidFilter (Order: -2000)"]
+2024-06-19 00:59:47.604 +05:30 [DBG] Execution plan of exception filters (in the following order): ["None"]
+2024-06-19 00:59:47.605 +05:30 [DBG] Execution plan of result filters (in the following order): ["Microsoft.AspNetCore.Mvc.Infrastructure.ClientErrorResultFilter (Order: -2000)"]
+2024-06-19 00:59:47.607 +05:30 [DBG] Executing controller factory for controller Backend.Controllers.DemoController (Backend)
+2024-06-19 01:00:09.363 +05:30 [DBG] Executed controller factory for controller Backend.Controllers.DemoController (Backend)
+2024-06-19 01:00:09.395 +05:30 [DBG] Attempting to bind parameter 'request' of type 'Backend.Models.Demo' ...
+2024-06-19 01:00:09.397 +05:30 [DBG] Attempting to bind parameter 'request' of type 'Backend.Models.Demo' using the name '' in request data ...
+2024-06-19 01:00:09.399 +05:30 [DBG] Selected input formatter 'Microsoft.AspNetCore.Mvc.Formatters.SystemTextJsonInputFormatter' for content type 'application/json'.
+2024-06-19 01:00:09.402 +05:30 [DBG] Connection id "0HN4FPJ48OOSI", Request id "0HN4FPJ48OOSI:00000001": started reading request body.
+2024-06-19 01:00:09.404 +05:30 [DBG] Connection id "0HN4FPJ48OOSI", Request id "0HN4FPJ48OOSI:00000001": done reading request body.
+2024-06-19 01:00:09.407 +05:30 [DBG] JSON input formatter succeeded, deserializing to type 'Backend.Models.Demo'
+2024-06-19 01:00:09.409 +05:30 [DBG] Done attempting to bind parameter 'request' of type 'Backend.Models.Demo'.
+2024-06-19 01:00:09.412 +05:30 [DBG] Done attempting to bind parameter 'request' of type 'Backend.Models.Demo'.
+2024-06-19 01:00:09.413 +05:30 [DBG] Attempting to validate the bound parameter 'request' of type 'Backend.Models.Demo' ...
+2024-06-19 01:00:09.416 +05:30 [DBG] Done attempting to validate the bound parameter 'request' of type 'Backend.Models.Demo'.
+2024-06-19 01:00:24.638 +05:30 [INF] Executed action Backend.Controllers.DemoController.ConfirmDemo (Backend) in 37031.0101ms
+2024-06-19 01:00:24.639 +05:30 [INF] Executed endpoint 'Backend.Controllers.DemoController.ConfirmDemo (Backend)'
+2024-06-19 01:00:24.666 +05:30 [ERR] HTTP POST /api/Demo/ConfirmDemo responded 500 in 47901.1894 ms
+System.NotImplementedException: The method or operation is not implemented.
+   at Backend.Repositories.DemoRepository.ConfirmDemo(Demo request) in D:\TeachingSoftware\eLearningServer\Repositories\DemoRepository.cs:line 13
+   at Backend.Controllers.DemoController.ConfirmDemo(Demo request) in D:\TeachingSoftware\eLearningServer\Controllers\DemoController.cs:line 27
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.TaskResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeActionMethodAsync>g__Awaited|12_0(ControllerActionInvoker invoker, ValueTask`1 actionResultValueTask)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeNextActionFilterAsync>g__Awaited|10_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.InvokeInnerFilterAsync()
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Routing.EndpointMiddleware.<Invoke>g__AwaitRequestTask|7_0(Endpoint endpoint, Task requestTask, ILogger logger)
+   at Backend.Middlewares.CustomMiddleware.InvokeAsync(HttpContext context, RequestDelegate next) in D:\TeachingSoftware\eLearningServer\Middlewares\CustomMiddleware.cs:line 19
+   at Microsoft.AspNetCore.Builder.UseMiddlewareExtensions.InterfaceMiddlewareBinder.<>c__DisplayClass2_0.<<CreateMiddleware>b__0>d.MoveNext()
+--- End of stack trace from previous location ---
+   at Serilog.AspNetCore.RequestLoggingMiddleware.Invoke(HttpContext httpContext)
+2024-06-19 01:00:24.671 +05:30 [ERR] An unhandled exception has occurred while executing the request.
+System.NotImplementedException: The method or operation is not implemented.
+   at Backend.Repositories.DemoRepository.ConfirmDemo(Demo request) in D:\TeachingSoftware\eLearningServer\Repositories\DemoRepository.cs:line 13
+   at Backend.Controllers.DemoController.ConfirmDemo(Demo request) in D:\TeachingSoftware\eLearningServer\Controllers\DemoController.cs:line 27
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.TaskResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeActionMethodAsync>g__Awaited|12_0(ControllerActionInvoker invoker, ValueTask`1 actionResultValueTask)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeNextActionFilterAsync>g__Awaited|10_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.InvokeInnerFilterAsync()
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Routing.EndpointMiddleware.<Invoke>g__AwaitRequestTask|7_0(Endpoint endpoint, Task requestTask, ILogger logger)
+   at Backend.Middlewares.CustomMiddleware.InvokeAsync(HttpContext context, RequestDelegate next) in D:\TeachingSoftware\eLearningServer\Middlewares\CustomMiddleware.cs:line 19
+   at Microsoft.AspNetCore.Builder.UseMiddlewareExtensions.InterfaceMiddlewareBinder.<>c__DisplayClass2_0.<<CreateMiddleware>b__0>d.MoveNext()
+--- End of stack trace from previous location ---
+   at Serilog.AspNetCore.RequestLoggingMiddleware.Invoke(HttpContext httpContext)
+   at Swashbuckle.AspNetCore.SwaggerUI.SwaggerUIMiddleware.Invoke(HttpContext httpContext)
+   at Swashbuckle.AspNetCore.Swagger.SwaggerMiddleware.Invoke(HttpContext httpContext, ISwaggerProvider swaggerProvider)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Diagnostics.DeveloperExceptionPageMiddlewareImpl.Invoke(HttpContext context)
+2024-06-19 01:00:24.677 +05:30 [INF] Request finished HTTP/2 POST https://localhost:7169/api/Demo/ConfirmDemo - 500 null text/plain; charset=utf-8 47916.1499ms
+2024-06-19 01:00:32.864 +05:30 [DBG] Connection id "0HN4FPJ48OOSI" received FIN.
+2024-06-19 01:00:32.867 +05:30 [DBG] Connection id "0HN4FPJ48OOSI" is closed. The last processed stream ID was 1.
+2024-06-19 01:00:32.867 +05:30 [DBG] The connection queue processing loop for 0HN4FPJ48OOSI completed.
+2024-06-19 01:00:32.871 +05:30 [DBG] Connection id "0HN4FPJ48OOSI" sending FIN because: "The Socket transport's send loop completed gracefully."
+2024-06-19 01:00:32.878 +05:30 [DBG] Connection id "0HN4FPJ48OOSI" stopped.
+2024-06-19 22:35:52.688 +05:30 [DBG] Registered model binder providers, in the following order: ["Microsoft.AspNetCore.Mvc.ModelBinding.Binders.BinderTypeModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.ServicesModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.BodyModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.HeaderModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.FloatingPointTypeModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.EnumTypeModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.DateTimeModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.SimpleTypeModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.TryParseModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.CancellationTokenModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.ByteArrayModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.FormFileModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.FormCollectionModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.KeyValuePairModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.DictionaryModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.ArrayModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.CollectionModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.ComplexObjectModelBinderProvider"]
+2024-06-19 22:35:52.800 +05:30 [DBG] Hosting starting
+2024-06-19 22:35:53.050 +05:30 [INF] Now listening on: https://localhost:7169
+2024-06-19 22:35:53.052 +05:30 [INF] Now listening on: http://localhost:5064
+2024-06-19 22:35:53.052 +05:30 [DBG] Loaded hosting startup assembly Backend
+2024-06-19 22:35:53.053 +05:30 [DBG] Loaded hosting startup assembly Microsoft.AspNetCore.Watch.BrowserRefresh
+2024-06-19 22:35:53.054 +05:30 [DBG] Loaded hosting startup assembly Microsoft.WebTools.BrowserLink.Net
+2024-06-19 22:35:53.055 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2024-06-19 22:35:53.055 +05:30 [INF] Hosting environment: Development
+2024-06-19 22:35:53.056 +05:30 [INF] Content root path: D:\TeachingSoftware\eLearningServer
+2024-06-19 22:35:53.056 +05:30 [DBG] Hosting started
+2024-06-19 22:35:53.104 +05:30 [DBG] Connection id "0HN4GG89ROU15" accepted.
+2024-06-19 22:35:53.106 +05:30 [DBG] Connection id "0HN4GG89ROU15" started.
+2024-06-19 22:35:53.124 +05:30 [DBG] Connection id "0HN4GG89ROU16" accepted.
+2024-06-19 22:35:53.125 +05:30 [DBG] Connection id "0HN4GG89ROU16" started.
+2024-06-19 22:35:53.143 +05:30 [DBG] Connection id "0HN4GG89ROU16" received FIN.
+2024-06-19 22:35:53.143 +05:30 [DBG] Connection id "0HN4GG89ROU15" received FIN.
+2024-06-19 22:35:53.163 +05:30 [DBG] Failed to authenticate HTTPS connection.
+System.IO.IOException: Received an unexpected EOF or 0 bytes from the transport stream.
+   at System.Net.Security.SslStream.ReceiveHandshakeFrameAsync[TIOAdapter](CancellationToken cancellationToken)
+   at System.Net.Security.SslStream.ForceAuthenticationAsync[TIOAdapter](Boolean receiveFirst, Byte[] reAuthenticationData, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Https.Internal.HttpsConnectionMiddleware.OnConnectionAsync(ConnectionContext context)
+2024-06-19 22:35:53.163 +05:30 [DBG] Failed to authenticate HTTPS connection.
+System.IO.IOException: Received an unexpected EOF or 0 bytes from the transport stream.
+   at System.Net.Security.SslStream.ReceiveHandshakeFrameAsync[TIOAdapter](CancellationToken cancellationToken)
+   at System.Net.Security.SslStream.ForceAuthenticationAsync[TIOAdapter](Boolean receiveFirst, Byte[] reAuthenticationData, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Https.Internal.HttpsConnectionMiddleware.OnConnectionAsync(ConnectionContext context)
+2024-06-19 22:35:53.200 +05:30 [DBG] Connection id "0HN4GG89ROU16" stopped.
+2024-06-19 22:35:53.200 +05:30 [DBG] Connection id "0HN4GG89ROU15" stopped.
+2024-06-19 22:35:53.205 +05:30 [DBG] Connection id "0HN4GG89ROU15" sending FIN because: "The Socket transport's send loop completed gracefully."
+2024-06-19 22:35:53.205 +05:30 [DBG] Connection id "0HN4GG89ROU16" sending FIN because: "The Socket transport's send loop completed gracefully."
+2024-06-19 22:35:53.494 +05:30 [DBG] Connection id "0HN4GG89ROU17" accepted.
+2024-06-19 22:35:53.497 +05:30 [DBG] Connection id "0HN4GG89ROU17" started.
+2024-06-19 22:35:53.565 +05:30 [DBG] Connection 0HN4GG89ROU17 established using the following protocol: "Tls13"
+2024-06-19 22:35:53.660 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7169/swagger/index.html - null null
+2024-06-19 22:35:53.696 +05:30 [DBG] Wildcard detected, all requests with hosts will be allowed.
+2024-06-19 22:35:53.832 +05:30 [DBG] Response markup is scheduled to include browser refresh script injection.
+2024-06-19 22:35:53.943 +05:30 [DBG] Response markup was updated to include browser refresh script injection.
+2024-06-19 22:35:53.947 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7169/swagger/index.html - 200 null text/html;charset=utf-8 289.479ms
+2024-06-19 22:35:53.958 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7169/_framework/aspnetcore-browser-refresh.js - null null
+2024-06-19 22:35:53.958 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7169/_vs/browserLink - null null
+2024-06-19 22:35:54.032 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7169/_framework/aspnetcore-browser-refresh.js - 200 13750 application/javascript; charset=utf-8 73.2462ms
+2024-06-19 22:35:54.074 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7169/_vs/browserLink - 200 null text/javascript; charset=UTF-8 116.0064ms
+2024-06-19 22:35:54.183 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7169/swagger/v1/swagger.json - null null
+2024-06-19 22:35:54.333 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7169/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 150.3699ms
+2024-06-19 22:36:04.216 +05:30 [DBG] Connection id "0HN4GG89ROU17" received FIN.
+2024-06-19 22:36:04.220 +05:30 [DBG] The connection queue processing loop for 0HN4GG89ROU17 completed.
+2024-06-19 22:36:04.222 +05:30 [DBG] Connection id "0HN4GG89ROU17" is closed. The last processed stream ID was 7.
+2024-06-19 22:36:04.224 +05:30 [DBG] Connection id "0HN4GG89ROU17" sending FIN because: "The Socket transport's send loop completed gracefully."
+2024-06-19 22:36:04.230 +05:30 [DBG] Connection id "0HN4GG89ROU17" stopped.
+2024-06-19 22:39:46.369 +05:30 [DBG] Registered model binder providers, in the following order: ["Microsoft.AspNetCore.Mvc.ModelBinding.Binders.BinderTypeModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.ServicesModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.BodyModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.HeaderModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.FloatingPointTypeModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.EnumTypeModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.DateTimeModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.SimpleTypeModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.TryParseModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.CancellationTokenModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.ByteArrayModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.FormFileModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.FormCollectionModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.KeyValuePairModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.DictionaryModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.ArrayModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.CollectionModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.ComplexObjectModelBinderProvider"]
+2024-06-19 22:39:46.460 +05:30 [DBG] Hosting starting
+2024-06-19 22:39:46.640 +05:30 [INF] Now listening on: https://localhost:7169
+2024-06-19 22:39:46.641 +05:30 [INF] Now listening on: http://localhost:5064
+2024-06-19 22:39:46.642 +05:30 [DBG] Loaded hosting startup assembly Backend
+2024-06-19 22:39:46.643 +05:30 [DBG] Loaded hosting startup assembly Microsoft.AspNetCore.Watch.BrowserRefresh
+2024-06-19 22:39:46.644 +05:30 [DBG] Loaded hosting startup assembly Microsoft.WebTools.BrowserLink.Net
+2024-06-19 22:39:46.645 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2024-06-19 22:39:46.646 +05:30 [INF] Hosting environment: Development
+2024-06-19 22:39:46.647 +05:30 [INF] Content root path: D:\TeachingSoftware\eLearningServer
+2024-06-19 22:39:46.648 +05:30 [DBG] Hosting started
+2024-06-19 22:39:46.786 +05:30 [DBG] Connection id "0HN4GGAFGB7CB" accepted.
+2024-06-19 22:39:46.786 +05:30 [DBG] Connection id "0HN4GGAFGB7CA" accepted.
+2024-06-19 22:39:46.788 +05:30 [DBG] Connection id "0HN4GGAFGB7CB" started.
+2024-06-19 22:39:46.788 +05:30 [DBG] Connection id "0HN4GGAFGB7CA" started.
+2024-06-19 22:39:46.809 +05:30 [DBG] Connection id "0HN4GGAFGB7CA" received FIN.
+2024-06-19 22:39:46.809 +05:30 [DBG] Connection id "0HN4GGAFGB7CB" received FIN.
+2024-06-19 22:39:46.817 +05:30 [DBG] Failed to authenticate HTTPS connection.
+System.IO.IOException: Received an unexpected EOF or 0 bytes from the transport stream.
+   at System.Net.Security.SslStream.ReceiveHandshakeFrameAsync[TIOAdapter](CancellationToken cancellationToken)
+   at System.Net.Security.SslStream.ForceAuthenticationAsync[TIOAdapter](Boolean receiveFirst, Byte[] reAuthenticationData, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Https.Internal.HttpsConnectionMiddleware.OnConnectionAsync(ConnectionContext context)
+2024-06-19 22:39:46.817 +05:30 [DBG] Failed to authenticate HTTPS connection.
+System.IO.IOException: Received an unexpected EOF or 0 bytes from the transport stream.
+   at System.Net.Security.SslStream.ReceiveHandshakeFrameAsync[TIOAdapter](CancellationToken cancellationToken)
+   at System.Net.Security.SslStream.ForceAuthenticationAsync[TIOAdapter](Boolean receiveFirst, Byte[] reAuthenticationData, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Https.Internal.HttpsConnectionMiddleware.OnConnectionAsync(ConnectionContext context)
+2024-06-19 22:39:46.839 +05:30 [DBG] Connection id "0HN4GGAFGB7CB" stopped.
+2024-06-19 22:39:46.839 +05:30 [DBG] Connection id "0HN4GGAFGB7CA" stopped.
+2024-06-19 22:39:46.844 +05:30 [DBG] Connection id "0HN4GGAFGB7CB" sending FIN because: "The Socket transport's send loop completed gracefully."
+2024-06-19 22:39:46.844 +05:30 [DBG] Connection id "0HN4GGAFGB7CA" sending FIN because: "The Socket transport's send loop completed gracefully."
+2024-06-19 22:39:47.114 +05:30 [DBG] Connection id "0HN4GGAFGB7CC" accepted.
+2024-06-19 22:39:47.115 +05:30 [DBG] Connection id "0HN4GGAFGB7CC" started.
+2024-06-19 22:39:47.183 +05:30 [DBG] Connection 0HN4GGAFGB7CC established using the following protocol: "Tls13"
+2024-06-19 22:39:47.254 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7169/swagger/index.html - null null
+2024-06-19 22:39:47.295 +05:30 [DBG] Wildcard detected, all requests with hosts will be allowed.
+2024-06-19 22:39:47.423 +05:30 [DBG] Response markup is scheduled to include browser refresh script injection.
+2024-06-19 22:39:47.538 +05:30 [DBG] Response markup was updated to include browser refresh script injection.
+2024-06-19 22:39:47.543 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7169/swagger/index.html - 200 null text/html;charset=utf-8 290.6191ms
+2024-06-19 22:39:47.554 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7169/_framework/aspnetcore-browser-refresh.js - null null
+2024-06-19 22:39:47.554 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7169/_vs/browserLink - null null
+2024-06-19 22:39:47.581 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7169/_framework/aspnetcore-browser-refresh.js - 200 13750 application/javascript; charset=utf-8 26.1869ms
+2024-06-19 22:39:47.592 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7169/_vs/browserLink - 200 null text/javascript; charset=UTF-8 37.5809ms
+2024-06-19 22:39:47.704 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7169/swagger/v1/swagger.json - null null
+2024-06-19 22:39:47.902 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7169/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 197.9541ms
+2024-06-19 22:39:49.470 +05:30 [DBG] Connection id "0HN4GGAFGB7CC" received FIN.
+2024-06-19 22:39:49.476 +05:30 [DBG] The connection queue processing loop for 0HN4GGAFGB7CC completed.
+2024-06-19 22:39:49.482 +05:30 [DBG] Connection id "0HN4GGAFGB7CC" is closed. The last processed stream ID was 7.
+2024-06-19 22:39:49.483 +05:30 [DBG] Connection id "0HN4GGAFGB7CC" sending FIN because: "The Socket transport's send loop completed gracefully."
+2024-06-19 22:39:49.487 +05:30 [DBG] Connection id "0HN4GGAFGB7CC" stopped.

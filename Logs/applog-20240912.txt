@@ -1,0 +1,725 @@
+2024-09-12 13:03:26.351 +05:30 [DBG] Connection id "0HN6IH1P9UKIQ" accepted.
+2024-09-12 13:03:26.871 +05:30 [DBG] Connection id "0HN6IH1P9UKIQ" started.
+2024-09-12 13:03:26.893 +05:30 [DBG] Connection 0HN6IH1P9UKIQ established using the following protocol: "Tls13"
+2024-09-12 13:03:26.931 +05:30 [INF] Request starting HTTP/2 OPTIONS https://localhost:7169/api/Demo/ProcessDemo - null null
+2024-09-12 13:03:26.947 +05:30 [DBG] OPTIONS requests are not supported
+2024-09-12 13:03:26.949 +05:30 [DBG] The request has an origin header: 'http://localhost:4200'.
+2024-09-12 13:03:26.949 +05:30 [INF] CORS policy execution successful.
+2024-09-12 13:03:26.951 +05:30 [DBG] The request is a preflight request.
+2024-09-12 13:03:26.952 +05:30 [INF] Request finished HTTP/2 OPTIONS https://localhost:7169/api/Demo/ProcessDemo - 204 null null 25.3615ms
+2024-09-12 13:03:26.955 +05:30 [INF] Request starting HTTP/2 POST https://localhost:7169/api/Demo/ProcessDemo - application/json 217
+2024-09-12 13:03:26.970 +05:30 [DBG] POST requests are not supported
+2024-09-12 13:03:26.971 +05:30 [DBG] The request has an origin header: 'http://localhost:4200'.
+2024-09-12 13:03:26.972 +05:30 [INF] CORS policy execution successful.
+2024-09-12 13:03:32.204 +05:30 [INF] Pipeline has started
+2024-09-12 13:03:32.211 +05:30 [DBG] 1 candidate(s) found for the request path '/api/Demo/ProcessDemo'
+2024-09-12 13:03:32.216 +05:30 [DBG] Endpoint 'Backend.Controllers.DemoController.ProcessDemo (Backend)' with route pattern 'api/Demo/ProcessDemo' is valid for the request path '/api/Demo/ProcessDemo'
+2024-09-12 13:03:32.219 +05:30 [DBG] Request matched endpoint 'Backend.Controllers.DemoController.ProcessDemo (Backend)'
+2024-09-12 13:03:32.221 +05:30 [INF] Executing endpoint 'Backend.Controllers.DemoController.ProcessDemo (Backend)'
+2024-09-12 13:03:32.234 +05:30 [INF] Route matched with {action = "ProcessDemo", controller = "Demo"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] ProcessDemo(Backend.Models.ConfirmDemo) on controller Backend.Controllers.DemoController (Backend).
+2024-09-12 13:03:32.237 +05:30 [DBG] Execution plan of authorization filters (in the following order): ["None"]
+2024-09-12 13:03:32.238 +05:30 [DBG] Execution plan of resource filters (in the following order): ["None"]
+2024-09-12 13:03:32.241 +05:30 [DBG] Execution plan of action filters (in the following order): ["Microsoft.AspNetCore.Mvc.ModelBinding.UnsupportedContentTypeFilter (Order: -3000)","Microsoft.AspNetCore.Mvc.Infrastructure.ModelStateInvalidFilter (Order: -2000)"]
+2024-09-12 13:03:32.243 +05:30 [DBG] Execution plan of exception filters (in the following order): ["None"]
+2024-09-12 13:03:32.244 +05:30 [DBG] Execution plan of result filters (in the following order): ["Microsoft.AspNetCore.Mvc.Infrastructure.ClientErrorResultFilter (Order: -2000)"]
+2024-09-12 13:03:32.247 +05:30 [DBG] Executing controller factory for controller Backend.Controllers.DemoController (Backend)
+2024-09-12 13:03:33.293 +05:30 [DBG] Executed controller factory for controller Backend.Controllers.DemoController (Backend)
+2024-09-12 13:03:33.300 +05:30 [DBG] Attempting to bind parameter 'request' of type 'Backend.Models.ConfirmDemo' ...
+2024-09-12 13:03:33.304 +05:30 [DBG] Attempting to bind parameter 'request' of type 'Backend.Models.ConfirmDemo' using the name '' in request data ...
+2024-09-12 13:03:33.307 +05:30 [DBG] Selected input formatter 'Microsoft.AspNetCore.Mvc.Formatters.SystemTextJsonInputFormatter' for content type 'application/json'.
+2024-09-12 13:03:33.310 +05:30 [DBG] Connection id "0HN6IH1P9UKIQ", Request id "0HN6IH1P9UKIQ:00000003": started reading request body.
+2024-09-12 13:03:33.311 +05:30 [DBG] Connection id "0HN6IH1P9UKIQ", Request id "0HN6IH1P9UKIQ:00000003": done reading request body.
+2024-09-12 13:03:33.315 +05:30 [DBG] JSON input formatter succeeded, deserializing to type 'Backend.Models.ConfirmDemo'
+2024-09-12 13:03:33.316 +05:30 [DBG] Done attempting to bind parameter 'request' of type 'Backend.Models.ConfirmDemo'.
+2024-09-12 13:03:33.317 +05:30 [DBG] Done attempting to bind parameter 'request' of type 'Backend.Models.ConfirmDemo'.
+2024-09-12 13:03:33.318 +05:30 [DBG] Attempting to validate the bound parameter 'request' of type 'Backend.Models.ConfirmDemo' ...
+2024-09-12 13:03:33.321 +05:30 [DBG] Done attempting to validate the bound parameter 'request' of type 'Backend.Models.ConfirmDemo'.
+2024-09-12 13:03:52.634 +05:30 [DBG] List of registered output formatters, in the following order: ["Microsoft.AspNetCore.Mvc.Formatters.HttpNoContentOutputFormatter","Microsoft.AspNetCore.Mvc.Formatters.StringOutputFormatter","Microsoft.AspNetCore.Mvc.Formatters.StreamOutputFormatter","Microsoft.AspNetCore.Mvc.Formatters.SystemTextJsonOutputFormatter"]
+2024-09-12 13:03:52.637 +05:30 [DBG] No information found on request to perform content negotiation.
+2024-09-12 13:03:52.637 +05:30 [DBG] Attempting to select an output formatter without using a content type as no explicit content types were specified for the response.
+2024-09-12 13:03:52.638 +05:30 [DBG] Attempting to select the first formatter in the output formatters list which can write the result.
+2024-09-12 13:03:52.639 +05:30 [DBG] Selected output formatter 'Microsoft.AspNetCore.Mvc.Formatters.SystemTextJsonOutputFormatter' and content type 'application/json' to write the response.
+2024-09-12 13:03:52.641 +05:30 [INF] Executing OkObjectResult, writing value of type 'System.Boolean'.
+2024-09-12 13:03:52.644 +05:30 [INF] Executed action Backend.Controllers.DemoController.ProcessDemo (Backend) in 20399.0737ms
+2024-09-12 13:03:52.645 +05:30 [INF] Executed endpoint 'Backend.Controllers.DemoController.ProcessDemo (Backend)'
+2024-09-12 13:03:52.646 +05:30 [DBG] Endpoint 'Backend.Controllers.DemoController.ProcessDemo (Backend)' already set, skipping route matching.
+2024-09-12 13:03:52.647 +05:30 [INF] Executing endpoint 'Backend.Controllers.DemoController.ProcessDemo (Backend)'
+2024-09-12 13:03:52.648 +05:30 [INF] Route matched with {action = "ProcessDemo", controller = "Demo"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] ProcessDemo(Backend.Models.ConfirmDemo) on controller Backend.Controllers.DemoController (Backend).
+2024-09-12 13:03:52.649 +05:30 [DBG] Execution plan of authorization filters (in the following order): ["None"]
+2024-09-12 13:03:52.650 +05:30 [DBG] Execution plan of resource filters (in the following order): ["None"]
+2024-09-12 13:03:52.651 +05:30 [DBG] Execution plan of action filters (in the following order): ["Microsoft.AspNetCore.Mvc.ModelBinding.UnsupportedContentTypeFilter (Order: -3000)","Microsoft.AspNetCore.Mvc.Infrastructure.ModelStateInvalidFilter (Order: -2000)"]
+2024-09-12 13:03:52.652 +05:30 [DBG] Execution plan of exception filters (in the following order): ["None"]
+2024-09-12 13:03:52.653 +05:30 [DBG] Execution plan of result filters (in the following order): ["Microsoft.AspNetCore.Mvc.Infrastructure.ClientErrorResultFilter (Order: -2000)"]
+2024-09-12 13:03:52.655 +05:30 [DBG] Executing controller factory for controller Backend.Controllers.DemoController (Backend)
+2024-09-12 13:03:53.741 +05:30 [DBG] Executed controller factory for controller Backend.Controllers.DemoController (Backend)
+2024-09-12 13:03:53.743 +05:30 [DBG] Attempting to bind parameter 'request' of type 'Backend.Models.ConfirmDemo' ...
+2024-09-12 13:03:53.744 +05:30 [DBG] Attempting to bind parameter 'request' of type 'Backend.Models.ConfirmDemo' using the name '' in request data ...
+2024-09-12 13:03:53.746 +05:30 [DBG] Selected input formatter 'Microsoft.AspNetCore.Mvc.Formatters.SystemTextJsonInputFormatter' for content type 'application/json'.
+2024-09-12 13:03:53.755 +05:30 [DBG] JSON input formatter threw an exception: The input does not contain any JSON tokens. Expected the input to start with a valid JSON token, when isFinalBlock is true. Path: $ | LineNumber: 0 | BytePositionInLine: 0.
+2024-09-12 13:03:53.755 +05:30 [DBG] Done attempting to bind parameter 'request' of type 'Backend.Models.ConfirmDemo'.
+2024-09-12 13:03:53.756 +05:30 [DBG] Done attempting to bind parameter 'request' of type 'Backend.Models.ConfirmDemo'.
+2024-09-12 13:03:53.757 +05:30 [DBG] Attempting to validate the bound parameter 'request' of type 'Backend.Models.ConfirmDemo' ...
+2024-09-12 13:03:53.758 +05:30 [DBG] Done attempting to validate the bound parameter 'request' of type 'Backend.Models.ConfirmDemo'.
+2024-09-12 13:03:53.759 +05:30 [DBG] The request has model state errors, returning an error response.
+2024-09-12 13:03:53.760 +05:30 [DBG] Request was short circuited at action filter 'Microsoft.AspNetCore.Mvc.Infrastructure.ModelStateInvalidFilter'.
+2024-09-12 13:03:53.761 +05:30 [DBG] List of registered output formatters, in the following order: ["Microsoft.AspNetCore.Mvc.Formatters.HttpNoContentOutputFormatter","Microsoft.AspNetCore.Mvc.Formatters.StringOutputFormatter","Microsoft.AspNetCore.Mvc.Formatters.StreamOutputFormatter","Microsoft.AspNetCore.Mvc.Formatters.SystemTextJsonOutputFormatter"]
+2024-09-12 13:03:53.762 +05:30 [DBG] No information found on request to perform content negotiation.
+2024-09-12 13:03:53.763 +05:30 [DBG] Attempting to select the first output formatter in the output formatters list which supports a content type from the explicitly specified content types '["application/problem+json","application/problem+xml","application/problem+json","application/problem+xml"]'.
+2024-09-12 13:03:53.765 +05:30 [DBG] Selected output formatter 'Microsoft.AspNetCore.Mvc.Formatters.SystemTextJsonOutputFormatter' and content type 'application/problem+json' to write the response.
+2024-09-12 13:03:53.766 +05:30 [INF] Executing BadRequestObjectResult, writing value of type 'Microsoft.AspNetCore.Mvc.ValidationProblemDetails'.
+2024-09-12 13:03:53.768 +05:30 [INF] Executed action Backend.Controllers.DemoController.ProcessDemo (Backend) in 1113.4942ms
+2024-09-12 13:03:53.771 +05:30 [INF] Executed endpoint 'Backend.Controllers.DemoController.ProcessDemo (Backend)'
+2024-09-12 13:03:55.013 +05:30 [INF] HTTP POST /api/Demo/ProcessDemo responded 200 in 28039.5093 ms
+2024-09-12 13:03:55.015 +05:30 [INF] Request finished HTTP/2 POST https://localhost:7169/api/Demo/ProcessDemo - 200 null application/json; charset=utf-8 28061.1523ms
+2024-09-12 13:03:58.605 +05:30 [DBG] Connection id "0HN6IH1P9UKIQ" received FIN.
+2024-09-12 13:03:58.606 +05:30 [DBG] Connection id "0HN6IH1P9UKIQ" sending FIN because: "The Socket transport's send loop completed gracefully."
+2024-09-12 13:03:58.606 +05:30 [DBG] Connection id "0HN6IH1P9UKIQ" is closed. The last processed stream ID was 3.
+2024-09-12 13:03:58.611 +05:30 [DBG] The connection queue processing loop for 0HN6IH1P9UKIQ completed.
+2024-09-12 13:03:58.613 +05:30 [DBG] Connection id "0HN6IH1P9UKIQ" stopped.
+2024-09-12 14:19:38.888 +05:30 [DBG] Connection id "0HN6IH1P9UKIR" accepted.
+2024-09-12 14:19:38.906 +05:30 [DBG] Connection id "0HN6IH1P9UKIR" started.
+2024-09-12 14:19:38.977 +05:30 [DBG] Connection 0HN6IH1P9UKIR established using the following protocol: "Tls13"
+2024-09-12 14:19:39.006 +05:30 [INF] Request starting HTTP/2 OPTIONS https://localhost:7169/api/Demo/ProcessDemo - null null
+2024-09-12 14:19:39.019 +05:30 [DBG] OPTIONS requests are not supported
+2024-09-12 14:19:39.022 +05:30 [DBG] The request has an origin header: 'http://localhost:4200'.
+2024-09-12 14:19:39.024 +05:30 [INF] CORS policy execution successful.
+2024-09-12 14:19:39.025 +05:30 [DBG] The request is a preflight request.
+2024-09-12 14:19:39.031 +05:30 [INF] Request finished HTTP/2 OPTIONS https://localhost:7169/api/Demo/ProcessDemo - 204 null null 29.8653ms
+2024-09-12 14:19:39.031 +05:30 [INF] Request starting HTTP/2 POST https://localhost:7169/api/Demo/ProcessDemo - application/json 217
+2024-09-12 14:19:39.040 +05:30 [DBG] POST requests are not supported
+2024-09-12 14:19:39.041 +05:30 [DBG] The request has an origin header: 'http://localhost:4200'.
+2024-09-12 14:19:39.042 +05:30 [INF] CORS policy execution successful.
+2024-09-12 14:19:42.063 +05:30 [INF] Pipeline has started
+2024-09-12 14:19:42.070 +05:30 [DBG] 1 candidate(s) found for the request path '/api/Demo/ProcessDemo'
+2024-09-12 14:19:42.074 +05:30 [DBG] Endpoint 'Backend.Controllers.DemoController.ProcessDemo (Backend)' with route pattern 'api/Demo/ProcessDemo' is valid for the request path '/api/Demo/ProcessDemo'
+2024-09-12 14:19:42.077 +05:30 [DBG] Request matched endpoint 'Backend.Controllers.DemoController.ProcessDemo (Backend)'
+2024-09-12 14:19:42.081 +05:30 [INF] Executing endpoint 'Backend.Controllers.DemoController.ProcessDemo (Backend)'
+2024-09-12 14:19:42.106 +05:30 [INF] Route matched with {action = "ProcessDemo", controller = "Demo"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] ProcessDemo(Backend.Models.ConfirmDemo) on controller Backend.Controllers.DemoController (Backend).
+2024-09-12 14:19:42.110 +05:30 [DBG] Execution plan of authorization filters (in the following order): ["None"]
+2024-09-12 14:19:42.112 +05:30 [DBG] Execution plan of resource filters (in the following order): ["None"]
+2024-09-12 14:19:42.115 +05:30 [DBG] Execution plan of action filters (in the following order): ["Microsoft.AspNetCore.Mvc.ModelBinding.UnsupportedContentTypeFilter (Order: -3000)","Microsoft.AspNetCore.Mvc.Infrastructure.ModelStateInvalidFilter (Order: -2000)"]
+2024-09-12 14:19:42.117 +05:30 [DBG] Execution plan of exception filters (in the following order): ["None"]
+2024-09-12 14:19:42.121 +05:30 [DBG] Execution plan of result filters (in the following order): ["Microsoft.AspNetCore.Mvc.Infrastructure.ClientErrorResultFilter (Order: -2000)"]
+2024-09-12 14:19:42.130 +05:30 [DBG] Executing controller factory for controller Backend.Controllers.DemoController (Backend)
+2024-09-12 14:19:43.607 +05:30 [DBG] Executed controller factory for controller Backend.Controllers.DemoController (Backend)
+2024-09-12 14:19:43.616 +05:30 [DBG] Attempting to bind parameter 'request' of type 'Backend.Models.ConfirmDemo' ...
+2024-09-12 14:19:43.623 +05:30 [DBG] Attempting to bind parameter 'request' of type 'Backend.Models.ConfirmDemo' using the name '' in request data ...
+2024-09-12 14:19:43.628 +05:30 [DBG] Selected input formatter 'Microsoft.AspNetCore.Mvc.Formatters.SystemTextJsonInputFormatter' for content type 'application/json'.
+2024-09-12 14:19:43.634 +05:30 [DBG] Connection id "0HN6IH1P9UKIR", Request id "0HN6IH1P9UKIR:00000003": started reading request body.
+2024-09-12 14:19:43.637 +05:30 [DBG] Connection id "0HN6IH1P9UKIR", Request id "0HN6IH1P9UKIR:00000003": done reading request body.
+2024-09-12 14:19:43.643 +05:30 [DBG] JSON input formatter succeeded, deserializing to type 'Backend.Models.ConfirmDemo'
+2024-09-12 14:19:43.645 +05:30 [DBG] Done attempting to bind parameter 'request' of type 'Backend.Models.ConfirmDemo'.
+2024-09-12 14:19:43.647 +05:30 [DBG] Done attempting to bind parameter 'request' of type 'Backend.Models.ConfirmDemo'.
+2024-09-12 14:19:43.648 +05:30 [DBG] Attempting to validate the bound parameter 'request' of type 'Backend.Models.ConfirmDemo' ...
+2024-09-12 14:19:43.654 +05:30 [DBG] Done attempting to validate the bound parameter 'request' of type 'Backend.Models.ConfirmDemo'.
+2024-09-12 14:20:00.808 +05:30 [DBG] List of registered output formatters, in the following order: ["Microsoft.AspNetCore.Mvc.Formatters.HttpNoContentOutputFormatter","Microsoft.AspNetCore.Mvc.Formatters.StringOutputFormatter","Microsoft.AspNetCore.Mvc.Formatters.StreamOutputFormatter","Microsoft.AspNetCore.Mvc.Formatters.SystemTextJsonOutputFormatter"]
+2024-09-12 14:20:00.813 +05:30 [DBG] No information found on request to perform content negotiation.
+2024-09-12 14:20:00.815 +05:30 [DBG] Attempting to select an output formatter without using a content type as no explicit content types were specified for the response.
+2024-09-12 14:20:00.816 +05:30 [DBG] Attempting to select the first formatter in the output formatters list which can write the result.
+2024-09-12 14:20:00.817 +05:30 [DBG] Selected output formatter 'Microsoft.AspNetCore.Mvc.Formatters.SystemTextJsonOutputFormatter' and content type 'application/json' to write the response.
+2024-09-12 14:20:00.931 +05:30 [INF] Executing OkObjectResult, writing value of type 'System.Boolean'.
+2024-09-12 14:20:00.939 +05:30 [INF] Executed action Backend.Controllers.DemoController.ProcessDemo (Backend) in 18814.4431ms
+2024-09-12 14:20:00.941 +05:30 [INF] Executed endpoint 'Backend.Controllers.DemoController.ProcessDemo (Backend)'
+2024-09-12 14:20:00.944 +05:30 [DBG] Endpoint 'Backend.Controllers.DemoController.ProcessDemo (Backend)' already set, skipping route matching.
+2024-09-12 14:20:00.954 +05:30 [INF] Executing endpoint 'Backend.Controllers.DemoController.ProcessDemo (Backend)'
+2024-09-12 14:20:00.958 +05:30 [INF] Route matched with {action = "ProcessDemo", controller = "Demo"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] ProcessDemo(Backend.Models.ConfirmDemo) on controller Backend.Controllers.DemoController (Backend).
+2024-09-12 14:20:00.960 +05:30 [DBG] Execution plan of authorization filters (in the following order): ["None"]
+2024-09-12 14:20:00.962 +05:30 [DBG] Execution plan of resource filters (in the following order): ["None"]
+2024-09-12 14:20:00.964 +05:30 [DBG] Execution plan of action filters (in the following order): ["Microsoft.AspNetCore.Mvc.ModelBinding.UnsupportedContentTypeFilter (Order: -3000)","Microsoft.AspNetCore.Mvc.Infrastructure.ModelStateInvalidFilter (Order: -2000)"]
+2024-09-12 14:20:00.967 +05:30 [DBG] Execution plan of exception filters (in the following order): ["None"]
+2024-09-12 14:20:00.970 +05:30 [DBG] Execution plan of result filters (in the following order): ["Microsoft.AspNetCore.Mvc.Infrastructure.ClientErrorResultFilter (Order: -2000)"]
+2024-09-12 14:20:00.972 +05:30 [DBG] Executing controller factory for controller Backend.Controllers.DemoController (Backend)
+2024-09-12 14:20:02.143 +05:30 [DBG] Executed controller factory for controller Backend.Controllers.DemoController (Backend)
+2024-09-12 14:20:02.146 +05:30 [DBG] Attempting to bind parameter 'request' of type 'Backend.Models.ConfirmDemo' ...
+2024-09-12 14:20:02.149 +05:30 [DBG] Attempting to bind parameter 'request' of type 'Backend.Models.ConfirmDemo' using the name '' in request data ...
+2024-09-12 14:20:02.152 +05:30 [DBG] Selected input formatter 'Microsoft.AspNetCore.Mvc.Formatters.SystemTextJsonInputFormatter' for content type 'application/json'.
+2024-09-12 14:20:02.167 +05:30 [DBG] JSON input formatter threw an exception: The input does not contain any JSON tokens. Expected the input to start with a valid JSON token, when isFinalBlock is true. Path: $ | LineNumber: 0 | BytePositionInLine: 0.
+2024-09-12 14:20:02.168 +05:30 [DBG] Done attempting to bind parameter 'request' of type 'Backend.Models.ConfirmDemo'.
+2024-09-12 14:20:02.170 +05:30 [DBG] Done attempting to bind parameter 'request' of type 'Backend.Models.ConfirmDemo'.
+2024-09-12 14:20:02.174 +05:30 [DBG] Attempting to validate the bound parameter 'request' of type 'Backend.Models.ConfirmDemo' ...
+2024-09-12 14:20:02.177 +05:30 [DBG] Done attempting to validate the bound parameter 'request' of type 'Backend.Models.ConfirmDemo'.
+2024-09-12 14:20:02.180 +05:30 [DBG] The request has model state errors, returning an error response.
+2024-09-12 14:20:02.183 +05:30 [DBG] Request was short circuited at action filter 'Microsoft.AspNetCore.Mvc.Infrastructure.ModelStateInvalidFilter'.
+2024-09-12 14:20:02.185 +05:30 [DBG] List of registered output formatters, in the following order: ["Microsoft.AspNetCore.Mvc.Formatters.HttpNoContentOutputFormatter","Microsoft.AspNetCore.Mvc.Formatters.StringOutputFormatter","Microsoft.AspNetCore.Mvc.Formatters.StreamOutputFormatter","Microsoft.AspNetCore.Mvc.Formatters.SystemTextJsonOutputFormatter"]
+2024-09-12 14:20:02.189 +05:30 [DBG] No information found on request to perform content negotiation.
+2024-09-12 14:20:02.190 +05:30 [DBG] Attempting to select the first output formatter in the output formatters list which supports a content type from the explicitly specified content types '["application/problem+json","application/problem+xml","application/problem+json","application/problem+xml"]'.
+2024-09-12 14:20:02.195 +05:30 [DBG] Selected output formatter 'Microsoft.AspNetCore.Mvc.Formatters.SystemTextJsonOutputFormatter' and content type 'application/problem+json' to write the response.
+2024-09-12 14:20:02.197 +05:30 [INF] Executing BadRequestObjectResult, writing value of type 'Microsoft.AspNetCore.Mvc.ValidationProblemDetails'.
+2024-09-12 14:20:02.203 +05:30 [INF] Executed action Backend.Controllers.DemoController.ProcessDemo (Backend) in 1230.9111ms
+2024-09-12 14:20:02.206 +05:30 [INF] Executed endpoint 'Backend.Controllers.DemoController.ProcessDemo (Backend)'
+2024-09-12 14:20:04.686 +05:30 [INF] HTTP POST /api/Demo/ProcessDemo responded 200 in 25641.2772 ms
+2024-09-12 14:20:04.693 +05:30 [INF] Request finished HTTP/2 POST https://localhost:7169/api/Demo/ProcessDemo - 200 null application/json; charset=utf-8 25662.1712ms
+2024-09-12 14:20:09.986 +05:30 [DBG] Connection id "0HN6IH1P9UKIR" received FIN.
+2024-09-12 14:20:09.992 +05:30 [DBG] Connection id "0HN6IH1P9UKIR" is closed. The last processed stream ID was 3.
+2024-09-12 14:20:09.992 +05:30 [DBG] The connection queue processing loop for 0HN6IH1P9UKIR completed.
+2024-09-12 14:20:09.996 +05:30 [DBG] Connection id "0HN6IH1P9UKIR" sending FIN because: "The Socket transport's send loop completed gracefully."
+2024-09-12 14:20:10.018 +05:30 [DBG] Connection id "0HN6IH1P9UKIR" stopped.
+2024-09-12 14:21:40.228 +05:30 [DBG] Connection id "0HN6IH1P9UKIS" accepted.
+2024-09-12 14:21:40.234 +05:30 [DBG] Connection id "0HN6IH1P9UKIS" started.
+2024-09-12 14:21:40.252 +05:30 [DBG] Connection 0HN6IH1P9UKIS established using the following protocol: "Tls13"
+2024-09-12 14:21:40.266 +05:30 [INF] Request starting HTTP/2 OPTIONS https://localhost:7169/api/Demo/ProcessDemo - null null
+2024-09-12 14:21:40.287 +05:30 [DBG] OPTIONS requests are not supported
+2024-09-12 14:21:40.290 +05:30 [DBG] The request has an origin header: 'http://localhost:4200'.
+2024-09-12 14:21:40.292 +05:30 [INF] CORS policy execution successful.
+2024-09-12 14:21:40.293 +05:30 [DBG] The request is a preflight request.
+2024-09-12 14:21:40.294 +05:30 [INF] Request finished HTTP/2 OPTIONS https://localhost:7169/api/Demo/ProcessDemo - 204 null null 27.7287ms
+2024-09-12 14:21:40.298 +05:30 [INF] Request starting HTTP/2 POST https://localhost:7169/api/Demo/ProcessDemo - application/json 202
+2024-09-12 14:21:40.304 +05:30 [DBG] POST requests are not supported
+2024-09-12 14:21:40.305 +05:30 [DBG] The request has an origin header: 'http://localhost:4200'.
+2024-09-12 14:21:40.306 +05:30 [INF] CORS policy execution successful.
+2024-09-12 14:21:42.963 +05:30 [INF] Pipeline has started
+2024-09-12 14:21:42.965 +05:30 [DBG] 1 candidate(s) found for the request path '/api/Demo/ProcessDemo'
+2024-09-12 14:21:42.968 +05:30 [DBG] Endpoint 'Backend.Controllers.DemoController.ProcessDemo (Backend)' with route pattern 'api/Demo/ProcessDemo' is valid for the request path '/api/Demo/ProcessDemo'
+2024-09-12 14:21:42.972 +05:30 [DBG] Request matched endpoint 'Backend.Controllers.DemoController.ProcessDemo (Backend)'
+2024-09-12 14:21:42.974 +05:30 [INF] Executing endpoint 'Backend.Controllers.DemoController.ProcessDemo (Backend)'
+2024-09-12 14:21:42.977 +05:30 [INF] Route matched with {action = "ProcessDemo", controller = "Demo"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] ProcessDemo(Backend.Models.ConfirmDemo) on controller Backend.Controllers.DemoController (Backend).
+2024-09-12 14:21:42.981 +05:30 [DBG] Execution plan of authorization filters (in the following order): ["None"]
+2024-09-12 14:21:42.985 +05:30 [DBG] Execution plan of resource filters (in the following order): ["None"]
+2024-09-12 14:21:42.989 +05:30 [DBG] Execution plan of action filters (in the following order): ["Microsoft.AspNetCore.Mvc.ModelBinding.UnsupportedContentTypeFilter (Order: -3000)","Microsoft.AspNetCore.Mvc.Infrastructure.ModelStateInvalidFilter (Order: -2000)"]
+2024-09-12 14:21:42.994 +05:30 [DBG] Execution plan of exception filters (in the following order): ["None"]
+2024-09-12 14:21:42.997 +05:30 [DBG] Execution plan of result filters (in the following order): ["Microsoft.AspNetCore.Mvc.Infrastructure.ClientErrorResultFilter (Order: -2000)"]
+2024-09-12 14:21:43.002 +05:30 [DBG] Executing controller factory for controller Backend.Controllers.DemoController (Backend)
+2024-09-12 14:21:43.259 +05:30 [DBG] Executed controller factory for controller Backend.Controllers.DemoController (Backend)
+2024-09-12 14:21:43.262 +05:30 [DBG] Attempting to bind parameter 'request' of type 'Backend.Models.ConfirmDemo' ...
+2024-09-12 14:21:43.266 +05:30 [DBG] Attempting to bind parameter 'request' of type 'Backend.Models.ConfirmDemo' using the name '' in request data ...
+2024-09-12 14:21:43.269 +05:30 [DBG] Selected input formatter 'Microsoft.AspNetCore.Mvc.Formatters.SystemTextJsonInputFormatter' for content type 'application/json'.
+2024-09-12 14:21:43.271 +05:30 [DBG] Connection id "0HN6IH1P9UKIS", Request id "0HN6IH1P9UKIS:00000003": started reading request body.
+2024-09-12 14:21:43.273 +05:30 [DBG] Connection id "0HN6IH1P9UKIS", Request id "0HN6IH1P9UKIS:00000003": done reading request body.
+2024-09-12 14:21:43.275 +05:30 [DBG] JSON input formatter succeeded, deserializing to type 'Backend.Models.ConfirmDemo'
+2024-09-12 14:21:43.277 +05:30 [DBG] Done attempting to bind parameter 'request' of type 'Backend.Models.ConfirmDemo'.
+2024-09-12 14:21:43.280 +05:30 [DBG] Done attempting to bind parameter 'request' of type 'Backend.Models.ConfirmDemo'.
+2024-09-12 14:21:43.281 +05:30 [DBG] Attempting to validate the bound parameter 'request' of type 'Backend.Models.ConfirmDemo' ...
+2024-09-12 14:21:43.284 +05:30 [DBG] Done attempting to validate the bound parameter 'request' of type 'Backend.Models.ConfirmDemo'.
+2024-09-12 14:21:50.987 +05:30 [DBG] List of registered output formatters, in the following order: ["Microsoft.AspNetCore.Mvc.Formatters.HttpNoContentOutputFormatter","Microsoft.AspNetCore.Mvc.Formatters.StringOutputFormatter","Microsoft.AspNetCore.Mvc.Formatters.StreamOutputFormatter","Microsoft.AspNetCore.Mvc.Formatters.SystemTextJsonOutputFormatter"]
+2024-09-12 14:21:50.990 +05:30 [DBG] No information found on request to perform content negotiation.
+2024-09-12 14:21:50.991 +05:30 [DBG] Attempting to select an output formatter without using a content type as no explicit content types were specified for the response.
+2024-09-12 14:21:50.993 +05:30 [DBG] Attempting to select the first formatter in the output formatters list which can write the result.
+2024-09-12 14:21:50.994 +05:30 [DBG] Selected output formatter 'Microsoft.AspNetCore.Mvc.Formatters.SystemTextJsonOutputFormatter' and content type 'application/json' to write the response.
+2024-09-12 14:21:50.996 +05:30 [INF] Executing OkObjectResult, writing value of type 'System.Boolean'.
+2024-09-12 14:21:50.999 +05:30 [INF] Executed action Backend.Controllers.DemoController.ProcessDemo (Backend) in 7996.64ms
+2024-09-12 14:21:51.002 +05:30 [INF] Executed endpoint 'Backend.Controllers.DemoController.ProcessDemo (Backend)'
+2024-09-12 14:21:51.004 +05:30 [DBG] Endpoint 'Backend.Controllers.DemoController.ProcessDemo (Backend)' already set, skipping route matching.
+2024-09-12 14:21:51.006 +05:30 [INF] Executing endpoint 'Backend.Controllers.DemoController.ProcessDemo (Backend)'
+2024-09-12 14:21:51.010 +05:30 [INF] Route matched with {action = "ProcessDemo", controller = "Demo"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] ProcessDemo(Backend.Models.ConfirmDemo) on controller Backend.Controllers.DemoController (Backend).
+2024-09-12 14:21:51.014 +05:30 [DBG] Execution plan of authorization filters (in the following order): ["None"]
+2024-09-12 14:21:51.016 +05:30 [DBG] Execution plan of resource filters (in the following order): ["None"]
+2024-09-12 14:21:51.017 +05:30 [DBG] Execution plan of action filters (in the following order): ["Microsoft.AspNetCore.Mvc.ModelBinding.UnsupportedContentTypeFilter (Order: -3000)","Microsoft.AspNetCore.Mvc.Infrastructure.ModelStateInvalidFilter (Order: -2000)"]
+2024-09-12 14:21:51.019 +05:30 [DBG] Execution plan of exception filters (in the following order): ["None"]
+2024-09-12 14:21:51.021 +05:30 [DBG] Execution plan of result filters (in the following order): ["Microsoft.AspNetCore.Mvc.Infrastructure.ClientErrorResultFilter (Order: -2000)"]
+2024-09-12 14:21:51.023 +05:30 [DBG] Executing controller factory for controller Backend.Controllers.DemoController (Backend)
+2024-09-12 14:21:51.799 +05:30 [DBG] Executed controller factory for controller Backend.Controllers.DemoController (Backend)
+2024-09-12 14:21:51.802 +05:30 [DBG] Attempting to bind parameter 'request' of type 'Backend.Models.ConfirmDemo' ...
+2024-09-12 14:21:51.805 +05:30 [DBG] Attempting to bind parameter 'request' of type 'Backend.Models.ConfirmDemo' using the name '' in request data ...
+2024-09-12 14:21:51.808 +05:30 [DBG] Selected input formatter 'Microsoft.AspNetCore.Mvc.Formatters.SystemTextJsonInputFormatter' for content type 'application/json'.
+2024-09-12 14:21:51.813 +05:30 [DBG] JSON input formatter threw an exception: The input does not contain any JSON tokens. Expected the input to start with a valid JSON token, when isFinalBlock is true. Path: $ | LineNumber: 0 | BytePositionInLine: 0.
+2024-09-12 14:21:51.815 +05:30 [DBG] Done attempting to bind parameter 'request' of type 'Backend.Models.ConfirmDemo'.
+2024-09-12 14:21:51.817 +05:30 [DBG] Done attempting to bind parameter 'request' of type 'Backend.Models.ConfirmDemo'.
+2024-09-12 14:21:51.819 +05:30 [DBG] Attempting to validate the bound parameter 'request' of type 'Backend.Models.ConfirmDemo' ...
+2024-09-12 14:21:51.822 +05:30 [DBG] Done attempting to validate the bound parameter 'request' of type 'Backend.Models.ConfirmDemo'.
+2024-09-12 14:21:51.824 +05:30 [DBG] The request has model state errors, returning an error response.
+2024-09-12 14:21:51.826 +05:30 [DBG] Request was short circuited at action filter 'Microsoft.AspNetCore.Mvc.Infrastructure.ModelStateInvalidFilter'.
+2024-09-12 14:21:51.828 +05:30 [DBG] List of registered output formatters, in the following order: ["Microsoft.AspNetCore.Mvc.Formatters.HttpNoContentOutputFormatter","Microsoft.AspNetCore.Mvc.Formatters.StringOutputFormatter","Microsoft.AspNetCore.Mvc.Formatters.StreamOutputFormatter","Microsoft.AspNetCore.Mvc.Formatters.SystemTextJsonOutputFormatter"]
+2024-09-12 14:21:51.842 +05:30 [DBG] No information found on request to perform content negotiation.
+2024-09-12 14:21:51.844 +05:30 [DBG] Attempting to select the first output formatter in the output formatters list which supports a content type from the explicitly specified content types '["application/problem+json","application/problem+xml","application/problem+json","application/problem+xml"]'.
+2024-09-12 14:21:51.848 +05:30 [DBG] Selected output formatter 'Microsoft.AspNetCore.Mvc.Formatters.SystemTextJsonOutputFormatter' and content type 'application/problem+json' to write the response.
+2024-09-12 14:21:51.850 +05:30 [INF] Executing BadRequestObjectResult, writing value of type 'Microsoft.AspNetCore.Mvc.ValidationProblemDetails'.
+2024-09-12 14:21:51.853 +05:30 [INF] Executed action Backend.Controllers.DemoController.ProcessDemo (Backend) in 830.2383ms
+2024-09-12 14:21:51.856 +05:30 [INF] Executed endpoint 'Backend.Controllers.DemoController.ProcessDemo (Backend)'
+2024-09-12 14:21:52.454 +05:30 [INF] HTTP POST /api/Demo/ProcessDemo responded 200 in 12146.6218 ms
+2024-09-12 14:21:52.457 +05:30 [INF] Request finished HTTP/2 POST https://localhost:7169/api/Demo/ProcessDemo - 200 null application/json; charset=utf-8 12160.1879ms
+2024-09-12 14:22:00.117 +05:30 [DBG] Connection id "0HN6IH1P9UKIS" received FIN.
+2024-09-12 14:22:00.121 +05:30 [DBG] Connection id "0HN6IH1P9UKIS" is closed. The last processed stream ID was 3.
+2024-09-12 14:22:00.121 +05:30 [DBG] The connection queue processing loop for 0HN6IH1P9UKIS completed.
+2024-09-12 14:22:00.125 +05:30 [DBG] Connection id "0HN6IH1P9UKIS" sending FIN because: "The Socket transport's send loop completed gracefully."
+2024-09-12 14:22:00.139 +05:30 [DBG] Connection id "0HN6IH1P9UKIS" stopped.
+2024-09-12 14:32:09.092 +05:30 [DBG] Registered model binder providers, in the following order: ["Microsoft.AspNetCore.Mvc.ModelBinding.Binders.BinderTypeModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.ServicesModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.BodyModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.HeaderModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.FloatingPointTypeModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.EnumTypeModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.DateTimeModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.SimpleTypeModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.TryParseModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.CancellationTokenModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.ByteArrayModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.FormFileModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.FormCollectionModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.KeyValuePairModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.DictionaryModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.ArrayModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.CollectionModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.ComplexObjectModelBinderProvider"]
+2024-09-12 14:32:09.349 +05:30 [DBG] Hosting starting
+2024-09-12 14:32:10.091 +05:30 [INF] Now listening on: https://localhost:7169
+2024-09-12 14:32:10.093 +05:30 [INF] Now listening on: http://localhost:5064
+2024-09-12 14:32:10.094 +05:30 [DBG] Loaded hosting startup assembly Backend
+2024-09-12 14:32:10.096 +05:30 [DBG] Loaded hosting startup assembly Microsoft.WebTools.ApiEndpointDiscovery
+2024-09-12 14:32:10.098 +05:30 [DBG] Loaded hosting startup assembly Microsoft.AspNetCore.Watch.BrowserRefresh
+2024-09-12 14:32:10.099 +05:30 [DBG] Loaded hosting startup assembly Microsoft.WebTools.BrowserLink.Net
+2024-09-12 14:32:10.216 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2024-09-12 14:32:10.220 +05:30 [INF] Hosting environment: Development
+2024-09-12 14:32:10.223 +05:30 [INF] Content root path: D:\TeachingSoftware\eLearningServer
+2024-09-12 14:32:10.226 +05:30 [DBG] Hosting started
+2024-09-12 14:32:10.304 +05:30 [DBG] Connection id "0HN6J16AUIMU2" received FIN.
+2024-09-12 14:32:10.321 +05:30 [DBG] Connection id "0HN6J16AUIMU2" accepted.
+2024-09-12 14:32:10.327 +05:30 [DBG] Connection id "0HN6J16AUIMU2" started.
+2024-09-12 14:32:10.389 +05:30 [DBG] Failed to authenticate HTTPS connection.
+System.IO.IOException: Received an unexpected EOF or 0 bytes from the transport stream.
+   at System.Net.Security.SslStream.ReceiveHandshakeFrameAsync[TIOAdapter](CancellationToken cancellationToken)
+   at System.Net.Security.SslStream.ForceAuthenticationAsync[TIOAdapter](Boolean receiveFirst, Byte[] reAuthenticationData, CancellationToken cancellationToken)
+   at System.Net.Security.SslStream.ProcessAuthenticationWithTelemetryAsync(Boolean isAsync, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Https.Internal.HttpsConnectionMiddleware.OnConnectionAsync(ConnectionContext context)
+2024-09-12 14:32:10.452 +05:30 [DBG] Connection id "0HN6J16AUIMU2" stopped.
+2024-09-12 14:32:10.469 +05:30 [DBG] Connection id "0HN6J16AUIMU2" sending FIN because: "The Socket transport's send loop completed gracefully."
+2024-09-12 14:32:10.947 +05:30 [DBG] Connection id "0HN6J16AUIMU3" accepted.
+2024-09-12 14:32:10.991 +05:30 [DBG] Connection id "0HN6J16AUIMU3" started.
+2024-09-12 14:32:11.184 +05:30 [DBG] Connection 0HN6J16AUIMU3 established using the following protocol: "Tls13"
+2024-09-12 14:32:11.555 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7169/swagger/index.html - null null
+2024-09-12 14:32:11.860 +05:30 [DBG] Wildcard detected, all requests with hosts will be allowed.
+2024-09-12 14:32:12.012 +05:30 [DBG] Response markup is scheduled to include Browser Link script injection.
+2024-09-12 14:32:12.016 +05:30 [DBG] Response markup is scheduled to include browser refresh script injection.
+2024-09-12 14:32:12.053 +05:30 [DBG] Response markup was updated to include Browser Link script injection.
+2024-09-12 14:32:12.059 +05:30 [DBG] Response markup was updated to include browser refresh script injection.
+2024-09-12 14:32:12.079 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7169/swagger/index.html - 200 null text/html;charset=utf-8 536.0311ms
+2024-09-12 14:32:12.084 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7169/_framework/aspnetcore-browser-refresh.js - null null
+2024-09-12 14:32:12.090 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7169/_vs/browserLink - null null
+2024-09-12 14:32:12.130 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7169/_framework/aspnetcore-browser-refresh.js - 200 13750 application/javascript; charset=utf-8 46.0423ms
+2024-09-12 14:32:12.265 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7169/_vs/browserLink - 200 null text/javascript; charset=UTF-8 179.5188ms
+2024-09-12 14:32:12.401 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7169/swagger/v1/swagger.json - null null
+2024-09-12 14:32:12.667 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7169/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 266.5818ms
+2024-09-12 14:32:15.968 +05:30 [DBG] Connection id "0HN6J16AUIMU3" received FIN.
+2024-09-12 14:32:15.979 +05:30 [DBG] The connection queue processing loop for 0HN6J16AUIMU3 completed.
+2024-09-12 14:32:15.985 +05:30 [DBG] Connection id "0HN6J16AUIMU3" is closed. The last processed stream ID was 7.
+2024-09-12 14:32:15.988 +05:30 [DBG] Connection id "0HN6J16AUIMU3" sending FIN because: "The Socket transport's send loop completed gracefully."
+2024-09-12 14:32:16.000 +05:30 [DBG] Connection id "0HN6J16AUIMU3" stopped.
+2024-09-12 14:36:16.708 +05:30 [DBG] Connection id "0HN6J16AUIMU4" accepted.
+2024-09-12 14:36:16.721 +05:30 [DBG] Connection id "0HN6J16AUIMU4" started.
+2024-09-12 14:36:16.741 +05:30 [DBG] Connection 0HN6J16AUIMU4 established using the following protocol: "Tls13"
+2024-09-12 14:36:16.749 +05:30 [INF] Request starting HTTP/2 OPTIONS https://localhost:7169/api/Demo/ProcessDemo - null null
+2024-09-12 14:36:16.767 +05:30 [DBG] OPTIONS requests are not supported
+2024-09-12 14:36:16.771 +05:30 [DBG] The request has an origin header: 'http://localhost:4200'.
+2024-09-12 14:36:16.774 +05:30 [INF] CORS policy execution successful.
+2024-09-12 14:36:16.778 +05:30 [DBG] The request is a preflight request.
+2024-09-12 14:36:16.781 +05:30 [INF] Request finished HTTP/2 OPTIONS https://localhost:7169/api/Demo/ProcessDemo - 204 null null 31.7356ms
+2024-09-12 14:36:16.785 +05:30 [INF] Request starting HTTP/2 POST https://localhost:7169/api/Demo/ProcessDemo - application/json 270
+2024-09-12 14:36:16.791 +05:30 [DBG] POST requests are not supported
+2024-09-12 14:36:16.794 +05:30 [DBG] The request has an origin header: 'http://localhost:4200'.
+2024-09-12 14:36:16.795 +05:30 [INF] CORS policy execution successful.
+2024-09-12 14:36:19.476 +05:30 [INF] Pipeline has started
+2024-09-12 14:36:19.531 +05:30 [DBG] 1 candidate(s) found for the request path '/api/Demo/ProcessDemo'
+2024-09-12 14:36:19.539 +05:30 [DBG] Endpoint 'Backend.Controllers.DemoController.ProcessDemo (Backend)' with route pattern 'api/Demo/ProcessDemo' is valid for the request path '/api/Demo/ProcessDemo'
+2024-09-12 14:36:19.544 +05:30 [DBG] Request matched endpoint 'Backend.Controllers.DemoController.ProcessDemo (Backend)'
+2024-09-12 14:36:19.550 +05:30 [INF] Executing endpoint 'Backend.Controllers.DemoController.ProcessDemo (Backend)'
+2024-09-12 14:36:19.629 +05:30 [INF] Route matched with {action = "ProcessDemo", controller = "Demo"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] ProcessDemo(Backend.Models.ConfirmDemo) on controller Backend.Controllers.DemoController (Backend).
+2024-09-12 14:36:19.638 +05:30 [DBG] Execution plan of authorization filters (in the following order): ["None"]
+2024-09-12 14:36:19.640 +05:30 [DBG] Execution plan of resource filters (in the following order): ["None"]
+2024-09-12 14:36:19.644 +05:30 [DBG] Execution plan of action filters (in the following order): ["Microsoft.AspNetCore.Mvc.ModelBinding.UnsupportedContentTypeFilter (Order: -3000)","Microsoft.AspNetCore.Mvc.Infrastructure.ModelStateInvalidFilter (Order: -2000)"]
+2024-09-12 14:36:19.647 +05:30 [DBG] Execution plan of exception filters (in the following order): ["None"]
+2024-09-12 14:36:19.650 +05:30 [DBG] Execution plan of result filters (in the following order): ["Microsoft.AspNetCore.Mvc.Infrastructure.ClientErrorResultFilter (Order: -2000)"]
+2024-09-12 14:36:19.656 +05:30 [DBG] Executing controller factory for controller Backend.Controllers.DemoController (Backend)
+2024-09-12 14:36:21.596 +05:30 [DBG] Executed controller factory for controller Backend.Controllers.DemoController (Backend)
+2024-09-12 14:36:21.639 +05:30 [DBG] Attempting to bind parameter 'request' of type 'Backend.Models.ConfirmDemo' ...
+2024-09-12 14:36:21.647 +05:30 [DBG] Attempting to bind parameter 'request' of type 'Backend.Models.ConfirmDemo' using the name '' in request data ...
+2024-09-12 14:36:21.654 +05:30 [DBG] Selected input formatter 'Microsoft.AspNetCore.Mvc.Formatters.SystemTextJsonInputFormatter' for content type 'application/json'.
+2024-09-12 14:36:21.671 +05:30 [DBG] Connection id "0HN6J16AUIMU4", Request id "0HN6J16AUIMU4:00000003": started reading request body.
+2024-09-12 14:36:21.674 +05:30 [DBG] Connection id "0HN6J16AUIMU4", Request id "0HN6J16AUIMU4:00000003": done reading request body.
+2024-09-12 14:36:21.701 +05:30 [DBG] JSON input formatter succeeded, deserializing to type 'Backend.Models.ConfirmDemo'
+2024-09-12 14:36:21.704 +05:30 [DBG] Done attempting to bind parameter 'request' of type 'Backend.Models.ConfirmDemo'.
+2024-09-12 14:36:21.706 +05:30 [DBG] Done attempting to bind parameter 'request' of type 'Backend.Models.ConfirmDemo'.
+2024-09-12 14:36:21.708 +05:30 [DBG] Attempting to validate the bound parameter 'request' of type 'Backend.Models.ConfirmDemo' ...
+2024-09-12 14:36:21.742 +05:30 [DBG] Done attempting to validate the bound parameter 'request' of type 'Backend.Models.ConfirmDemo'.
+2024-09-12 14:43:49.962 +05:30 [DBG] Registered model binder providers, in the following order: ["Microsoft.AspNetCore.Mvc.ModelBinding.Binders.BinderTypeModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.ServicesModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.BodyModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.HeaderModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.FloatingPointTypeModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.EnumTypeModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.DateTimeModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.SimpleTypeModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.TryParseModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.CancellationTokenModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.ByteArrayModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.FormFileModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.FormCollectionModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.KeyValuePairModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.DictionaryModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.ArrayModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.CollectionModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.ComplexObjectModelBinderProvider"]
+2024-09-12 14:43:50.126 +05:30 [DBG] Hosting starting
+2024-09-12 14:43:50.553 +05:30 [INF] Now listening on: https://localhost:7169
+2024-09-12 14:43:50.555 +05:30 [INF] Now listening on: http://localhost:5064
+2024-09-12 14:43:50.556 +05:30 [DBG] Loaded hosting startup assembly Backend
+2024-09-12 14:43:50.558 +05:30 [DBG] Loaded hosting startup assembly Microsoft.WebTools.ApiEndpointDiscovery
+2024-09-12 14:43:50.559 +05:30 [DBG] Loaded hosting startup assembly Microsoft.AspNetCore.Watch.BrowserRefresh
+2024-09-12 14:43:50.560 +05:30 [DBG] Loaded hosting startup assembly Microsoft.WebTools.BrowserLink.Net
+2024-09-12 14:43:50.639 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2024-09-12 14:43:50.641 +05:30 [INF] Hosting environment: Development
+2024-09-12 14:43:50.643 +05:30 [INF] Content root path: D:\TeachingSoftware\eLearningServer
+2024-09-12 14:43:50.644 +05:30 [DBG] Hosting started
+2024-09-12 14:43:50.859 +05:30 [DBG] Connection id "0HN6J1CRNJ7V0" received FIN.
+2024-09-12 14:43:50.876 +05:30 [DBG] Connection id "0HN6J1CRNJ7V0" accepted.
+2024-09-12 14:43:50.882 +05:30 [DBG] Connection id "0HN6J1CRNJ7V0" started.
+2024-09-12 14:43:50.927 +05:30 [DBG] Failed to authenticate HTTPS connection.
+System.IO.IOException: Received an unexpected EOF or 0 bytes from the transport stream.
+   at System.Net.Security.SslStream.ReceiveHandshakeFrameAsync[TIOAdapter](CancellationToken cancellationToken)
+   at System.Net.Security.SslStream.ForceAuthenticationAsync[TIOAdapter](Boolean receiveFirst, Byte[] reAuthenticationData, CancellationToken cancellationToken)
+   at System.Net.Security.SslStream.ProcessAuthenticationWithTelemetryAsync(Boolean isAsync, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Https.Internal.HttpsConnectionMiddleware.OnConnectionAsync(ConnectionContext context)
+2024-09-12 14:43:50.985 +05:30 [DBG] Connection id "0HN6J1CRNJ7V0" stopped.
+2024-09-12 14:43:51.000 +05:30 [DBG] Connection id "0HN6J1CRNJ7V0" sending FIN because: "The Socket transport's send loop completed gracefully."
+2024-09-12 14:43:51.322 +05:30 [DBG] Connection id "0HN6J1CRNJ7V1" accepted.
+2024-09-12 14:43:51.343 +05:30 [DBG] Connection id "0HN6J1CRNJ7V1" started.
+2024-09-12 14:43:51.516 +05:30 [DBG] Connection 0HN6J1CRNJ7V1 established using the following protocol: "Tls13"
+2024-09-12 14:43:51.675 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7169/swagger/index.html - null null
+2024-09-12 14:43:51.893 +05:30 [DBG] Wildcard detected, all requests with hosts will be allowed.
+2024-09-12 14:43:52.017 +05:30 [DBG] Response markup is scheduled to include Browser Link script injection.
+2024-09-12 14:43:52.022 +05:30 [DBG] Response markup is scheduled to include browser refresh script injection.
+2024-09-12 14:43:52.059 +05:30 [DBG] Response markup was updated to include Browser Link script injection.
+2024-09-12 14:43:52.063 +05:30 [DBG] Response markup was updated to include browser refresh script injection.
+2024-09-12 14:43:52.083 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7169/swagger/index.html - 200 null text/html;charset=utf-8 409.3065ms
+2024-09-12 14:43:52.102 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7169/_framework/aspnetcore-browser-refresh.js - null null
+2024-09-12 14:43:52.102 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7169/_vs/browserLink - null null
+2024-09-12 14:43:52.149 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7169/_framework/aspnetcore-browser-refresh.js - 200 13750 application/javascript; charset=utf-8 46.4237ms
+2024-09-12 14:43:52.250 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7169/_vs/browserLink - 200 null text/javascript; charset=UTF-8 147.4113ms
+2024-09-12 14:43:52.418 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7169/swagger/v1/swagger.json - null null
+2024-09-12 14:43:52.666 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7169/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 249.0585ms
+2024-09-12 14:43:56.154 +05:30 [DBG] Connection id "0HN6J1CRNJ7V2" accepted.
+2024-09-12 14:43:56.157 +05:30 [DBG] Connection id "0HN6J1CRNJ7V2" started.
+2024-09-12 14:43:56.170 +05:30 [DBG] Connection 0HN6J1CRNJ7V2 established using the following protocol: "Tls13"
+2024-09-12 14:43:56.177 +05:30 [INF] Request starting HTTP/2 OPTIONS https://localhost:7169/api/Demo/ProcessDemo - null null
+2024-09-12 14:43:56.187 +05:30 [DBG] OPTIONS requests are not supported
+2024-09-12 14:43:56.190 +05:30 [DBG] The request has an origin header: 'http://localhost:4200'.
+2024-09-12 14:43:56.194 +05:30 [INF] CORS policy execution successful.
+2024-09-12 14:43:56.198 +05:30 [DBG] The request is a preflight request.
+2024-09-12 14:43:56.201 +05:30 [INF] Request finished HTTP/2 OPTIONS https://localhost:7169/api/Demo/ProcessDemo - 204 null null 24.6619ms
+2024-09-12 14:43:56.206 +05:30 [INF] Request starting HTTP/2 POST https://localhost:7169/api/Demo/ProcessDemo - application/json 270
+2024-09-12 14:43:56.217 +05:30 [DBG] POST requests are not supported
+2024-09-12 14:43:56.220 +05:30 [DBG] The request has an origin header: 'http://localhost:4200'.
+2024-09-12 14:43:56.222 +05:30 [INF] CORS policy execution successful.
+2024-09-12 14:43:58.375 +05:30 [DBG] Connection id "0HN6J1CRNJ7V1" received FIN.
+2024-09-12 14:43:59.007 +05:30 [INF] Pipeline has started
+2024-09-12 14:43:59.012 +05:30 [DBG] The connection queue processing loop for 0HN6J1CRNJ7V1 completed.
+2024-09-12 14:43:59.019 +05:30 [DBG] Connection id "0HN6J1CRNJ7V1" is closed. The last processed stream ID was 7.
+2024-09-12 14:43:59.023 +05:30 [DBG] Connection id "0HN6J1CRNJ7V1" sending FIN because: "The Socket transport's send loop completed gracefully."
+2024-09-12 14:43:59.042 +05:30 [DBG] Connection id "0HN6J1CRNJ7V1" stopped.
+2024-09-12 14:43:59.065 +05:30 [DBG] 1 candidate(s) found for the request path '/api/Demo/ProcessDemo'
+2024-09-12 14:43:59.071 +05:30 [DBG] Endpoint 'Backend.Controllers.DemoController.ProcessDemo (Backend)' with route pattern 'api/Demo/ProcessDemo' is valid for the request path '/api/Demo/ProcessDemo'
+2024-09-12 14:43:59.075 +05:30 [DBG] Request matched endpoint 'Backend.Controllers.DemoController.ProcessDemo (Backend)'
+2024-09-12 14:43:59.079 +05:30 [INF] Executing endpoint 'Backend.Controllers.DemoController.ProcessDemo (Backend)'
+2024-09-12 14:43:59.132 +05:30 [INF] Route matched with {action = "ProcessDemo", controller = "Demo"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] ProcessDemo(Backend.Models.ConfirmDemo) on controller Backend.Controllers.DemoController (Backend).
+2024-09-12 14:43:59.139 +05:30 [DBG] Execution plan of authorization filters (in the following order): ["None"]
+2024-09-12 14:43:59.141 +05:30 [DBG] Execution plan of resource filters (in the following order): ["None"]
+2024-09-12 14:43:59.143 +05:30 [DBG] Execution plan of action filters (in the following order): ["Microsoft.AspNetCore.Mvc.ModelBinding.UnsupportedContentTypeFilter (Order: -3000)","Microsoft.AspNetCore.Mvc.Infrastructure.ModelStateInvalidFilter (Order: -2000)"]
+2024-09-12 14:43:59.147 +05:30 [DBG] Execution plan of exception filters (in the following order): ["None"]
+2024-09-12 14:43:59.150 +05:30 [DBG] Execution plan of result filters (in the following order): ["Microsoft.AspNetCore.Mvc.Infrastructure.ClientErrorResultFilter (Order: -2000)"]
+2024-09-12 14:43:59.155 +05:30 [DBG] Executing controller factory for controller Backend.Controllers.DemoController (Backend)
+2024-09-12 14:44:00.109 +05:30 [DBG] Executed controller factory for controller Backend.Controllers.DemoController (Backend)
+2024-09-12 14:44:00.147 +05:30 [DBG] Attempting to bind parameter 'request' of type 'Backend.Models.ConfirmDemo' ...
+2024-09-12 14:44:00.154 +05:30 [DBG] Attempting to bind parameter 'request' of type 'Backend.Models.ConfirmDemo' using the name '' in request data ...
+2024-09-12 14:44:00.160 +05:30 [DBG] Selected input formatter 'Microsoft.AspNetCore.Mvc.Formatters.SystemTextJsonInputFormatter' for content type 'application/json'.
+2024-09-12 14:44:00.176 +05:30 [DBG] Connection id "0HN6J1CRNJ7V2", Request id "0HN6J1CRNJ7V2:00000003": started reading request body.
+2024-09-12 14:44:00.181 +05:30 [DBG] Connection id "0HN6J1CRNJ7V2", Request id "0HN6J1CRNJ7V2:00000003": done reading request body.
+2024-09-12 14:44:00.201 +05:30 [DBG] JSON input formatter succeeded, deserializing to type 'Backend.Models.ConfirmDemo'
+2024-09-12 14:44:00.204 +05:30 [DBG] Done attempting to bind parameter 'request' of type 'Backend.Models.ConfirmDemo'.
+2024-09-12 14:44:00.207 +05:30 [DBG] Done attempting to bind parameter 'request' of type 'Backend.Models.ConfirmDemo'.
+2024-09-12 14:44:00.210 +05:30 [DBG] Attempting to validate the bound parameter 'request' of type 'Backend.Models.ConfirmDemo' ...
+2024-09-12 14:44:00.246 +05:30 [DBG] Done attempting to validate the bound parameter 'request' of type 'Backend.Models.ConfirmDemo'.
+2024-09-12 14:44:13.955 +05:30 [DBG] List of registered output formatters, in the following order: ["Microsoft.AspNetCore.Mvc.Formatters.HttpNoContentOutputFormatter","Microsoft.AspNetCore.Mvc.Formatters.StringOutputFormatter","Microsoft.AspNetCore.Mvc.Formatters.StreamOutputFormatter","Microsoft.AspNetCore.Mvc.Formatters.SystemTextJsonOutputFormatter"]
+2024-09-12 14:44:13.965 +05:30 [DBG] No information found on request to perform content negotiation.
+2024-09-12 14:44:13.966 +05:30 [DBG] Attempting to select an output formatter without using a content type as no explicit content types were specified for the response.
+2024-09-12 14:44:13.967 +05:30 [DBG] Attempting to select the first formatter in the output formatters list which can write the result.
+2024-09-12 14:44:13.970 +05:30 [DBG] Selected output formatter 'Microsoft.AspNetCore.Mvc.Formatters.SystemTextJsonOutputFormatter' and content type 'application/json' to write the response.
+2024-09-12 14:44:13.972 +05:30 [INF] Executing OkObjectResult, writing value of type 'System.Boolean'.
+2024-09-12 14:44:14.002 +05:30 [INF] Executed action Backend.Controllers.DemoController.ProcessDemo (Backend) in 14840.534ms
+2024-09-12 14:44:14.005 +05:30 [INF] Executed endpoint 'Backend.Controllers.DemoController.ProcessDemo (Backend)'
+2024-09-12 14:44:14.008 +05:30 [DBG] Endpoint 'Backend.Controllers.DemoController.ProcessDemo (Backend)' already set, skipping route matching.
+2024-09-12 14:44:14.009 +05:30 [INF] Executing endpoint 'Backend.Controllers.DemoController.ProcessDemo (Backend)'
+2024-09-12 14:44:14.012 +05:30 [INF] Route matched with {action = "ProcessDemo", controller = "Demo"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] ProcessDemo(Backend.Models.ConfirmDemo) on controller Backend.Controllers.DemoController (Backend).
+2024-09-12 14:44:14.016 +05:30 [DBG] Execution plan of authorization filters (in the following order): ["None"]
+2024-09-12 14:44:14.018 +05:30 [DBG] Execution plan of resource filters (in the following order): ["None"]
+2024-09-12 14:44:14.020 +05:30 [DBG] Execution plan of action filters (in the following order): ["Microsoft.AspNetCore.Mvc.ModelBinding.UnsupportedContentTypeFilter (Order: -3000)","Microsoft.AspNetCore.Mvc.Infrastructure.ModelStateInvalidFilter (Order: -2000)"]
+2024-09-12 14:44:14.022 +05:30 [DBG] Execution plan of exception filters (in the following order): ["None"]
+2024-09-12 14:44:14.024 +05:30 [DBG] Execution plan of result filters (in the following order): ["Microsoft.AspNetCore.Mvc.Infrastructure.ClientErrorResultFilter (Order: -2000)"]
+2024-09-12 14:44:14.026 +05:30 [DBG] Executing controller factory for controller Backend.Controllers.DemoController (Backend)
+2024-09-12 14:44:15.170 +05:30 [DBG] Executed controller factory for controller Backend.Controllers.DemoController (Backend)
+2024-09-12 14:44:15.176 +05:30 [DBG] Attempting to bind parameter 'request' of type 'Backend.Models.ConfirmDemo' ...
+2024-09-12 14:44:15.179 +05:30 [DBG] Attempting to bind parameter 'request' of type 'Backend.Models.ConfirmDemo' using the name '' in request data ...
+2024-09-12 14:44:15.181 +05:30 [DBG] Selected input formatter 'Microsoft.AspNetCore.Mvc.Formatters.SystemTextJsonInputFormatter' for content type 'application/json'.
+2024-09-12 14:44:15.192 +05:30 [DBG] JSON input formatter threw an exception: The input does not contain any JSON tokens. Expected the input to start with a valid JSON token, when isFinalBlock is true. Path: $ | LineNumber: 0 | BytePositionInLine: 0.
+2024-09-12 14:44:15.194 +05:30 [DBG] Done attempting to bind parameter 'request' of type 'Backend.Models.ConfirmDemo'.
+2024-09-12 14:44:15.196 +05:30 [DBG] Done attempting to bind parameter 'request' of type 'Backend.Models.ConfirmDemo'.
+2024-09-12 14:44:15.198 +05:30 [DBG] Attempting to validate the bound parameter 'request' of type 'Backend.Models.ConfirmDemo' ...
+2024-09-12 14:44:15.203 +05:30 [DBG] Done attempting to validate the bound parameter 'request' of type 'Backend.Models.ConfirmDemo'.
+2024-09-12 14:44:15.206 +05:30 [DBG] The request has model state errors, returning an error response.
+2024-09-12 14:44:15.211 +05:30 [DBG] Request was short circuited at action filter 'Microsoft.AspNetCore.Mvc.Infrastructure.ModelStateInvalidFilter'.
+2024-09-12 14:44:15.213 +05:30 [DBG] List of registered output formatters, in the following order: ["Microsoft.AspNetCore.Mvc.Formatters.HttpNoContentOutputFormatter","Microsoft.AspNetCore.Mvc.Formatters.StringOutputFormatter","Microsoft.AspNetCore.Mvc.Formatters.StreamOutputFormatter","Microsoft.AspNetCore.Mvc.Formatters.SystemTextJsonOutputFormatter"]
+2024-09-12 14:44:15.216 +05:30 [DBG] No information found on request to perform content negotiation.
+2024-09-12 14:44:15.219 +05:30 [DBG] Attempting to select the first output formatter in the output formatters list which supports a content type from the explicitly specified content types '["application/problem+json","application/problem+xml","application/problem+json","application/problem+xml"]'.
+2024-09-12 14:44:15.223 +05:30 [DBG] Selected output formatter 'Microsoft.AspNetCore.Mvc.Formatters.SystemTextJsonOutputFormatter' and content type 'application/problem+json' to write the response.
+2024-09-12 14:44:15.225 +05:30 [INF] Executing BadRequestObjectResult, writing value of type 'Microsoft.AspNetCore.Mvc.ValidationProblemDetails'.
+2024-09-12 14:44:15.230 +05:30 [INF] Executed action Backend.Controllers.DemoController.ProcessDemo (Backend) in 1204.2577ms
+2024-09-12 14:44:15.235 +05:30 [INF] Executed endpoint 'Backend.Controllers.DemoController.ProcessDemo (Backend)'
+2024-09-12 14:44:16.510 +05:30 [INF] HTTP POST /api/Demo/ProcessDemo responded 200 in 20280.5361 ms
+2024-09-12 14:44:16.517 +05:30 [INF] Request finished HTTP/2 POST https://localhost:7169/api/Demo/ProcessDemo - 200 null application/json; charset=utf-8 20311.6387ms
+2024-09-12 14:44:16.915 +05:30 [DBG] Connection id "0HN6J1CRNJ7V2" received FIN.
+2024-09-12 14:44:16.917 +05:30 [DBG] Connection id "0HN6J1CRNJ7V2" is closed. The last processed stream ID was 3.
+2024-09-12 14:44:16.917 +05:30 [DBG] The connection queue processing loop for 0HN6J1CRNJ7V2 completed.
+2024-09-12 14:44:16.919 +05:30 [DBG] Connection id "0HN6J1CRNJ7V2" sending FIN because: "The Socket transport's send loop completed gracefully."
+2024-09-12 14:44:16.928 +05:30 [DBG] Connection id "0HN6J1CRNJ7V2" stopped.
+2024-09-12 14:46:08.694 +05:30 [DBG] Registered model binder providers, in the following order: ["Microsoft.AspNetCore.Mvc.ModelBinding.Binders.BinderTypeModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.ServicesModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.BodyModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.HeaderModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.FloatingPointTypeModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.EnumTypeModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.DateTimeModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.SimpleTypeModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.TryParseModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.CancellationTokenModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.ByteArrayModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.FormFileModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.FormCollectionModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.KeyValuePairModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.DictionaryModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.ArrayModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.CollectionModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.ComplexObjectModelBinderProvider"]
+2024-09-12 14:46:08.853 +05:30 [DBG] Hosting starting
+2024-09-12 14:46:09.143 +05:30 [INF] Now listening on: https://localhost:7169
+2024-09-12 14:46:09.144 +05:30 [INF] Now listening on: http://localhost:5064
+2024-09-12 14:46:09.145 +05:30 [DBG] Loaded hosting startup assembly Backend
+2024-09-12 14:46:09.146 +05:30 [DBG] Loaded hosting startup assembly Microsoft.WebTools.ApiEndpointDiscovery
+2024-09-12 14:46:09.146 +05:30 [DBG] Loaded hosting startup assembly Microsoft.AspNetCore.Watch.BrowserRefresh
+2024-09-12 14:46:09.147 +05:30 [DBG] Loaded hosting startup assembly Microsoft.WebTools.BrowserLink.Net
+2024-09-12 14:46:09.215 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2024-09-12 14:46:09.218 +05:30 [INF] Hosting environment: Development
+2024-09-12 14:46:09.219 +05:30 [INF] Content root path: D:\TeachingSoftware\eLearningServer
+2024-09-12 14:46:09.221 +05:30 [DBG] Hosting started
+2024-09-12 14:46:09.521 +05:30 [DBG] Connection id "0HN6J1E51VG1A" accepted.
+2024-09-12 14:46:09.521 +05:30 [DBG] Connection id "0HN6J1E51VG19" accepted.
+2024-09-12 14:46:09.525 +05:30 [DBG] Connection id "0HN6J1E51VG1A" started.
+2024-09-12 14:46:09.525 +05:30 [DBG] Connection id "0HN6J1E51VG19" started.
+2024-09-12 14:46:09.561 +05:30 [DBG] Connection id "0HN6J1E51VG19" received FIN.
+2024-09-12 14:46:09.561 +05:30 [DBG] Connection id "0HN6J1E51VG1A" received FIN.
+2024-09-12 14:46:09.582 +05:30 [DBG] Failed to authenticate HTTPS connection.
+System.IO.IOException: Received an unexpected EOF or 0 bytes from the transport stream.
+   at System.Net.Security.SslStream.ReceiveHandshakeFrameAsync[TIOAdapter](CancellationToken cancellationToken)
+   at System.Net.Security.SslStream.ForceAuthenticationAsync[TIOAdapter](Boolean receiveFirst, Byte[] reAuthenticationData, CancellationToken cancellationToken)
+   at System.Net.Security.SslStream.ProcessAuthenticationWithTelemetryAsync(Boolean isAsync, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Https.Internal.HttpsConnectionMiddleware.OnConnectionAsync(ConnectionContext context)
+2024-09-12 14:46:09.578 +05:30 [DBG] Failed to authenticate HTTPS connection.
+System.IO.IOException: Received an unexpected EOF or 0 bytes from the transport stream.
+   at System.Net.Security.SslStream.ReceiveHandshakeFrameAsync[TIOAdapter](CancellationToken cancellationToken)
+   at System.Net.Security.SslStream.ForceAuthenticationAsync[TIOAdapter](Boolean receiveFirst, Byte[] reAuthenticationData, CancellationToken cancellationToken)
+   at System.Net.Security.SslStream.ProcessAuthenticationWithTelemetryAsync(Boolean isAsync, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Https.Internal.HttpsConnectionMiddleware.OnConnectionAsync(ConnectionContext context)
+2024-09-12 14:46:09.627 +05:30 [DBG] Connection id "0HN6J1E51VG19" stopped.
+2024-09-12 14:46:09.628 +05:30 [DBG] Connection id "0HN6J1E51VG1A" stopped.
+2024-09-12 14:46:09.637 +05:30 [DBG] Connection id "0HN6J1E51VG19" sending FIN because: "The Socket transport's send loop completed gracefully."
+2024-09-12 14:46:09.637 +05:30 [DBG] Connection id "0HN6J1E51VG1A" sending FIN because: "The Socket transport's send loop completed gracefully."
+2024-09-12 14:46:10.013 +05:30 [DBG] Connection id "0HN6J1E51VG1B" accepted.
+2024-09-12 14:46:10.020 +05:30 [DBG] Connection id "0HN6J1E51VG1B" started.
+2024-09-12 14:46:10.143 +05:30 [DBG] Connection 0HN6J1E51VG1B established using the following protocol: "Tls13"
+2024-09-12 14:46:10.337 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7169/swagger/index.html - null null
+2024-09-12 14:46:10.550 +05:30 [DBG] Wildcard detected, all requests with hosts will be allowed.
+2024-09-12 14:46:10.962 +05:30 [DBG] Response markup is scheduled to include Browser Link script injection.
+2024-09-12 14:46:10.982 +05:30 [DBG] Response markup is scheduled to include browser refresh script injection.
+2024-09-12 14:46:11.088 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7169/_framework/aspnetcore-browser-refresh.js - null null
+2024-09-12 14:46:11.092 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7169/_vs/browserLink - null null
+2024-09-12 14:46:11.096 +05:30 [DBG] Response markup was updated to include Browser Link script injection.
+2024-09-12 14:46:11.136 +05:30 [DBG] Response markup was updated to include browser refresh script injection.
+2024-09-12 14:46:11.148 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7169/_framework/aspnetcore-browser-refresh.js - 200 13750 application/javascript; charset=utf-8 57.6558ms
+2024-09-12 14:46:11.149 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7169/swagger/index.html - 200 null text/html;charset=utf-8 831.3616ms
+2024-09-12 14:46:11.326 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7169/_vs/browserLink - 200 null text/javascript; charset=UTF-8 233.7902ms
+2024-09-12 14:46:11.554 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7169/swagger/v1/swagger.json - null null
+2024-09-12 14:46:11.764 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7169/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 211.469ms
+2024-09-12 14:46:12.093 +05:30 [DBG] Connection id "0HN6J1E51VG1B" received FIN.
+2024-09-12 14:46:12.101 +05:30 [DBG] The connection queue processing loop for 0HN6J1E51VG1B completed.
+2024-09-12 14:46:12.108 +05:30 [DBG] Connection id "0HN6J1E51VG1B" is closed. The last processed stream ID was 7.
+2024-09-12 14:46:12.112 +05:30 [DBG] Connection id "0HN6J1E51VG1B" sending FIN because: "The Socket transport's send loop completed gracefully."
+2024-09-12 14:46:12.123 +05:30 [DBG] Connection id "0HN6J1E51VG1B" stopped.
+2024-09-12 14:46:30.119 +05:30 [DBG] Connection id "0HN6J1E51VG1C" accepted.
+2024-09-12 14:46:30.122 +05:30 [DBG] Connection id "0HN6J1E51VG1C" started.
+2024-09-12 14:46:30.152 +05:30 [DBG] Connection 0HN6J1E51VG1C established using the following protocol: "Tls13"
+2024-09-12 14:46:30.160 +05:30 [INF] Request starting HTTP/2 OPTIONS https://localhost:7169/api/Demo/ProcessDemo - null null
+2024-09-12 14:46:30.174 +05:30 [DBG] OPTIONS requests are not supported
+2024-09-12 14:46:30.180 +05:30 [DBG] The request has an origin header: 'http://localhost:4200'.
+2024-09-12 14:46:30.184 +05:30 [INF] CORS policy execution successful.
+2024-09-12 14:46:30.188 +05:30 [DBG] The request is a preflight request.
+2024-09-12 14:46:30.192 +05:30 [INF] Request finished HTTP/2 OPTIONS https://localhost:7169/api/Demo/ProcessDemo - 204 null null 33.0186ms
+2024-09-12 14:46:30.199 +05:30 [INF] Request starting HTTP/2 POST https://localhost:7169/api/Demo/ProcessDemo - application/json 270
+2024-09-12 14:46:30.204 +05:30 [DBG] POST requests are not supported
+2024-09-12 14:46:30.207 +05:30 [DBG] The request has an origin header: 'http://localhost:4200'.
+2024-09-12 14:46:30.209 +05:30 [INF] CORS policy execution successful.
+2024-09-12 14:46:32.687 +05:30 [INF] Pipeline has started
+2024-09-12 14:46:32.735 +05:30 [DBG] 1 candidate(s) found for the request path '/api/Demo/ProcessDemo'
+2024-09-12 14:46:32.742 +05:30 [DBG] Endpoint 'Backend.Controllers.DemoController.ProcessDemo (Backend)' with route pattern 'api/Demo/ProcessDemo' is valid for the request path '/api/Demo/ProcessDemo'
+2024-09-12 14:46:32.747 +05:30 [DBG] Request matched endpoint 'Backend.Controllers.DemoController.ProcessDemo (Backend)'
+2024-09-12 14:46:32.753 +05:30 [INF] Executing endpoint 'Backend.Controllers.DemoController.ProcessDemo (Backend)'
+2024-09-12 14:46:32.818 +05:30 [INF] Route matched with {action = "ProcessDemo", controller = "Demo"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] ProcessDemo(Backend.Models.ConfirmDemo) on controller Backend.Controllers.DemoController (Backend).
+2024-09-12 14:46:32.825 +05:30 [DBG] Execution plan of authorization filters (in the following order): ["None"]
+2024-09-12 14:46:32.828 +05:30 [DBG] Execution plan of resource filters (in the following order): ["None"]
+2024-09-12 14:46:32.832 +05:30 [DBG] Execution plan of action filters (in the following order): ["Microsoft.AspNetCore.Mvc.ModelBinding.UnsupportedContentTypeFilter (Order: -3000)","Microsoft.AspNetCore.Mvc.Infrastructure.ModelStateInvalidFilter (Order: -2000)"]
+2024-09-12 14:46:32.835 +05:30 [DBG] Execution plan of exception filters (in the following order): ["None"]
+2024-09-12 14:46:32.839 +05:30 [DBG] Execution plan of result filters (in the following order): ["Microsoft.AspNetCore.Mvc.Infrastructure.ClientErrorResultFilter (Order: -2000)"]
+2024-09-12 14:46:32.846 +05:30 [DBG] Executing controller factory for controller Backend.Controllers.DemoController (Backend)
+2024-09-12 14:46:33.708 +05:30 [DBG] Executed controller factory for controller Backend.Controllers.DemoController (Backend)
+2024-09-12 14:46:33.738 +05:30 [DBG] Attempting to bind parameter 'request' of type 'Backend.Models.ConfirmDemo' ...
+2024-09-12 14:46:33.745 +05:30 [DBG] Attempting to bind parameter 'request' of type 'Backend.Models.ConfirmDemo' using the name '' in request data ...
+2024-09-12 14:46:33.752 +05:30 [DBG] Selected input formatter 'Microsoft.AspNetCore.Mvc.Formatters.SystemTextJsonInputFormatter' for content type 'application/json'.
+2024-09-12 14:46:33.768 +05:30 [DBG] Connection id "0HN6J1E51VG1C", Request id "0HN6J1E51VG1C:00000003": started reading request body.
+2024-09-12 14:46:33.772 +05:30 [DBG] Connection id "0HN6J1E51VG1C", Request id "0HN6J1E51VG1C:00000003": done reading request body.
+2024-09-12 14:46:33.792 +05:30 [DBG] JSON input formatter succeeded, deserializing to type 'Backend.Models.ConfirmDemo'
+2024-09-12 14:46:33.796 +05:30 [DBG] Done attempting to bind parameter 'request' of type 'Backend.Models.ConfirmDemo'.
+2024-09-12 14:46:33.799 +05:30 [DBG] Done attempting to bind parameter 'request' of type 'Backend.Models.ConfirmDemo'.
+2024-09-12 14:46:33.802 +05:30 [DBG] Attempting to validate the bound parameter 'request' of type 'Backend.Models.ConfirmDemo' ...
+2024-09-12 14:46:33.839 +05:30 [DBG] Done attempting to validate the bound parameter 'request' of type 'Backend.Models.ConfirmDemo'.
+2024-09-12 14:46:42.219 +05:30 [DBG] List of registered output formatters, in the following order: ["Microsoft.AspNetCore.Mvc.Formatters.HttpNoContentOutputFormatter","Microsoft.AspNetCore.Mvc.Formatters.StringOutputFormatter","Microsoft.AspNetCore.Mvc.Formatters.StreamOutputFormatter","Microsoft.AspNetCore.Mvc.Formatters.SystemTextJsonOutputFormatter"]
+2024-09-12 14:46:42.228 +05:30 [DBG] No information found on request to perform content negotiation.
+2024-09-12 14:46:42.230 +05:30 [DBG] Attempting to select an output formatter without using a content type as no explicit content types were specified for the response.
+2024-09-12 14:46:42.232 +05:30 [DBG] Attempting to select the first formatter in the output formatters list which can write the result.
+2024-09-12 14:46:42.235 +05:30 [DBG] Selected output formatter 'Microsoft.AspNetCore.Mvc.Formatters.SystemTextJsonOutputFormatter' and content type 'application/json' to write the response.
+2024-09-12 14:46:42.238 +05:30 [INF] Executing OkObjectResult, writing value of type 'System.Boolean'.
+2024-09-12 14:46:42.261 +05:30 [INF] Executed action Backend.Controllers.DemoController.ProcessDemo (Backend) in 9411.7006ms
+2024-09-12 14:46:42.265 +05:30 [INF] Executed endpoint 'Backend.Controllers.DemoController.ProcessDemo (Backend)'
+2024-09-12 14:46:42.267 +05:30 [DBG] Endpoint 'Backend.Controllers.DemoController.ProcessDemo (Backend)' already set, skipping route matching.
+2024-09-12 14:46:42.269 +05:30 [INF] Executing endpoint 'Backend.Controllers.DemoController.ProcessDemo (Backend)'
+2024-09-12 14:46:42.271 +05:30 [INF] Route matched with {action = "ProcessDemo", controller = "Demo"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] ProcessDemo(Backend.Models.ConfirmDemo) on controller Backend.Controllers.DemoController (Backend).
+2024-09-12 14:46:42.273 +05:30 [DBG] Execution plan of authorization filters (in the following order): ["None"]
+2024-09-12 14:46:42.276 +05:30 [DBG] Execution plan of resource filters (in the following order): ["None"]
+2024-09-12 14:46:42.279 +05:30 [DBG] Execution plan of action filters (in the following order): ["Microsoft.AspNetCore.Mvc.ModelBinding.UnsupportedContentTypeFilter (Order: -3000)","Microsoft.AspNetCore.Mvc.Infrastructure.ModelStateInvalidFilter (Order: -2000)"]
+2024-09-12 14:46:42.282 +05:30 [DBG] Execution plan of exception filters (in the following order): ["None"]
+2024-09-12 14:46:42.285 +05:30 [DBG] Execution plan of result filters (in the following order): ["Microsoft.AspNetCore.Mvc.Infrastructure.ClientErrorResultFilter (Order: -2000)"]
+2024-09-12 14:46:42.287 +05:30 [DBG] Executing controller factory for controller Backend.Controllers.DemoController (Backend)
+2024-09-12 14:46:43.201 +05:30 [DBG] Executed controller factory for controller Backend.Controllers.DemoController (Backend)
+2024-09-12 14:46:43.204 +05:30 [DBG] Attempting to bind parameter 'request' of type 'Backend.Models.ConfirmDemo' ...
+2024-09-12 14:46:43.207 +05:30 [DBG] Attempting to bind parameter 'request' of type 'Backend.Models.ConfirmDemo' using the name '' in request data ...
+2024-09-12 14:46:43.210 +05:30 [DBG] Selected input formatter 'Microsoft.AspNetCore.Mvc.Formatters.SystemTextJsonInputFormatter' for content type 'application/json'.
+2024-09-12 14:46:43.218 +05:30 [DBG] JSON input formatter threw an exception: The input does not contain any JSON tokens. Expected the input to start with a valid JSON token, when isFinalBlock is true. Path: $ | LineNumber: 0 | BytePositionInLine: 0.
+2024-09-12 14:46:43.221 +05:30 [DBG] Done attempting to bind parameter 'request' of type 'Backend.Models.ConfirmDemo'.
+2024-09-12 14:46:43.224 +05:30 [DBG] Done attempting to bind parameter 'request' of type 'Backend.Models.ConfirmDemo'.
+2024-09-12 14:46:43.227 +05:30 [DBG] Attempting to validate the bound parameter 'request' of type 'Backend.Models.ConfirmDemo' ...
+2024-09-12 14:46:43.231 +05:30 [DBG] Done attempting to validate the bound parameter 'request' of type 'Backend.Models.ConfirmDemo'.
+2024-09-12 14:46:43.234 +05:30 [DBG] The request has model state errors, returning an error response.
+2024-09-12 14:46:43.238 +05:30 [DBG] Request was short circuited at action filter 'Microsoft.AspNetCore.Mvc.Infrastructure.ModelStateInvalidFilter'.
+2024-09-12 14:46:43.241 +05:30 [DBG] List of registered output formatters, in the following order: ["Microsoft.AspNetCore.Mvc.Formatters.HttpNoContentOutputFormatter","Microsoft.AspNetCore.Mvc.Formatters.StringOutputFormatter","Microsoft.AspNetCore.Mvc.Formatters.StreamOutputFormatter","Microsoft.AspNetCore.Mvc.Formatters.SystemTextJsonOutputFormatter"]
+2024-09-12 14:46:43.244 +05:30 [DBG] No information found on request to perform content negotiation.
+2024-09-12 14:46:43.247 +05:30 [DBG] Attempting to select the first output formatter in the output formatters list which supports a content type from the explicitly specified content types '["application/problem+json","application/problem+xml","application/problem+json","application/problem+xml"]'.
+2024-09-12 14:46:43.249 +05:30 [DBG] Selected output formatter 'Microsoft.AspNetCore.Mvc.Formatters.SystemTextJsonOutputFormatter' and content type 'application/problem+json' to write the response.
+2024-09-12 14:46:43.251 +05:30 [INF] Executing BadRequestObjectResult, writing value of type 'Microsoft.AspNetCore.Mvc.ValidationProblemDetails'.
+2024-09-12 14:46:43.254 +05:30 [INF] Executed action Backend.Controllers.DemoController.ProcessDemo (Backend) in 967.1982ms
+2024-09-12 14:46:43.257 +05:30 [INF] Executed endpoint 'Backend.Controllers.DemoController.ProcessDemo (Backend)'
+2024-09-12 14:46:44.588 +05:30 [INF] HTTP POST /api/Demo/ProcessDemo responded 200 in 14369.2410 ms
+2024-09-12 14:46:44.591 +05:30 [INF] Request finished HTTP/2 POST https://localhost:7169/api/Demo/ProcessDemo - 200 null application/json; charset=utf-8 14392.5044ms
+2024-09-12 14:46:52.172 +05:30 [DBG] Connection id "0HN6J1E51VG1C" received FIN.
+2024-09-12 14:46:52.175 +05:30 [DBG] Connection id "0HN6J1E51VG1C" is closed. The last processed stream ID was 3.
+2024-09-12 14:46:52.175 +05:30 [DBG] The connection queue processing loop for 0HN6J1E51VG1C completed.
+2024-09-12 14:46:52.177 +05:30 [DBG] Connection id "0HN6J1E51VG1C" sending FIN because: "The Socket transport's send loop completed gracefully."
+2024-09-12 14:46:52.186 +05:30 [DBG] Connection id "0HN6J1E51VG1C" stopped.
+2024-09-12 14:46:57.869 +05:30 [DBG] Connection id "0HN6J1E51VG1D" accepted.
+2024-09-12 14:46:57.875 +05:30 [DBG] Connection id "0HN6J1E51VG1D" started.
+2024-09-12 14:46:57.889 +05:30 [DBG] Connection 0HN6J1E51VG1D established using the following protocol: "Tls13"
+2024-09-12 14:46:57.904 +05:30 [INF] Request starting HTTP/2 OPTIONS https://localhost:7169/api/Demo/ProcessDemo - null null
+2024-09-12 14:46:57.913 +05:30 [DBG] OPTIONS requests are not supported
+2024-09-12 14:46:57.916 +05:30 [DBG] The request has an origin header: 'http://localhost:4200'.
+2024-09-12 14:46:57.917 +05:30 [INF] CORS policy execution successful.
+2024-09-12 14:46:57.919 +05:30 [DBG] The request is a preflight request.
+2024-09-12 14:46:57.920 +05:30 [INF] Request finished HTTP/2 OPTIONS https://localhost:7169/api/Demo/ProcessDemo - 204 null null 17.7232ms
+2024-09-12 14:46:57.925 +05:30 [INF] Request starting HTTP/2 POST https://localhost:7169/api/Demo/ProcessDemo - application/json 264
+2024-09-12 14:46:57.931 +05:30 [DBG] POST requests are not supported
+2024-09-12 14:46:57.933 +05:30 [DBG] The request has an origin header: 'http://localhost:4200'.
+2024-09-12 14:46:57.935 +05:30 [INF] CORS policy execution successful.
+2024-09-12 14:46:59.986 +05:30 [INF] Pipeline has started
+2024-09-12 14:46:59.990 +05:30 [DBG] 1 candidate(s) found for the request path '/api/Demo/ProcessDemo'
+2024-09-12 14:46:59.993 +05:30 [DBG] Endpoint 'Backend.Controllers.DemoController.ProcessDemo (Backend)' with route pattern 'api/Demo/ProcessDemo' is valid for the request path '/api/Demo/ProcessDemo'
+2024-09-12 14:46:59.996 +05:30 [DBG] Request matched endpoint 'Backend.Controllers.DemoController.ProcessDemo (Backend)'
+2024-09-12 14:46:59.998 +05:30 [INF] Executing endpoint 'Backend.Controllers.DemoController.ProcessDemo (Backend)'
+2024-09-12 14:47:00.000 +05:30 [INF] Route matched with {action = "ProcessDemo", controller = "Demo"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] ProcessDemo(Backend.Models.ConfirmDemo) on controller Backend.Controllers.DemoController (Backend).
+2024-09-12 14:47:00.003 +05:30 [DBG] Execution plan of authorization filters (in the following order): ["None"]
+2024-09-12 14:47:00.005 +05:30 [DBG] Execution plan of resource filters (in the following order): ["None"]
+2024-09-12 14:47:00.007 +05:30 [DBG] Execution plan of action filters (in the following order): ["Microsoft.AspNetCore.Mvc.ModelBinding.UnsupportedContentTypeFilter (Order: -3000)","Microsoft.AspNetCore.Mvc.Infrastructure.ModelStateInvalidFilter (Order: -2000)"]
+2024-09-12 14:47:00.009 +05:30 [DBG] Execution plan of exception filters (in the following order): ["None"]
+2024-09-12 14:47:00.012 +05:30 [DBG] Execution plan of result filters (in the following order): ["Microsoft.AspNetCore.Mvc.Infrastructure.ClientErrorResultFilter (Order: -2000)"]
+2024-09-12 14:47:00.014 +05:30 [DBG] Executing controller factory for controller Backend.Controllers.DemoController (Backend)
+2024-09-12 14:47:00.896 +05:30 [DBG] Executed controller factory for controller Backend.Controllers.DemoController (Backend)
+2024-09-12 14:47:00.898 +05:30 [DBG] Attempting to bind parameter 'request' of type 'Backend.Models.ConfirmDemo' ...
+2024-09-12 14:47:00.900 +05:30 [DBG] Attempting to bind parameter 'request' of type 'Backend.Models.ConfirmDemo' using the name '' in request data ...
+2024-09-12 14:47:00.903 +05:30 [DBG] Selected input formatter 'Microsoft.AspNetCore.Mvc.Formatters.SystemTextJsonInputFormatter' for content type 'application/json'.
+2024-09-12 14:47:00.905 +05:30 [DBG] Connection id "0HN6J1E51VG1D", Request id "0HN6J1E51VG1D:00000003": started reading request body.
+2024-09-12 14:47:00.908 +05:30 [DBG] Connection id "0HN6J1E51VG1D", Request id "0HN6J1E51VG1D:00000003": done reading request body.
+2024-09-12 14:47:00.911 +05:30 [DBG] JSON input formatter succeeded, deserializing to type 'Backend.Models.ConfirmDemo'
+2024-09-12 14:47:00.914 +05:30 [DBG] Done attempting to bind parameter 'request' of type 'Backend.Models.ConfirmDemo'.
+2024-09-12 14:47:00.916 +05:30 [DBG] Done attempting to bind parameter 'request' of type 'Backend.Models.ConfirmDemo'.
+2024-09-12 14:47:00.918 +05:30 [DBG] Attempting to validate the bound parameter 'request' of type 'Backend.Models.ConfirmDemo' ...
+2024-09-12 14:47:00.920 +05:30 [DBG] Done attempting to validate the bound parameter 'request' of type 'Backend.Models.ConfirmDemo'.
+2024-09-12 14:47:07.572 +05:30 [DBG] List of registered output formatters, in the following order: ["Microsoft.AspNetCore.Mvc.Formatters.HttpNoContentOutputFormatter","Microsoft.AspNetCore.Mvc.Formatters.StringOutputFormatter","Microsoft.AspNetCore.Mvc.Formatters.StreamOutputFormatter","Microsoft.AspNetCore.Mvc.Formatters.SystemTextJsonOutputFormatter"]
+2024-09-12 14:47:07.576 +05:30 [DBG] No information found on request to perform content negotiation.
+2024-09-12 14:47:07.578 +05:30 [DBG] Attempting to select an output formatter without using a content type as no explicit content types were specified for the response.
+2024-09-12 14:47:07.580 +05:30 [DBG] Attempting to select the first formatter in the output formatters list which can write the result.
+2024-09-12 14:47:07.581 +05:30 [DBG] Selected output formatter 'Microsoft.AspNetCore.Mvc.Formatters.SystemTextJsonOutputFormatter' and content type 'application/json' to write the response.
+2024-09-12 14:47:07.584 +05:30 [INF] Executing OkObjectResult, writing value of type 'System.Boolean'.
+2024-09-12 14:47:07.587 +05:30 [INF] Executed action Backend.Controllers.DemoController.ProcessDemo (Backend) in 7573.2542ms
+2024-09-12 14:47:07.590 +05:30 [INF] Executed endpoint 'Backend.Controllers.DemoController.ProcessDemo (Backend)'
+2024-09-12 14:47:07.592 +05:30 [DBG] Endpoint 'Backend.Controllers.DemoController.ProcessDemo (Backend)' already set, skipping route matching.
+2024-09-12 14:47:07.594 +05:30 [INF] Executing endpoint 'Backend.Controllers.DemoController.ProcessDemo (Backend)'
+2024-09-12 14:47:07.595 +05:30 [INF] Route matched with {action = "ProcessDemo", controller = "Demo"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] ProcessDemo(Backend.Models.ConfirmDemo) on controller Backend.Controllers.DemoController (Backend).
+2024-09-12 14:47:07.598 +05:30 [DBG] Execution plan of authorization filters (in the following order): ["None"]
+2024-09-12 14:47:07.601 +05:30 [DBG] Execution plan of resource filters (in the following order): ["None"]
+2024-09-12 14:47:07.605 +05:30 [DBG] Execution plan of action filters (in the following order): ["Microsoft.AspNetCore.Mvc.ModelBinding.UnsupportedContentTypeFilter (Order: -3000)","Microsoft.AspNetCore.Mvc.Infrastructure.ModelStateInvalidFilter (Order: -2000)"]
+2024-09-12 14:47:07.608 +05:30 [DBG] Execution plan of exception filters (in the following order): ["None"]
+2024-09-12 14:47:07.610 +05:30 [DBG] Execution plan of result filters (in the following order): ["Microsoft.AspNetCore.Mvc.Infrastructure.ClientErrorResultFilter (Order: -2000)"]
+2024-09-12 14:47:07.614 +05:30 [DBG] Executing controller factory for controller Backend.Controllers.DemoController (Backend)
+2024-09-12 14:47:08.730 +05:30 [DBG] Executed controller factory for controller Backend.Controllers.DemoController (Backend)
+2024-09-12 14:47:08.732 +05:30 [DBG] Attempting to bind parameter 'request' of type 'Backend.Models.ConfirmDemo' ...
+2024-09-12 14:47:08.735 +05:30 [DBG] Attempting to bind parameter 'request' of type 'Backend.Models.ConfirmDemo' using the name '' in request data ...
+2024-09-12 14:47:08.739 +05:30 [DBG] Selected input formatter 'Microsoft.AspNetCore.Mvc.Formatters.SystemTextJsonInputFormatter' for content type 'application/json'.
+2024-09-12 14:47:08.743 +05:30 [DBG] JSON input formatter threw an exception: The input does not contain any JSON tokens. Expected the input to start with a valid JSON token, when isFinalBlock is true. Path: $ | LineNumber: 0 | BytePositionInLine: 0.
+2024-09-12 14:47:08.745 +05:30 [DBG] Done attempting to bind parameter 'request' of type 'Backend.Models.ConfirmDemo'.
+2024-09-12 14:47:08.747 +05:30 [DBG] Done attempting to bind parameter 'request' of type 'Backend.Models.ConfirmDemo'.
+2024-09-12 14:47:08.749 +05:30 [DBG] Attempting to validate the bound parameter 'request' of type 'Backend.Models.ConfirmDemo' ...
+2024-09-12 14:47:08.751 +05:30 [DBG] Done attempting to validate the bound parameter 'request' of type 'Backend.Models.ConfirmDemo'.
+2024-09-12 14:47:08.754 +05:30 [DBG] The request has model state errors, returning an error response.
+2024-09-12 14:47:08.755 +05:30 [DBG] Request was short circuited at action filter 'Microsoft.AspNetCore.Mvc.Infrastructure.ModelStateInvalidFilter'.
+2024-09-12 14:47:08.758 +05:30 [DBG] List of registered output formatters, in the following order: ["Microsoft.AspNetCore.Mvc.Formatters.HttpNoContentOutputFormatter","Microsoft.AspNetCore.Mvc.Formatters.StringOutputFormatter","Microsoft.AspNetCore.Mvc.Formatters.StreamOutputFormatter","Microsoft.AspNetCore.Mvc.Formatters.SystemTextJsonOutputFormatter"]
+2024-09-12 14:47:08.761 +05:30 [DBG] No information found on request to perform content negotiation.
+2024-09-12 14:47:08.762 +05:30 [DBG] Attempting to select the first output formatter in the output formatters list which supports a content type from the explicitly specified content types '["application/problem+json","application/problem+xml","application/problem+json","application/problem+xml"]'.
+2024-09-12 14:47:08.764 +05:30 [DBG] Selected output formatter 'Microsoft.AspNetCore.Mvc.Formatters.SystemTextJsonOutputFormatter' and content type 'application/problem+json' to write the response.
+2024-09-12 14:47:08.766 +05:30 [INF] Executing BadRequestObjectResult, writing value of type 'Microsoft.AspNetCore.Mvc.ValidationProblemDetails'.
+2024-09-12 14:47:08.769 +05:30 [INF] Executed action Backend.Controllers.DemoController.ProcessDemo (Backend) in 1155.8029ms
+2024-09-12 14:47:08.772 +05:30 [INF] Executed endpoint 'Backend.Controllers.DemoController.ProcessDemo (Backend)'
+2024-09-12 14:47:09.830 +05:30 [INF] HTTP POST /api/Demo/ProcessDemo responded 200 in 11893.7372 ms
+2024-09-12 14:47:09.834 +05:30 [INF] Request finished HTTP/2 POST https://localhost:7169/api/Demo/ProcessDemo - 200 null application/json; charset=utf-8 11909.5526ms
+2024-09-12 14:47:12.201 +05:30 [DBG] Connection id "0HN6J1E51VG1D" received FIN.
+2024-09-12 14:47:12.203 +05:30 [DBG] Connection id "0HN6J1E51VG1D" is closed. The last processed stream ID was 3.
+2024-09-12 14:47:12.203 +05:30 [DBG] The connection queue processing loop for 0HN6J1E51VG1D completed.
+2024-09-12 14:47:12.206 +05:30 [DBG] Connection id "0HN6J1E51VG1D" sending FIN because: "The Socket transport's send loop completed gracefully."
+2024-09-12 14:47:12.223 +05:30 [DBG] Connection id "0HN6J1E51VG1D" stopped.
+2024-09-12 21:26:49.839 +05:30 [DBG] Connection id "0HN6J1E51VG1E" accepted.
+2024-09-12 21:26:49.853 +05:30 [DBG] Connection id "0HN6J1E51VG1E" started.
+2024-09-12 21:26:49.908 +05:30 [DBG] Connection 0HN6J1E51VG1E established using the following protocol: "Tls13"
+2024-09-12 21:26:49.929 +05:30 [INF] Request starting HTTP/2 OPTIONS https://localhost:7169/api/Demo/ProcessDemo - null null
+2024-09-12 21:26:49.942 +05:30 [DBG] OPTIONS requests are not supported
+2024-09-12 21:26:49.944 +05:30 [DBG] The request has an origin header: 'http://localhost:4200'.
+2024-09-12 21:26:49.945 +05:30 [INF] CORS policy execution successful.
+2024-09-12 21:26:49.946 +05:30 [DBG] The request is a preflight request.
+2024-09-12 21:26:49.949 +05:30 [INF] Request finished HTTP/2 OPTIONS https://localhost:7169/api/Demo/ProcessDemo - 204 null null 23.5694ms
+2024-09-12 21:26:49.952 +05:30 [INF] Request starting HTTP/2 POST https://localhost:7169/api/Demo/ProcessDemo - application/json 242
+2024-09-12 21:26:49.961 +05:30 [DBG] POST requests are not supported
+2024-09-12 21:26:49.963 +05:30 [DBG] The request has an origin header: 'http://localhost:4200'.
+2024-09-12 21:26:49.965 +05:30 [INF] CORS policy execution successful.
+2024-09-12 21:26:53.640 +05:30 [INF] Pipeline has started
+2024-09-12 21:26:53.643 +05:30 [DBG] 1 candidate(s) found for the request path '/api/Demo/ProcessDemo'
+2024-09-12 21:26:53.646 +05:30 [DBG] Endpoint 'Backend.Controllers.DemoController.ProcessDemo (Backend)' with route pattern 'api/Demo/ProcessDemo' is valid for the request path '/api/Demo/ProcessDemo'
+2024-09-12 21:26:53.650 +05:30 [DBG] Request matched endpoint 'Backend.Controllers.DemoController.ProcessDemo (Backend)'
+2024-09-12 21:26:53.652 +05:30 [INF] Executing endpoint 'Backend.Controllers.DemoController.ProcessDemo (Backend)'
+2024-09-12 21:26:53.661 +05:30 [INF] Route matched with {action = "ProcessDemo", controller = "Demo"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] ProcessDemo(Backend.Models.ConfirmDemo) on controller Backend.Controllers.DemoController (Backend).
+2024-09-12 21:26:53.664 +05:30 [DBG] Execution plan of authorization filters (in the following order): ["None"]
+2024-09-12 21:26:53.666 +05:30 [DBG] Execution plan of resource filters (in the following order): ["None"]
+2024-09-12 21:26:53.670 +05:30 [DBG] Execution plan of action filters (in the following order): ["Microsoft.AspNetCore.Mvc.ModelBinding.UnsupportedContentTypeFilter (Order: -3000)","Microsoft.AspNetCore.Mvc.Infrastructure.ModelStateInvalidFilter (Order: -2000)"]
+2024-09-12 21:26:53.673 +05:30 [DBG] Execution plan of exception filters (in the following order): ["None"]
+2024-09-12 21:26:53.676 +05:30 [DBG] Execution plan of result filters (in the following order): ["Microsoft.AspNetCore.Mvc.Infrastructure.ClientErrorResultFilter (Order: -2000)"]
+2024-09-12 21:26:53.679 +05:30 [DBG] Executing controller factory for controller Backend.Controllers.DemoController (Backend)
+2024-09-12 21:26:54.013 +05:30 [DBG] Executed controller factory for controller Backend.Controllers.DemoController (Backend)
+2024-09-12 21:26:54.015 +05:30 [DBG] Attempting to bind parameter 'request' of type 'Backend.Models.ConfirmDemo' ...
+2024-09-12 21:26:54.017 +05:30 [DBG] Attempting to bind parameter 'request' of type 'Backend.Models.ConfirmDemo' using the name '' in request data ...
+2024-09-12 21:26:54.020 +05:30 [DBG] Selected input formatter 'Microsoft.AspNetCore.Mvc.Formatters.SystemTextJsonInputFormatter' for content type 'application/json'.
+2024-09-12 21:26:54.022 +05:30 [DBG] Connection id "0HN6J1E51VG1E", Request id "0HN6J1E51VG1E:00000003": started reading request body.
+2024-09-12 21:26:54.023 +05:30 [DBG] Connection id "0HN6J1E51VG1E", Request id "0HN6J1E51VG1E:00000003": done reading request body.
+2024-09-12 21:26:54.025 +05:30 [DBG] JSON input formatter succeeded, deserializing to type 'Backend.Models.ConfirmDemo'
+2024-09-12 21:26:54.026 +05:30 [DBG] Done attempting to bind parameter 'request' of type 'Backend.Models.ConfirmDemo'.
+2024-09-12 21:26:54.027 +05:30 [DBG] Done attempting to bind parameter 'request' of type 'Backend.Models.ConfirmDemo'.
+2024-09-12 21:26:54.027 +05:30 [DBG] Attempting to validate the bound parameter 'request' of type 'Backend.Models.ConfirmDemo' ...
+2024-09-12 21:26:54.029 +05:30 [DBG] Done attempting to validate the bound parameter 'request' of type 'Backend.Models.ConfirmDemo'.
+2024-09-12 21:27:09.408 +05:30 [DBG] List of registered output formatters, in the following order: ["Microsoft.AspNetCore.Mvc.Formatters.HttpNoContentOutputFormatter","Microsoft.AspNetCore.Mvc.Formatters.StringOutputFormatter","Microsoft.AspNetCore.Mvc.Formatters.StreamOutputFormatter","Microsoft.AspNetCore.Mvc.Formatters.SystemTextJsonOutputFormatter"]
+2024-09-12 21:27:09.410 +05:30 [DBG] No information found on request to perform content negotiation.
+2024-09-12 21:27:09.411 +05:30 [DBG] Attempting to select an output formatter without using a content type as no explicit content types were specified for the response.
+2024-09-12 21:27:09.412 +05:30 [DBG] Attempting to select the first formatter in the output formatters list which can write the result.
+2024-09-12 21:27:09.412 +05:30 [DBG] Selected output formatter 'Microsoft.AspNetCore.Mvc.Formatters.SystemTextJsonOutputFormatter' and content type 'application/json' to write the response.
+2024-09-12 21:27:09.413 +05:30 [INF] Executing OkObjectResult, writing value of type 'System.Boolean'.
+2024-09-12 21:27:09.415 +05:30 [INF] Executed action Backend.Controllers.DemoController.ProcessDemo (Backend) in 15737.0935ms
+2024-09-12 21:27:09.417 +05:30 [INF] Executed endpoint 'Backend.Controllers.DemoController.ProcessDemo (Backend)'
+2024-09-12 21:27:09.417 +05:30 [DBG] Endpoint 'Backend.Controllers.DemoController.ProcessDemo (Backend)' already set, skipping route matching.
+2024-09-12 21:27:09.418 +05:30 [INF] Executing endpoint 'Backend.Controllers.DemoController.ProcessDemo (Backend)'
+2024-09-12 21:27:09.419 +05:30 [INF] Route matched with {action = "ProcessDemo", controller = "Demo"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] ProcessDemo(Backend.Models.ConfirmDemo) on controller Backend.Controllers.DemoController (Backend).
+2024-09-12 21:27:09.420 +05:30 [DBG] Execution plan of authorization filters (in the following order): ["None"]
+2024-09-12 21:27:09.421 +05:30 [DBG] Execution plan of resource filters (in the following order): ["None"]
+2024-09-12 21:27:09.422 +05:30 [DBG] Execution plan of action filters (in the following order): ["Microsoft.AspNetCore.Mvc.ModelBinding.UnsupportedContentTypeFilter (Order: -3000)","Microsoft.AspNetCore.Mvc.Infrastructure.ModelStateInvalidFilter (Order: -2000)"]
+2024-09-12 21:27:09.423 +05:30 [DBG] Execution plan of exception filters (in the following order): ["None"]
+2024-09-12 21:27:09.424 +05:30 [DBG] Execution plan of result filters (in the following order): ["Microsoft.AspNetCore.Mvc.Infrastructure.ClientErrorResultFilter (Order: -2000)"]
+2024-09-12 21:27:09.426 +05:30 [DBG] Executing controller factory for controller Backend.Controllers.DemoController (Backend)
+2024-09-12 21:27:09.844 +05:30 [DBG] Executed controller factory for controller Backend.Controllers.DemoController (Backend)
+2024-09-12 21:27:09.846 +05:30 [DBG] Attempting to bind parameter 'request' of type 'Backend.Models.ConfirmDemo' ...
+2024-09-12 21:27:09.849 +05:30 [DBG] Attempting to bind parameter 'request' of type 'Backend.Models.ConfirmDemo' using the name '' in request data ...
+2024-09-12 21:27:09.852 +05:30 [DBG] Selected input formatter 'Microsoft.AspNetCore.Mvc.Formatters.SystemTextJsonInputFormatter' for content type 'application/json'.
+2024-09-12 21:27:09.861 +05:30 [DBG] JSON input formatter threw an exception: The input does not contain any JSON tokens. Expected the input to start with a valid JSON token, when isFinalBlock is true. Path: $ | LineNumber: 0 | BytePositionInLine: 0.
+2024-09-12 21:27:09.863 +05:30 [DBG] Done attempting to bind parameter 'request' of type 'Backend.Models.ConfirmDemo'.
+2024-09-12 21:27:09.865 +05:30 [DBG] Done attempting to bind parameter 'request' of type 'Backend.Models.ConfirmDemo'.
+2024-09-12 21:27:09.867 +05:30 [DBG] Attempting to validate the bound parameter 'request' of type 'Backend.Models.ConfirmDemo' ...
+2024-09-12 21:27:09.872 +05:30 [DBG] Done attempting to validate the bound parameter 'request' of type 'Backend.Models.ConfirmDemo'.
+2024-09-12 21:27:09.874 +05:30 [DBG] The request has model state errors, returning an error response.
+2024-09-12 21:27:09.876 +05:30 [DBG] Request was short circuited at action filter 'Microsoft.AspNetCore.Mvc.Infrastructure.ModelStateInvalidFilter'.
+2024-09-12 21:27:09.879 +05:30 [DBG] List of registered output formatters, in the following order: ["Microsoft.AspNetCore.Mvc.Formatters.HttpNoContentOutputFormatter","Microsoft.AspNetCore.Mvc.Formatters.StringOutputFormatter","Microsoft.AspNetCore.Mvc.Formatters.StreamOutputFormatter","Microsoft.AspNetCore.Mvc.Formatters.SystemTextJsonOutputFormatter"]
+2024-09-12 21:27:09.882 +05:30 [DBG] No information found on request to perform content negotiation.
+2024-09-12 21:27:09.884 +05:30 [DBG] Attempting to select the first output formatter in the output formatters list which supports a content type from the explicitly specified content types '["application/problem+json","application/problem+xml","application/problem+json","application/problem+xml"]'.
+2024-09-12 21:27:09.890 +05:30 [DBG] Selected output formatter 'Microsoft.AspNetCore.Mvc.Formatters.SystemTextJsonOutputFormatter' and content type 'application/problem+json' to write the response.
+2024-09-12 21:27:09.893 +05:30 [INF] Executing BadRequestObjectResult, writing value of type 'Microsoft.AspNetCore.Mvc.ValidationProblemDetails'.
+2024-09-12 21:27:09.899 +05:30 [INF] Executed action Backend.Controllers.DemoController.ProcessDemo (Backend) in 473.4114ms
+2024-09-12 21:27:09.904 +05:30 [INF] Executed endpoint 'Backend.Controllers.DemoController.ProcessDemo (Backend)'
+2024-09-12 21:27:10.556 +05:30 [INF] HTTP POST /api/Demo/ProcessDemo responded 200 in 20587.6846 ms
+2024-09-12 21:27:10.559 +05:30 [INF] Request finished HTTP/2 POST https://localhost:7169/api/Demo/ProcessDemo - 200 null application/json; charset=utf-8 20607.131ms
+2024-09-12 21:27:14.048 +05:30 [DBG] Connection id "0HN6J1E51VG1E" received FIN.
+2024-09-12 21:27:14.051 +05:30 [DBG] Connection id "0HN6J1E51VG1E" is closed. The last processed stream ID was 3.
+2024-09-12 21:27:14.051 +05:30 [DBG] The connection queue processing loop for 0HN6J1E51VG1E completed.
+2024-09-12 21:27:14.053 +05:30 [DBG] Connection id "0HN6J1E51VG1E" sending FIN because: "The Socket transport's send loop completed gracefully."
+2024-09-12 21:27:14.063 +05:30 [DBG] Connection id "0HN6J1E51VG1E" stopped.

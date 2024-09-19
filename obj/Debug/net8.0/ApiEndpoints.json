@@ -1,0 +1,40 @@
+[
+  {
+    "ContainingType": "Backend.Controllers.AccountController",
+    "Method": "Register",
+    "RelativePath": "api/Account/Register",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "signInReq",
+        "Type": "Backend.Models.Register",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "System.Void",
+        "MediaTypes": [],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "Backend.Controllers.DemoController",
+    "Method": "ProcessDemo",
+    "RelativePath": "api/Demo/ProcessDemo",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "Backend.Models.ConfirmDemo",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  }
+]

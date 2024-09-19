@@ -1,0 +1,454 @@
+2024-04-23 23:20:20.217 +05:30 [DBG] Registered model binder providers, in the following order: ["Microsoft.AspNetCore.Mvc.ModelBinding.Binders.BinderTypeModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.ServicesModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.BodyModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.HeaderModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.FloatingPointTypeModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.EnumTypeModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.DateTimeModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.SimpleTypeModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.TryParseModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.CancellationTokenModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.ByteArrayModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.FormFileModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.FormCollectionModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.KeyValuePairModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.DictionaryModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.ArrayModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.CollectionModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.ComplexObjectModelBinderProvider"]
+2024-04-23 23:20:20.380 +05:30 [DBG] Hosting starting
+2024-04-23 23:20:21.040 +05:30 [INF] Now listening on: https://localhost:7169
+2024-04-23 23:20:21.041 +05:30 [INF] Now listening on: http://localhost:5064
+2024-04-23 23:20:21.042 +05:30 [DBG] Loaded hosting startup assembly Backend
+2024-04-23 23:20:21.043 +05:30 [DBG] Loaded hosting startup assembly Microsoft.AspNetCore.Watch.BrowserRefresh
+2024-04-23 23:20:21.043 +05:30 [DBG] Loaded hosting startup assembly Microsoft.WebTools.BrowserLink.Net
+2024-04-23 23:20:21.044 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2024-04-23 23:20:21.045 +05:30 [INF] Hosting environment: Development
+2024-04-23 23:20:21.046 +05:30 [INF] Content root path: D:\TeachingSoftware\Backend
+2024-04-23 23:20:21.047 +05:30 [DBG] Hosting started
+2024-04-23 23:20:21.274 +05:30 [DBG] Connection id "0HN33NNC8MALG" received FIN.
+2024-04-23 23:20:21.286 +05:30 [DBG] Connection id "0HN33NNC8MALG" accepted.
+2024-04-23 23:20:21.289 +05:30 [DBG] Connection id "0HN33NNC8MALG" started.
+2024-04-23 23:20:21.329 +05:30 [DBG] Failed to authenticate HTTPS connection.
+System.IO.IOException: Received an unexpected EOF or 0 bytes from the transport stream.
+   at System.Net.Security.SslStream.ReceiveHandshakeFrameAsync[TIOAdapter](CancellationToken cancellationToken)
+   at System.Net.Security.SslStream.ForceAuthenticationAsync[TIOAdapter](Boolean receiveFirst, Byte[] reAuthenticationData, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Https.Internal.HttpsConnectionMiddleware.OnConnectionAsync(ConnectionContext context)
+2024-04-23 23:20:21.388 +05:30 [DBG] Connection id "0HN33NNC8MALG" stopped.
+2024-04-23 23:20:21.393 +05:30 [DBG] Connection id "0HN33NNC8MALG" sending FIN because: "The Socket transport's send loop completed gracefully."
+2024-04-23 23:20:21.753 +05:30 [DBG] Connection id "0HN33NNC8MALH" accepted.
+2024-04-23 23:20:21.755 +05:30 [DBG] Connection id "0HN33NNC8MALH" started.
+2024-04-23 23:20:21.816 +05:30 [DBG] Connection 0HN33NNC8MALH established using the following protocol: "Tls13"
+2024-04-23 23:20:22.244 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7169/swagger/index.html - null null
+2024-04-23 23:20:22.323 +05:30 [DBG] Wildcard detected, all requests with hosts will be allowed.
+2024-04-23 23:20:22.490 +05:30 [DBG] Response markup is scheduled to include browser refresh script injection.
+2024-04-23 23:20:22.694 +05:30 [DBG] Response markup was updated to include browser refresh script injection.
+2024-04-23 23:20:22.698 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7169/swagger/index.html - 200 null text/html;charset=utf-8 456.0604ms
+2024-04-23 23:20:22.708 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7169/_vs/browserLink - null null
+2024-04-23 23:20:22.708 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7169/_framework/aspnetcore-browser-refresh.js - null null
+2024-04-23 23:20:22.902 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7169/_framework/aspnetcore-browser-refresh.js - 200 13750 application/javascript; charset=utf-8 193.9551ms
+2024-04-23 23:20:22.911 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7169/_vs/browserLink - 200 null text/javascript; charset=UTF-8 203.3488ms
+2024-04-23 23:20:23.007 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7169/swagger/v1/swagger.json - null null
+2024-04-23 23:20:23.106 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7169/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 98.659ms
+2024-04-23 23:20:25.982 +05:30 [DBG] Connection id "0HN33NNC8MALH" received FIN.
+2024-04-23 23:20:25.992 +05:30 [DBG] The connection queue processing loop for 0HN33NNC8MALH completed.
+2024-04-23 23:20:25.999 +05:30 [DBG] Connection id "0HN33NNC8MALH" is closed. The last processed stream ID was 7.
+2024-04-23 23:20:26.007 +05:30 [DBG] Connection id "0HN33NNC8MALH" sending FIN because: "The Socket transport's send loop completed gracefully."
+2024-04-23 23:20:26.016 +05:30 [DBG] Connection id "0HN33NNC8MALH" stopped.
+2024-04-23 23:21:06.830 +05:30 [DBG] Connection id "0HN33NNC8MALI" accepted.
+2024-04-23 23:21:06.839 +05:30 [DBG] Connection id "0HN33NNC8MALI" started.
+2024-04-23 23:21:06.846 +05:30 [DBG] Connection 0HN33NNC8MALI established using the following protocol: "Tls13"
+2024-04-23 23:21:06.855 +05:30 [INF] Request starting HTTP/2 POST https://localhost:7169/api/BookFreeSession - application/json 114
+2024-04-23 23:21:06.859 +05:30 [DBG] POST requests are not supported
+2024-04-23 23:21:11.091 +05:30 [INF] Pipeline has started
+2024-04-23 23:21:35.252 +05:30 [DBG] Connection id "0HN33NNC8MALI", Request id "0HN33NNC8MALI:00000001": started reading request body.
+2024-04-23 23:21:35.254 +05:30 [DBG] Connection id "0HN33NNC8MALI", Request id "0HN33NNC8MALI:00000001": done reading request body.
+2024-04-23 23:23:26.301 +05:30 [DBG] 1 candidate(s) found for the request path '/api/BookFreeSession'
+2024-04-23 23:23:26.305 +05:30 [DBG] Endpoint 'Backend.Controllers.BookFreeSessionController.BookSession (Backend)' with route pattern 'api/BookFreeSession' is valid for the request path '/api/BookFreeSession'
+2024-04-23 23:23:26.307 +05:30 [DBG] Request matched endpoint 'Backend.Controllers.BookFreeSessionController.BookSession (Backend)'
+2024-04-23 23:23:26.310 +05:30 [INF] Executing endpoint 'Backend.Controllers.BookFreeSessionController.BookSession (Backend)'
+2024-04-23 23:23:26.341 +05:30 [INF] Route matched with {action = "BookSession", controller = "BookFreeSession"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult BookSession(Backend.Models.AnonymousUserRequest) on controller Backend.Controllers.BookFreeSessionController (Backend).
+2024-04-23 23:23:26.344 +05:30 [DBG] Execution plan of authorization filters (in the following order): ["None"]
+2024-04-23 23:23:26.345 +05:30 [DBG] Execution plan of resource filters (in the following order): ["None"]
+2024-04-23 23:23:26.347 +05:30 [DBG] Execution plan of action filters (in the following order): ["Microsoft.AspNetCore.Mvc.ModelBinding.UnsupportedContentTypeFilter (Order: -3000)","Microsoft.AspNetCore.Mvc.Infrastructure.ModelStateInvalidFilter (Order: -2000)"]
+2024-04-23 23:23:26.348 +05:30 [DBG] Execution plan of exception filters (in the following order): ["None"]
+2024-04-23 23:23:26.349 +05:30 [DBG] Execution plan of result filters (in the following order): ["Microsoft.AspNetCore.Mvc.Infrastructure.ClientErrorResultFilter (Order: -2000)"]
+2024-04-23 23:23:26.352 +05:30 [DBG] Executing controller factory for controller Backend.Controllers.BookFreeSessionController (Backend)
+2024-04-23 23:23:26.353 +05:30 [DBG] Executed controller factory for controller Backend.Controllers.BookFreeSessionController (Backend)
+2024-04-23 23:23:26.357 +05:30 [DBG] Attempting to bind parameter 'request' of type 'Backend.Models.AnonymousUserRequest' ...
+2024-04-23 23:23:26.361 +05:30 [DBG] Attempting to bind parameter 'request' of type 'Backend.Models.AnonymousUserRequest' using the name '' in request data ...
+2024-04-23 23:23:26.364 +05:30 [DBG] Selected input formatter 'Microsoft.AspNetCore.Mvc.Formatters.SystemTextJsonInputFormatter' for content type 'application/json'.
+2024-04-23 23:23:26.378 +05:30 [DBG] JSON input formatter threw an exception: The input does not contain any JSON tokens. Expected the input to start with a valid JSON token, when isFinalBlock is true. Path: $ | LineNumber: 0 | BytePositionInLine: 0.
+2024-04-23 23:23:26.379 +05:30 [DBG] Done attempting to bind parameter 'request' of type 'Backend.Models.AnonymousUserRequest'.
+2024-04-23 23:23:26.380 +05:30 [DBG] Done attempting to bind parameter 'request' of type 'Backend.Models.AnonymousUserRequest'.
+2024-04-23 23:23:26.381 +05:30 [DBG] Attempting to validate the bound parameter 'request' of type 'Backend.Models.AnonymousUserRequest' ...
+2024-04-23 23:23:26.389 +05:30 [DBG] Done attempting to validate the bound parameter 'request' of type 'Backend.Models.AnonymousUserRequest'.
+2024-04-23 23:23:26.391 +05:30 [DBG] The request has model state errors, returning an error response.
+2024-04-23 23:23:26.393 +05:30 [DBG] Request was short circuited at action filter 'Microsoft.AspNetCore.Mvc.Infrastructure.ModelStateInvalidFilter'.
+2024-04-23 23:23:26.395 +05:30 [DBG] List of registered output formatters, in the following order: ["Microsoft.AspNetCore.Mvc.Formatters.HttpNoContentOutputFormatter","Microsoft.AspNetCore.Mvc.Formatters.StringOutputFormatter","Microsoft.AspNetCore.Mvc.Formatters.StreamOutputFormatter","Microsoft.AspNetCore.Mvc.Formatters.SystemTextJsonOutputFormatter"]
+2024-04-23 23:23:26.399 +05:30 [DBG] No information found on request to perform content negotiation.
+2024-04-23 23:23:26.400 +05:30 [DBG] Attempting to select the first output formatter in the output formatters list which supports a content type from the explicitly specified content types '["application/problem+json","application/problem+xml","application/problem+json","application/problem+xml"]'.
+2024-04-23 23:23:26.403 +05:30 [DBG] Selected output formatter 'Microsoft.AspNetCore.Mvc.Formatters.SystemTextJsonOutputFormatter' and content type 'application/problem+json' to write the response.
+2024-04-23 23:23:26.404 +05:30 [INF] Executing BadRequestObjectResult, writing value of type 'Microsoft.AspNetCore.Mvc.ValidationProblemDetails'.
+2024-04-23 23:23:26.426 +05:30 [INF] Executed action Backend.Controllers.BookFreeSessionController.BookSession (Backend) in 73.0551ms
+2024-04-23 23:23:26.427 +05:30 [INF] Executed endpoint 'Backend.Controllers.BookFreeSessionController.BookSession (Backend)'
+2024-04-23 23:23:26.435 +05:30 [INF] HTTP POST /api/BookFreeSession responded 400 in 139572.1544 ms
+2024-04-23 23:23:26.436 +05:30 [INF] Request finished HTTP/2 POST https://localhost:7169/api/BookFreeSession - 400 null application/problem+json; charset=utf-8 139581.3004ms
+2024-04-23 23:23:27.110 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7169/swagger/index.html - null null
+2024-04-23 23:23:27.118 +05:30 [DBG] Response markup is scheduled to include browser refresh script injection.
+2024-04-23 23:23:27.143 +05:30 [DBG] Response markup was updated to include browser refresh script injection.
+2024-04-23 23:23:27.170 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7169/_framework/aspnetcore-browser-refresh.js - null null
+2024-04-23 23:23:27.172 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7169/swagger/index.html - 200 null text/html;charset=utf-8 61.0979ms
+2024-04-23 23:23:27.172 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7169/_vs/browserLink - null null
+2024-04-23 23:23:27.180 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7169/_framework/aspnetcore-browser-refresh.js - 200 13750 application/javascript; charset=utf-8 9.9057ms
+2024-04-23 23:23:27.222 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7169/_vs/browserLink - 200 null text/javascript; charset=UTF-8 50.6809ms
+2024-04-23 23:23:27.474 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7169/swagger/v1/swagger.json - null null
+2024-04-23 23:23:27.480 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7169/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 6.254ms
+2024-04-23 23:23:31.865 +05:30 [INF] Request starting HTTP/2 POST https://localhost:7169/api/BookFreeSession - application/json 116
+2024-04-23 23:23:31.868 +05:30 [DBG] POST requests are not supported
+2024-04-23 23:23:34.004 +05:30 [INF] Pipeline has started
+2024-04-23 23:23:34.012 +05:30 [DBG] Connection id "0HN33NNC8MALI", Request id "0HN33NNC8MALI:0000000B": started reading request body.
+2024-04-23 23:23:34.012 +05:30 [DBG] Connection id "0HN33NNC8MALI", Request id "0HN33NNC8MALI:0000000B": done reading request body.
+2024-04-23 23:23:34.013 +05:30 [DBG] 1 candidate(s) found for the request path '/api/BookFreeSession'
+2024-04-23 23:23:34.014 +05:30 [DBG] Endpoint 'Backend.Controllers.BookFreeSessionController.BookSession (Backend)' with route pattern 'api/BookFreeSession' is valid for the request path '/api/BookFreeSession'
+2024-04-23 23:23:34.015 +05:30 [DBG] Request matched endpoint 'Backend.Controllers.BookFreeSessionController.BookSession (Backend)'
+2024-04-23 23:23:34.016 +05:30 [INF] Executing endpoint 'Backend.Controllers.BookFreeSessionController.BookSession (Backend)'
+2024-04-23 23:23:34.019 +05:30 [INF] Route matched with {action = "BookSession", controller = "BookFreeSession"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult BookSession(Backend.Models.AnonymousUserRequest) on controller Backend.Controllers.BookFreeSessionController (Backend).
+2024-04-23 23:23:34.021 +05:30 [DBG] Execution plan of authorization filters (in the following order): ["None"]
+2024-04-23 23:23:34.022 +05:30 [DBG] Execution plan of resource filters (in the following order): ["None"]
+2024-04-23 23:23:34.023 +05:30 [DBG] Execution plan of action filters (in the following order): ["Microsoft.AspNetCore.Mvc.ModelBinding.UnsupportedContentTypeFilter (Order: -3000)","Microsoft.AspNetCore.Mvc.Infrastructure.ModelStateInvalidFilter (Order: -2000)"]
+2024-04-23 23:23:34.024 +05:30 [DBG] Execution plan of exception filters (in the following order): ["None"]
+2024-04-23 23:23:34.026 +05:30 [DBG] Execution plan of result filters (in the following order): ["Microsoft.AspNetCore.Mvc.Infrastructure.ClientErrorResultFilter (Order: -2000)"]
+2024-04-23 23:23:34.027 +05:30 [DBG] Executing controller factory for controller Backend.Controllers.BookFreeSessionController (Backend)
+2024-04-23 23:23:34.028 +05:30 [DBG] Executed controller factory for controller Backend.Controllers.BookFreeSessionController (Backend)
+2024-04-23 23:23:34.029 +05:30 [DBG] Attempting to bind parameter 'request' of type 'Backend.Models.AnonymousUserRequest' ...
+2024-04-23 23:23:34.029 +05:30 [DBG] Attempting to bind parameter 'request' of type 'Backend.Models.AnonymousUserRequest' using the name '' in request data ...
+2024-04-23 23:23:34.030 +05:30 [DBG] Selected input formatter 'Microsoft.AspNetCore.Mvc.Formatters.SystemTextJsonInputFormatter' for content type 'application/json'.
+2024-04-23 23:23:34.032 +05:30 [DBG] JSON input formatter threw an exception: The input does not contain any JSON tokens. Expected the input to start with a valid JSON token, when isFinalBlock is true. Path: $ | LineNumber: 0 | BytePositionInLine: 0.
+2024-04-23 23:23:34.033 +05:30 [DBG] Done attempting to bind parameter 'request' of type 'Backend.Models.AnonymousUserRequest'.
+2024-04-23 23:23:34.034 +05:30 [DBG] Done attempting to bind parameter 'request' of type 'Backend.Models.AnonymousUserRequest'.
+2024-04-23 23:23:34.035 +05:30 [DBG] Attempting to validate the bound parameter 'request' of type 'Backend.Models.AnonymousUserRequest' ...
+2024-04-23 23:23:34.036 +05:30 [DBG] Done attempting to validate the bound parameter 'request' of type 'Backend.Models.AnonymousUserRequest'.
+2024-04-23 23:23:34.037 +05:30 [DBG] The request has model state errors, returning an error response.
+2024-04-23 23:23:34.038 +05:30 [DBG] Request was short circuited at action filter 'Microsoft.AspNetCore.Mvc.Infrastructure.ModelStateInvalidFilter'.
+2024-04-23 23:23:34.039 +05:30 [DBG] List of registered output formatters, in the following order: ["Microsoft.AspNetCore.Mvc.Formatters.HttpNoContentOutputFormatter","Microsoft.AspNetCore.Mvc.Formatters.StringOutputFormatter","Microsoft.AspNetCore.Mvc.Formatters.StreamOutputFormatter","Microsoft.AspNetCore.Mvc.Formatters.SystemTextJsonOutputFormatter"]
+2024-04-23 23:23:34.040 +05:30 [DBG] No information found on request to perform content negotiation.
+2024-04-23 23:23:34.041 +05:30 [DBG] Attempting to select the first output formatter in the output formatters list which supports a content type from the explicitly specified content types '["application/problem+json","application/problem+xml","application/problem+json","application/problem+xml"]'.
+2024-04-23 23:23:34.043 +05:30 [DBG] Selected output formatter 'Microsoft.AspNetCore.Mvc.Formatters.SystemTextJsonOutputFormatter' and content type 'application/problem+json' to write the response.
+2024-04-23 23:23:34.044 +05:30 [INF] Executing BadRequestObjectResult, writing value of type 'Microsoft.AspNetCore.Mvc.ValidationProblemDetails'.
+2024-04-23 23:23:34.047 +05:30 [INF] Executed action Backend.Controllers.BookFreeSessionController.BookSession (Backend) in 20.4409ms
+2024-04-23 23:23:34.048 +05:30 [INF] Executed endpoint 'Backend.Controllers.BookFreeSessionController.BookSession (Backend)'
+2024-04-23 23:23:34.049 +05:30 [INF] HTTP POST /api/BookFreeSession responded 400 in 2179.0939 ms
+2024-04-23 23:23:34.050 +05:30 [INF] Request finished HTTP/2 POST https://localhost:7169/api/BookFreeSession - 400 null application/problem+json; charset=utf-8 2185.3087ms
+2024-04-23 23:23:36.209 +05:30 [DBG] Connection id "0HN33NNC8MALI" received FIN.
+2024-04-23 23:23:36.211 +05:30 [DBG] The connection queue processing loop for 0HN33NNC8MALI completed.
+2024-04-23 23:23:36.211 +05:30 [DBG] Connection id "0HN33NNC8MALI" is closed. The last processed stream ID was 11.
+2024-04-23 23:23:36.215 +05:30 [DBG] Connection id "0HN33NNC8MALI" sending FIN because: "The Socket transport's send loop completed gracefully."
+2024-04-23 23:23:36.222 +05:30 [DBG] Connection id "0HN33NNC8MALI" stopped.
+2024-04-23 23:24:03.134 +05:30 [DBG] Connection id "0HN33NNC8MALJ" accepted.
+2024-04-23 23:24:03.149 +05:30 [DBG] Connection id "0HN33NNC8MALJ" started.
+2024-04-23 23:24:03.161 +05:30 [DBG] Connection 0HN33NNC8MALJ established using the following protocol: "Tls13"
+2024-04-23 23:24:03.167 +05:30 [INF] Request starting HTTP/2 POST https://localhost:7169/api/BookFreeSession - application/json 116
+2024-04-23 23:24:03.169 +05:30 [DBG] POST requests are not supported
+2024-04-23 23:24:05.164 +05:30 [INF] Pipeline has started
+2024-04-23 23:24:05.403 +05:30 [DBG] Connection id "0HN33NNC8MALJ", Request id "0HN33NNC8MALJ:00000001": started reading request body.
+2024-04-23 23:24:05.404 +05:30 [DBG] Connection id "0HN33NNC8MALJ", Request id "0HN33NNC8MALJ:00000001": done reading request body.
+2024-04-23 23:24:08.640 +05:30 [DBG] 1 candidate(s) found for the request path '/api/BookFreeSession'
+2024-04-23 23:24:08.642 +05:30 [DBG] Endpoint 'Backend.Controllers.BookFreeSessionController.BookSession (Backend)' with route pattern 'api/BookFreeSession' is valid for the request path '/api/BookFreeSession'
+2024-04-23 23:24:08.643 +05:30 [DBG] Request matched endpoint 'Backend.Controllers.BookFreeSessionController.BookSession (Backend)'
+2024-04-23 23:24:08.645 +05:30 [INF] Executing endpoint 'Backend.Controllers.BookFreeSessionController.BookSession (Backend)'
+2024-04-23 23:24:08.647 +05:30 [INF] Route matched with {action = "BookSession", controller = "BookFreeSession"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult BookSession(Backend.Models.AnonymousUserRequest) on controller Backend.Controllers.BookFreeSessionController (Backend).
+2024-04-23 23:24:08.648 +05:30 [DBG] Execution plan of authorization filters (in the following order): ["None"]
+2024-04-23 23:24:08.649 +05:30 [DBG] Execution plan of resource filters (in the following order): ["None"]
+2024-04-23 23:24:08.650 +05:30 [DBG] Execution plan of action filters (in the following order): ["Microsoft.AspNetCore.Mvc.ModelBinding.UnsupportedContentTypeFilter (Order: -3000)","Microsoft.AspNetCore.Mvc.Infrastructure.ModelStateInvalidFilter (Order: -2000)"]
+2024-04-23 23:24:08.651 +05:30 [DBG] Execution plan of exception filters (in the following order): ["None"]
+2024-04-23 23:24:08.652 +05:30 [DBG] Execution plan of result filters (in the following order): ["Microsoft.AspNetCore.Mvc.Infrastructure.ClientErrorResultFilter (Order: -2000)"]
+2024-04-23 23:24:08.653 +05:30 [DBG] Executing controller factory for controller Backend.Controllers.BookFreeSessionController (Backend)
+2024-04-23 23:24:08.654 +05:30 [DBG] Executed controller factory for controller Backend.Controllers.BookFreeSessionController (Backend)
+2024-04-23 23:24:08.655 +05:30 [DBG] Attempting to bind parameter 'request' of type 'Backend.Models.AnonymousUserRequest' ...
+2024-04-23 23:24:08.656 +05:30 [DBG] Attempting to bind parameter 'request' of type 'Backend.Models.AnonymousUserRequest' using the name '' in request data ...
+2024-04-23 23:24:08.657 +05:30 [DBG] Selected input formatter 'Microsoft.AspNetCore.Mvc.Formatters.SystemTextJsonInputFormatter' for content type 'application/json'.
+2024-04-23 23:24:08.658 +05:30 [DBG] JSON input formatter threw an exception: The input does not contain any JSON tokens. Expected the input to start with a valid JSON token, when isFinalBlock is true. Path: $ | LineNumber: 0 | BytePositionInLine: 0.
+2024-04-23 23:24:08.659 +05:30 [DBG] Done attempting to bind parameter 'request' of type 'Backend.Models.AnonymousUserRequest'.
+2024-04-23 23:24:08.659 +05:30 [DBG] Done attempting to bind parameter 'request' of type 'Backend.Models.AnonymousUserRequest'.
+2024-04-23 23:24:08.660 +05:30 [DBG] Attempting to validate the bound parameter 'request' of type 'Backend.Models.AnonymousUserRequest' ...
+2024-04-23 23:24:08.661 +05:30 [DBG] Done attempting to validate the bound parameter 'request' of type 'Backend.Models.AnonymousUserRequest'.
+2024-04-23 23:24:08.662 +05:30 [DBG] The request has model state errors, returning an error response.
+2024-04-23 23:24:08.664 +05:30 [DBG] Request was short circuited at action filter 'Microsoft.AspNetCore.Mvc.Infrastructure.ModelStateInvalidFilter'.
+2024-04-23 23:24:08.664 +05:30 [DBG] List of registered output formatters, in the following order: ["Microsoft.AspNetCore.Mvc.Formatters.HttpNoContentOutputFormatter","Microsoft.AspNetCore.Mvc.Formatters.StringOutputFormatter","Microsoft.AspNetCore.Mvc.Formatters.StreamOutputFormatter","Microsoft.AspNetCore.Mvc.Formatters.SystemTextJsonOutputFormatter"]
+2024-04-23 23:24:08.666 +05:30 [DBG] No information found on request to perform content negotiation.
+2024-04-23 23:24:08.666 +05:30 [DBG] Attempting to select the first output formatter in the output formatters list which supports a content type from the explicitly specified content types '["application/problem+json","application/problem+xml","application/problem+json","application/problem+xml"]'.
+2024-04-23 23:24:08.667 +05:30 [DBG] Selected output formatter 'Microsoft.AspNetCore.Mvc.Formatters.SystemTextJsonOutputFormatter' and content type 'application/problem+json' to write the response.
+2024-04-23 23:24:08.668 +05:30 [INF] Executing BadRequestObjectResult, writing value of type 'Microsoft.AspNetCore.Mvc.ValidationProblemDetails'.
+2024-04-23 23:24:08.669 +05:30 [INF] Executed action Backend.Controllers.BookFreeSessionController.BookSession (Backend) in 16.043ms
+2024-04-23 23:24:08.670 +05:30 [INF] Executed endpoint 'Backend.Controllers.BookFreeSessionController.BookSession (Backend)'
+2024-04-23 23:24:10.019 +05:30 [INF] HTTP POST /api/BookFreeSession responded 400 in 6849.0282 ms
+2024-04-23 23:24:10.020 +05:30 [INF] Request finished HTTP/2 POST https://localhost:7169/api/BookFreeSession - 400 null application/problem+json; charset=utf-8 6852.6925ms
+2024-04-23 23:25:15.397 +05:30 [INF] Request starting HTTP/2 POST https://localhost:7169/api/BookFreeSession - application/json 116
+2024-04-23 23:25:15.400 +05:30 [DBG] POST requests are not supported
+2024-04-23 23:25:21.571 +05:30 [INF] Pipeline has started
+2024-04-23 23:25:21.572 +05:30 [DBG] Connection id "0HN33NNC8MALJ", Request id "0HN33NNC8MALJ:00000003": started reading request body.
+2024-04-23 23:25:21.574 +05:30 [DBG] Connection id "0HN33NNC8MALJ", Request id "0HN33NNC8MALJ:00000003": done reading request body.
+2024-04-23 23:25:21.576 +05:30 [DBG] 1 candidate(s) found for the request path '/api/BookFreeSession'
+2024-04-23 23:25:21.577 +05:30 [DBG] Endpoint 'Backend.Controllers.BookFreeSessionController.BookSession (Backend)' with route pattern 'api/BookFreeSession' is valid for the request path '/api/BookFreeSession'
+2024-04-23 23:25:21.578 +05:30 [DBG] Request matched endpoint 'Backend.Controllers.BookFreeSessionController.BookSession (Backend)'
+2024-04-23 23:25:21.579 +05:30 [INF] Executing endpoint 'Backend.Controllers.BookFreeSessionController.BookSession (Backend)'
+2024-04-23 23:25:21.579 +05:30 [INF] Route matched with {action = "BookSession", controller = "BookFreeSession"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult BookSession(Backend.Models.AnonymousUserRequest) on controller Backend.Controllers.BookFreeSessionController (Backend).
+2024-04-23 23:25:21.581 +05:30 [DBG] Execution plan of authorization filters (in the following order): ["None"]
+2024-04-23 23:25:21.582 +05:30 [DBG] Execution plan of resource filters (in the following order): ["None"]
+2024-04-23 23:25:21.583 +05:30 [DBG] Execution plan of action filters (in the following order): ["Microsoft.AspNetCore.Mvc.ModelBinding.UnsupportedContentTypeFilter (Order: -3000)","Microsoft.AspNetCore.Mvc.Infrastructure.ModelStateInvalidFilter (Order: -2000)"]
+2024-04-23 23:25:21.585 +05:30 [DBG] Execution plan of exception filters (in the following order): ["None"]
+2024-04-23 23:25:21.586 +05:30 [DBG] Execution plan of result filters (in the following order): ["Microsoft.AspNetCore.Mvc.Infrastructure.ClientErrorResultFilter (Order: -2000)"]
+2024-04-23 23:25:21.587 +05:30 [DBG] Executing controller factory for controller Backend.Controllers.BookFreeSessionController (Backend)
+2024-04-23 23:25:33.325 +05:30 [DBG] Executed controller factory for controller Backend.Controllers.BookFreeSessionController (Backend)
+2024-04-23 23:25:33.327 +05:30 [DBG] Attempting to bind parameter 'request' of type 'Backend.Models.AnonymousUserRequest' ...
+2024-04-23 23:25:33.328 +05:30 [DBG] Attempting to bind parameter 'request' of type 'Backend.Models.AnonymousUserRequest' using the name '' in request data ...
+2024-04-23 23:25:33.329 +05:30 [DBG] Selected input formatter 'Microsoft.AspNetCore.Mvc.Formatters.SystemTextJsonInputFormatter' for content type 'application/json'.
+2024-04-23 23:25:33.331 +05:30 [DBG] JSON input formatter threw an exception: The input does not contain any JSON tokens. Expected the input to start with a valid JSON token, when isFinalBlock is true. Path: $ | LineNumber: 0 | BytePositionInLine: 0.
+2024-04-23 23:25:33.332 +05:30 [DBG] Done attempting to bind parameter 'request' of type 'Backend.Models.AnonymousUserRequest'.
+2024-04-23 23:25:33.333 +05:30 [DBG] Done attempting to bind parameter 'request' of type 'Backend.Models.AnonymousUserRequest'.
+2024-04-23 23:25:33.334 +05:30 [DBG] Attempting to validate the bound parameter 'request' of type 'Backend.Models.AnonymousUserRequest' ...
+2024-04-23 23:25:33.335 +05:30 [DBG] Done attempting to validate the bound parameter 'request' of type 'Backend.Models.AnonymousUserRequest'.
+2024-04-23 23:25:33.335 +05:30 [DBG] The request has model state errors, returning an error response.
+2024-04-23 23:25:33.336 +05:30 [DBG] Request was short circuited at action filter 'Microsoft.AspNetCore.Mvc.Infrastructure.ModelStateInvalidFilter'.
+2024-04-23 23:25:33.337 +05:30 [DBG] List of registered output formatters, in the following order: ["Microsoft.AspNetCore.Mvc.Formatters.HttpNoContentOutputFormatter","Microsoft.AspNetCore.Mvc.Formatters.StringOutputFormatter","Microsoft.AspNetCore.Mvc.Formatters.StreamOutputFormatter","Microsoft.AspNetCore.Mvc.Formatters.SystemTextJsonOutputFormatter"]
+2024-04-23 23:25:33.339 +05:30 [DBG] No information found on request to perform content negotiation.
+2024-04-23 23:25:33.340 +05:30 [DBG] Attempting to select the first output formatter in the output formatters list which supports a content type from the explicitly specified content types '["application/problem+json","application/problem+xml","application/problem+json","application/problem+xml"]'.
+2024-04-23 23:25:33.342 +05:30 [DBG] Selected output formatter 'Microsoft.AspNetCore.Mvc.Formatters.SystemTextJsonOutputFormatter' and content type 'application/problem+json' to write the response.
+2024-04-23 23:25:33.343 +05:30 [INF] Executing BadRequestObjectResult, writing value of type 'Microsoft.AspNetCore.Mvc.ValidationProblemDetails'.
+2024-04-23 23:25:33.344 +05:30 [INF] Executed action Backend.Controllers.BookFreeSessionController.BookSession (Backend) in 11757.1837ms
+2024-04-23 23:25:33.350 +05:30 [INF] Executed endpoint 'Backend.Controllers.BookFreeSessionController.BookSession (Backend)'
+2024-04-23 23:26:34.490 +05:30 [INF] HTTP POST /api/BookFreeSession responded 400 in 79088.9922 ms
+2024-04-23 23:26:34.503 +05:30 [INF] Request finished HTTP/2 POST https://localhost:7169/api/BookFreeSession - 400 null application/problem+json; charset=utf-8 79106.251ms
+2024-04-23 23:26:51.498 +05:30 [DBG] Connection id "0HN33NNC8MALJ" received FIN.
+2024-04-23 23:26:51.500 +05:30 [DBG] Connection id "0HN33NNC8MALJ" is closed. The last processed stream ID was 3.
+2024-04-23 23:26:51.500 +05:30 [DBG] The connection queue processing loop for 0HN33NNC8MALJ completed.
+2024-04-23 23:26:51.501 +05:30 [DBG] Connection id "0HN33NNC8MALJ" sending FIN because: "The Socket transport's send loop completed gracefully."
+2024-04-23 23:26:51.506 +05:30 [DBG] Connection id "0HN33NNC8MALJ" stopped.
+2024-04-23 23:32:51.603 +05:30 [DBG] Registered model binder providers, in the following order: ["Microsoft.AspNetCore.Mvc.ModelBinding.Binders.BinderTypeModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.ServicesModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.BodyModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.HeaderModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.FloatingPointTypeModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.EnumTypeModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.DateTimeModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.SimpleTypeModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.TryParseModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.CancellationTokenModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.ByteArrayModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.FormFileModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.FormCollectionModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.KeyValuePairModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.DictionaryModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.ArrayModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.CollectionModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.ComplexObjectModelBinderProvider"]
+2024-04-23 23:32:51.700 +05:30 [DBG] Hosting starting
+2024-04-23 23:32:52.039 +05:30 [INF] Now listening on: https://localhost:7169
+2024-04-23 23:32:52.040 +05:30 [INF] Now listening on: http://localhost:5064
+2024-04-23 23:32:52.041 +05:30 [DBG] Loaded hosting startup assembly Backend
+2024-04-23 23:32:52.042 +05:30 [DBG] Loaded hosting startup assembly Microsoft.AspNetCore.Watch.BrowserRefresh
+2024-04-23 23:32:52.043 +05:30 [DBG] Loaded hosting startup assembly Microsoft.WebTools.BrowserLink.Net
+2024-04-23 23:32:52.044 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2024-04-23 23:32:52.045 +05:30 [INF] Hosting environment: Development
+2024-04-23 23:32:52.046 +05:30 [INF] Content root path: D:\TeachingSoftware\Backend
+2024-04-23 23:32:52.047 +05:30 [DBG] Hosting started
+2024-04-23 23:32:52.291 +05:30 [DBG] Connection id "0HN33NUC2UBOO" received FIN.
+2024-04-23 23:32:52.293 +05:30 [DBG] Connection id "0HN33NUC2UBOO" accepted.
+2024-04-23 23:32:52.297 +05:30 [DBG] Connection id "0HN33NUC2UBOO" started.
+2024-04-23 23:32:52.339 +05:30 [DBG] Failed to authenticate HTTPS connection.
+System.IO.IOException: Received an unexpected EOF or 0 bytes from the transport stream.
+   at System.Net.Security.SslStream.ReceiveHandshakeFrameAsync[TIOAdapter](CancellationToken cancellationToken)
+   at System.Net.Security.SslStream.ForceAuthenticationAsync[TIOAdapter](Boolean receiveFirst, Byte[] reAuthenticationData, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Https.Internal.HttpsConnectionMiddleware.OnConnectionAsync(ConnectionContext context)
+2024-04-23 23:32:52.366 +05:30 [DBG] Connection id "0HN33NUC2UBOO" stopped.
+2024-04-23 23:32:52.372 +05:30 [DBG] Connection id "0HN33NUC2UBOO" sending FIN because: "The Socket transport's send loop completed gracefully."
+2024-04-23 23:32:52.510 +05:30 [DBG] Connection id "0HN33NUC2UBOP" accepted.
+2024-04-23 23:32:52.512 +05:30 [DBG] Connection id "0HN33NUC2UBOP" started.
+2024-04-23 23:32:52.589 +05:30 [DBG] Connection 0HN33NUC2UBOP established using the following protocol: "Tls13"
+2024-04-23 23:32:52.672 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7169/swagger/index.html - null null
+2024-04-23 23:32:52.711 +05:30 [DBG] Wildcard detected, all requests with hosts will be allowed.
+2024-04-23 23:32:52.802 +05:30 [DBG] Response markup is scheduled to include browser refresh script injection.
+2024-04-23 23:32:52.917 +05:30 [DBG] Response markup was updated to include browser refresh script injection.
+2024-04-23 23:32:52.922 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7169/swagger/index.html - 200 null text/html;charset=utf-8 251.9134ms
+2024-04-23 23:32:52.929 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7169/_framework/aspnetcore-browser-refresh.js - null null
+2024-04-23 23:32:52.929 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7169/_vs/browserLink - null null
+2024-04-23 23:32:52.957 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7169/_framework/aspnetcore-browser-refresh.js - 200 13750 application/javascript; charset=utf-8 27.1151ms
+2024-04-23 23:32:52.975 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7169/_vs/browserLink - 200 null text/javascript; charset=UTF-8 45.3273ms
+2024-04-23 23:32:53.231 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7169/swagger/v1/swagger.json - null null
+2024-04-23 23:32:53.350 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7169/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 118.984ms
+2024-04-23 23:32:56.953 +05:30 [DBG] Connection id "0HN33NUC2UBOP" received FIN.
+2024-04-23 23:32:56.960 +05:30 [DBG] The connection queue processing loop for 0HN33NUC2UBOP completed.
+2024-04-23 23:32:56.962 +05:30 [DBG] Connection id "0HN33NUC2UBOP" is closed. The last processed stream ID was 7.
+2024-04-23 23:32:56.963 +05:30 [DBG] Connection id "0HN33NUC2UBOP" sending FIN because: "The Socket transport's send loop completed gracefully."
+2024-04-23 23:32:56.969 +05:30 [DBG] Connection id "0HN33NUC2UBOP" stopped.
+2024-04-23 23:33:22.368 +05:30 [DBG] Connection id "0HN33NUC2UBOQ" accepted.
+2024-04-23 23:33:22.379 +05:30 [DBG] Connection id "0HN33NUC2UBOQ" started.
+2024-04-23 23:33:22.386 +05:30 [DBG] Connection 0HN33NUC2UBOQ established using the following protocol: "Tls13"
+2024-04-23 23:33:22.393 +05:30 [INF] Request starting HTTP/2 POST https://localhost:7169/api/BookFreeSession - application/json 106
+2024-04-23 23:33:22.398 +05:30 [DBG] POST requests are not supported
+2024-04-23 23:33:25.537 +05:30 [INF] Pipeline has started
+2024-04-23 23:33:25.678 +05:30 [DBG] Connection id "0HN33NUC2UBOQ", Request id "0HN33NUC2UBOQ:00000001": started reading request body.
+2024-04-23 23:33:25.680 +05:30 [DBG] Connection id "0HN33NUC2UBOQ", Request id "0HN33NUC2UBOQ:00000001": done reading request body.
+2024-04-23 23:33:25.699 +05:30 [DBG] 1 candidate(s) found for the request path '/api/BookFreeSession'
+2024-04-23 23:33:25.703 +05:30 [DBG] Endpoint 'Backend.Controllers.BookFreeSessionController.BookSession (Backend)' with route pattern 'api/BookFreeSession' is valid for the request path '/api/BookFreeSession'
+2024-04-23 23:33:25.705 +05:30 [DBG] Request matched endpoint 'Backend.Controllers.BookFreeSessionController.BookSession (Backend)'
+2024-04-23 23:33:25.708 +05:30 [INF] Executing endpoint 'Backend.Controllers.BookFreeSessionController.BookSession (Backend)'
+2024-04-23 23:33:25.728 +05:30 [INF] Route matched with {action = "BookSession", controller = "BookFreeSession"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult BookSession(Backend.Models.AnonymousUserRequest) on controller Backend.Controllers.BookFreeSessionController (Backend).
+2024-04-23 23:33:25.731 +05:30 [DBG] Execution plan of authorization filters (in the following order): ["None"]
+2024-04-23 23:33:25.733 +05:30 [DBG] Execution plan of resource filters (in the following order): ["None"]
+2024-04-23 23:33:25.735 +05:30 [DBG] Execution plan of action filters (in the following order): ["Microsoft.AspNetCore.Mvc.ModelBinding.UnsupportedContentTypeFilter (Order: -3000)","Microsoft.AspNetCore.Mvc.Infrastructure.ModelStateInvalidFilter (Order: -2000)"]
+2024-04-23 23:33:25.737 +05:30 [DBG] Execution plan of exception filters (in the following order): ["None"]
+2024-04-23 23:33:25.738 +05:30 [DBG] Execution plan of result filters (in the following order): ["Microsoft.AspNetCore.Mvc.Infrastructure.ClientErrorResultFilter (Order: -2000)"]
+2024-04-23 23:33:25.742 +05:30 [DBG] Executing controller factory for controller Backend.Controllers.BookFreeSessionController (Backend)
+2024-04-23 23:33:27.126 +05:30 [DBG] Executed controller factory for controller Backend.Controllers.BookFreeSessionController (Backend)
+2024-04-23 23:33:27.140 +05:30 [DBG] Attempting to bind parameter 'request' of type 'Backend.Models.AnonymousUserRequest' ...
+2024-04-23 23:33:27.144 +05:30 [DBG] Attempting to bind parameter 'request' of type 'Backend.Models.AnonymousUserRequest' using the name '' in request data ...
+2024-04-23 23:33:27.147 +05:30 [DBG] Selected input formatter 'Microsoft.AspNetCore.Mvc.Formatters.SystemTextJsonInputFormatter' for content type 'application/json'.
+2024-04-23 23:33:27.159 +05:30 [DBG] JSON input formatter threw an exception: The input does not contain any JSON tokens. Expected the input to start with a valid JSON token, when isFinalBlock is true. Path: $ | LineNumber: 0 | BytePositionInLine: 0.
+2024-04-23 23:33:27.161 +05:30 [DBG] Done attempting to bind parameter 'request' of type 'Backend.Models.AnonymousUserRequest'.
+2024-04-23 23:33:27.162 +05:30 [DBG] Done attempting to bind parameter 'request' of type 'Backend.Models.AnonymousUserRequest'.
+2024-04-23 23:33:27.163 +05:30 [DBG] Attempting to validate the bound parameter 'request' of type 'Backend.Models.AnonymousUserRequest' ...
+2024-04-23 23:33:27.171 +05:30 [DBG] Done attempting to validate the bound parameter 'request' of type 'Backend.Models.AnonymousUserRequest'.
+2024-04-23 23:33:27.175 +05:30 [DBG] The request has model state errors, returning an error response.
+2024-04-23 23:33:27.178 +05:30 [DBG] Request was short circuited at action filter 'Microsoft.AspNetCore.Mvc.Infrastructure.ModelStateInvalidFilter'.
+2024-04-23 23:33:27.181 +05:30 [DBG] List of registered output formatters, in the following order: ["Microsoft.AspNetCore.Mvc.Formatters.HttpNoContentOutputFormatter","Microsoft.AspNetCore.Mvc.Formatters.StringOutputFormatter","Microsoft.AspNetCore.Mvc.Formatters.StreamOutputFormatter","Microsoft.AspNetCore.Mvc.Formatters.SystemTextJsonOutputFormatter"]
+2024-04-23 23:33:27.184 +05:30 [DBG] No information found on request to perform content negotiation.
+2024-04-23 23:33:27.186 +05:30 [DBG] Attempting to select the first output formatter in the output formatters list which supports a content type from the explicitly specified content types '["application/problem+json","application/problem+xml","application/problem+json","application/problem+xml"]'.
+2024-04-23 23:33:27.189 +05:30 [DBG] Selected output formatter 'Microsoft.AspNetCore.Mvc.Formatters.SystemTextJsonOutputFormatter' and content type 'application/problem+json' to write the response.
+2024-04-23 23:33:27.191 +05:30 [INF] Executing BadRequestObjectResult, writing value of type 'Microsoft.AspNetCore.Mvc.ValidationProblemDetails'.
+2024-04-23 23:33:27.217 +05:30 [INF] Executed action Backend.Controllers.BookFreeSessionController.BookSession (Backend) in 1473.5645ms
+2024-04-23 23:33:27.218 +05:30 [INF] Executed endpoint 'Backend.Controllers.BookFreeSessionController.BookSession (Backend)'
+2024-04-23 23:33:27.220 +05:30 [INF] HTTP POST /api/BookFreeSession responded 400 in 4818.7108 ms
+2024-04-23 23:33:27.221 +05:30 [INF] Request finished HTTP/2 POST https://localhost:7169/api/BookFreeSession - 400 null application/problem+json; charset=utf-8 4829.0119ms
+2024-04-23 23:33:37.013 +05:30 [DBG] Connection id "0HN33NUC2UBOQ" received FIN.
+2024-04-23 23:33:37.019 +05:30 [DBG] Connection id "0HN33NUC2UBOQ" is closed. The last processed stream ID was 1.
+2024-04-23 23:33:37.019 +05:30 [DBG] The connection queue processing loop for 0HN33NUC2UBOQ completed.
+2024-04-23 23:33:37.022 +05:30 [DBG] Connection id "0HN33NUC2UBOQ" sending FIN because: "The Socket transport's send loop completed gracefully."
+2024-04-23 23:33:37.042 +05:30 [DBG] Connection id "0HN33NUC2UBOQ" stopped.
+2024-04-23 23:35:46.288 +05:30 [DBG] Registered model binder providers, in the following order: ["Microsoft.AspNetCore.Mvc.ModelBinding.Binders.BinderTypeModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.ServicesModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.BodyModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.HeaderModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.FloatingPointTypeModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.EnumTypeModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.DateTimeModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.SimpleTypeModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.TryParseModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.CancellationTokenModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.ByteArrayModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.FormFileModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.FormCollectionModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.KeyValuePairModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.DictionaryModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.ArrayModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.CollectionModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.ComplexObjectModelBinderProvider"]
+2024-04-23 23:35:46.390 +05:30 [DBG] Hosting starting
+2024-04-23 23:35:46.605 +05:30 [INF] Now listening on: https://localhost:7169
+2024-04-23 23:35:46.606 +05:30 [INF] Now listening on: http://localhost:5064
+2024-04-23 23:35:46.608 +05:30 [DBG] Loaded hosting startup assembly Backend
+2024-04-23 23:35:46.609 +05:30 [DBG] Loaded hosting startup assembly Microsoft.AspNetCore.Watch.BrowserRefresh
+2024-04-23 23:35:46.610 +05:30 [DBG] Loaded hosting startup assembly Microsoft.WebTools.BrowserLink.Net
+2024-04-23 23:35:46.612 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2024-04-23 23:35:46.613 +05:30 [INF] Hosting environment: Development
+2024-04-23 23:35:46.614 +05:30 [INF] Content root path: D:\TeachingSoftware\Backend
+2024-04-23 23:35:46.615 +05:30 [DBG] Hosting started
+2024-04-23 23:35:46.623 +05:30 [DBG] Connection id "0HN33O001GLF2" accepted.
+2024-04-23 23:35:46.626 +05:30 [DBG] Connection id "0HN33O001GLF2" started.
+2024-04-23 23:35:46.634 +05:30 [DBG] Connection id "0HN33O001GLF2" received FIN.
+2024-04-23 23:35:46.656 +05:30 [DBG] Failed to authenticate HTTPS connection.
+System.IO.IOException: Received an unexpected EOF or 0 bytes from the transport stream.
+   at System.Net.Security.SslStream.ReceiveHandshakeFrameAsync[TIOAdapter](CancellationToken cancellationToken)
+   at System.Net.Security.SslStream.ForceAuthenticationAsync[TIOAdapter](Boolean receiveFirst, Byte[] reAuthenticationData, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Https.Internal.HttpsConnectionMiddleware.OnConnectionAsync(ConnectionContext context)
+2024-04-23 23:35:46.688 +05:30 [DBG] Connection id "0HN33O001GLF2" stopped.
+2024-04-23 23:35:46.694 +05:30 [DBG] Connection id "0HN33O001GLF2" sending FIN because: "The Socket transport's send loop completed gracefully."
+2024-04-23 23:35:47.000 +05:30 [DBG] Connection id "0HN33O001GLF3" accepted.
+2024-04-23 23:35:47.006 +05:30 [DBG] Connection id "0HN33O001GLF3" started.
+2024-04-23 23:35:47.108 +05:30 [DBG] Connection 0HN33O001GLF3 established using the following protocol: "Tls13"
+2024-04-23 23:35:47.178 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7169/swagger/index.html - null null
+2024-04-23 23:35:47.221 +05:30 [DBG] Wildcard detected, all requests with hosts will be allowed.
+2024-04-23 23:35:47.380 +05:30 [DBG] Response markup is scheduled to include browser refresh script injection.
+2024-04-23 23:35:47.506 +05:30 [DBG] Response markup was updated to include browser refresh script injection.
+2024-04-23 23:35:47.511 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7169/swagger/index.html - 200 null text/html;charset=utf-8 333.7787ms
+2024-04-23 23:35:47.523 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7169/_framework/aspnetcore-browser-refresh.js - null null
+2024-04-23 23:35:47.523 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7169/_vs/browserLink - null null
+2024-04-23 23:35:47.587 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7169/_framework/aspnetcore-browser-refresh.js - 200 13750 application/javascript; charset=utf-8 64.3882ms
+2024-04-23 23:35:47.602 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7169/_vs/browserLink - 200 null text/javascript; charset=UTF-8 79.0428ms
+2024-04-23 23:35:47.719 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7169/swagger/v1/swagger.json - null null
+2024-04-23 23:35:47.869 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7169/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 150.9346ms
+2024-04-23 23:35:57.251 +05:30 [DBG] Connection id "0HN33O001GLF3" received FIN.
+2024-04-23 23:35:57.256 +05:30 [DBG] Connection id "0HN33O001GLF3" sending FIN because: "The Socket transport's send loop completed gracefully."
+2024-04-23 23:35:57.268 +05:30 [DBG] Connection id "0HN33O001GLF3" is closed. The last processed stream ID was 7.
+2024-04-23 23:35:57.274 +05:30 [DBG] The connection queue processing loop for 0HN33O001GLF3 completed.
+2024-04-23 23:35:57.279 +05:30 [DBG] Connection id "0HN33O001GLF3" stopped.
+2024-04-23 23:35:58.050 +05:30 [DBG] Connection id "0HN33O001GLF4" accepted.
+2024-04-23 23:35:58.052 +05:30 [DBG] Connection id "0HN33O001GLF4" started.
+2024-04-23 23:35:58.058 +05:30 [DBG] Connection 0HN33O001GLF4 established using the following protocol: "Tls13"
+2024-04-23 23:35:58.062 +05:30 [INF] Request starting HTTP/2 POST https://localhost:7169/api/BookFreeSession - application/json 117
+2024-04-23 23:35:58.068 +05:30 [DBG] POST requests are not supported
+2024-04-23 23:36:00.473 +05:30 [INF] Pipeline has started
+2024-04-23 23:36:00.480 +05:30 [DBG] Connection id "0HN33O001GLF4", Request id "0HN33O001GLF4:00000001": started reading request body.
+2024-04-23 23:36:00.481 +05:30 [DBG] Connection id "0HN33O001GLF4", Request id "0HN33O001GLF4:00000001": done reading request body.
+2024-04-23 23:36:00.501 +05:30 [DBG] 1 candidate(s) found for the request path '/api/BookFreeSession'
+2024-04-23 23:36:00.504 +05:30 [DBG] Endpoint 'Backend.Controllers.BookFreeSessionController.BookSession (Backend)' with route pattern 'api/BookFreeSession' is valid for the request path '/api/BookFreeSession'
+2024-04-23 23:36:00.505 +05:30 [DBG] Request matched endpoint 'Backend.Controllers.BookFreeSessionController.BookSession (Backend)'
+2024-04-23 23:36:00.509 +05:30 [INF] Executing endpoint 'Backend.Controllers.BookFreeSessionController.BookSession (Backend)'
+2024-04-23 23:36:00.535 +05:30 [INF] Route matched with {action = "BookSession", controller = "BookFreeSession"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult BookSession(Backend.Models.AnonymousUserRequest) on controller Backend.Controllers.BookFreeSessionController (Backend).
+2024-04-23 23:36:00.538 +05:30 [DBG] Execution plan of authorization filters (in the following order): ["None"]
+2024-04-23 23:36:00.539 +05:30 [DBG] Execution plan of resource filters (in the following order): ["None"]
+2024-04-23 23:36:00.540 +05:30 [DBG] Execution plan of action filters (in the following order): ["Microsoft.AspNetCore.Mvc.ModelBinding.UnsupportedContentTypeFilter (Order: -3000)","Microsoft.AspNetCore.Mvc.Infrastructure.ModelStateInvalidFilter (Order: -2000)"]
+2024-04-23 23:36:00.543 +05:30 [DBG] Execution plan of exception filters (in the following order): ["None"]
+2024-04-23 23:36:00.545 +05:30 [DBG] Execution plan of result filters (in the following order): ["Microsoft.AspNetCore.Mvc.Infrastructure.ClientErrorResultFilter (Order: -2000)"]
+2024-04-23 23:36:00.548 +05:30 [DBG] Executing controller factory for controller Backend.Controllers.BookFreeSessionController (Backend)
+2024-04-23 23:36:01.502 +05:30 [DBG] Executed controller factory for controller Backend.Controllers.BookFreeSessionController (Backend)
+2024-04-23 23:36:01.517 +05:30 [DBG] Attempting to bind parameter 'request' of type 'Backend.Models.AnonymousUserRequest' ...
+2024-04-23 23:36:01.519 +05:30 [DBG] Attempting to bind parameter 'request' of type 'Backend.Models.AnonymousUserRequest' using the name '' in request data ...
+2024-04-23 23:36:01.521 +05:30 [DBG] Selected input formatter 'Microsoft.AspNetCore.Mvc.Formatters.SystemTextJsonInputFormatter' for content type 'application/json'.
+2024-04-23 23:36:01.535 +05:30 [DBG] JSON input formatter threw an exception: The input does not contain any JSON tokens. Expected the input to start with a valid JSON token, when isFinalBlock is true. Path: $ | LineNumber: 0 | BytePositionInLine: 0.
+2024-04-23 23:36:01.536 +05:30 [DBG] Done attempting to bind parameter 'request' of type 'Backend.Models.AnonymousUserRequest'.
+2024-04-23 23:36:01.537 +05:30 [DBG] Done attempting to bind parameter 'request' of type 'Backend.Models.AnonymousUserRequest'.
+2024-04-23 23:36:01.538 +05:30 [DBG] Attempting to validate the bound parameter 'request' of type 'Backend.Models.AnonymousUserRequest' ...
+2024-04-23 23:36:01.546 +05:30 [DBG] Done attempting to validate the bound parameter 'request' of type 'Backend.Models.AnonymousUserRequest'.
+2024-04-23 23:36:01.549 +05:30 [DBG] The request has model state errors, returning an error response.
+2024-04-23 23:36:01.551 +05:30 [DBG] Request was short circuited at action filter 'Microsoft.AspNetCore.Mvc.Infrastructure.ModelStateInvalidFilter'.
+2024-04-23 23:36:01.554 +05:30 [DBG] List of registered output formatters, in the following order: ["Microsoft.AspNetCore.Mvc.Formatters.HttpNoContentOutputFormatter","Microsoft.AspNetCore.Mvc.Formatters.StringOutputFormatter","Microsoft.AspNetCore.Mvc.Formatters.StreamOutputFormatter","Microsoft.AspNetCore.Mvc.Formatters.SystemTextJsonOutputFormatter"]
+2024-04-23 23:36:01.556 +05:30 [DBG] No information found on request to perform content negotiation.
+2024-04-23 23:36:01.557 +05:30 [DBG] Attempting to select the first output formatter in the output formatters list which supports a content type from the explicitly specified content types '["application/problem+json","application/problem+xml","application/problem+json","application/problem+xml"]'.
+2024-04-23 23:36:01.560 +05:30 [DBG] Selected output formatter 'Microsoft.AspNetCore.Mvc.Formatters.SystemTextJsonOutputFormatter' and content type 'application/problem+json' to write the response.
+2024-04-23 23:36:01.563 +05:30 [INF] Executing BadRequestObjectResult, writing value of type 'Microsoft.AspNetCore.Mvc.ValidationProblemDetails'.
+2024-04-23 23:36:01.586 +05:30 [INF] Executed action Backend.Controllers.BookFreeSessionController.BookSession (Backend) in 1036.5897ms
+2024-04-23 23:36:01.587 +05:30 [INF] Executed endpoint 'Backend.Controllers.BookFreeSessionController.BookSession (Backend)'
+2024-04-23 23:36:01.589 +05:30 [INF] HTTP POST /api/BookFreeSession responded 400 in 3518.3271 ms
+2024-04-23 23:36:01.590 +05:30 [INF] Request finished HTTP/2 POST https://localhost:7169/api/BookFreeSession - 400 null application/problem+json; charset=utf-8 3528.4736ms
+2024-04-23 23:36:07.264 +05:30 [DBG] Connection id "0HN33O001GLF4" received FIN.
+2024-04-23 23:36:07.267 +05:30 [DBG] Connection id "0HN33O001GLF4" is closed. The last processed stream ID was 1.
+2024-04-23 23:36:07.267 +05:30 [DBG] The connection queue processing loop for 0HN33O001GLF4 completed.
+2024-04-23 23:36:07.269 +05:30 [DBG] Connection id "0HN33O001GLF4" sending FIN because: "The Socket transport's send loop completed gracefully."
+2024-04-23 23:36:07.279 +05:30 [DBG] Connection id "0HN33O001GLF4" stopped.
+2024-04-23 23:36:46.496 +05:30 [DBG] Registered model binder providers, in the following order: ["Microsoft.AspNetCore.Mvc.ModelBinding.Binders.BinderTypeModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.ServicesModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.BodyModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.HeaderModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.FloatingPointTypeModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.EnumTypeModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.DateTimeModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.SimpleTypeModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.TryParseModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.CancellationTokenModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.ByteArrayModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.FormFileModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.FormCollectionModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.KeyValuePairModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.DictionaryModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.ArrayModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.CollectionModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.ComplexObjectModelBinderProvider"]
+2024-04-23 23:36:46.595 +05:30 [DBG] Hosting starting
+2024-04-23 23:36:46.772 +05:30 [INF] Now listening on: https://localhost:7169
+2024-04-23 23:36:46.773 +05:30 [INF] Now listening on: http://localhost:5064
+2024-04-23 23:36:46.775 +05:30 [DBG] Loaded hosting startup assembly Backend
+2024-04-23 23:36:46.776 +05:30 [DBG] Loaded hosting startup assembly Microsoft.AspNetCore.Watch.BrowserRefresh
+2024-04-23 23:36:46.777 +05:30 [DBG] Loaded hosting startup assembly Microsoft.WebTools.BrowserLink.Net
+2024-04-23 23:36:46.778 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2024-04-23 23:36:46.779 +05:30 [INF] Hosting environment: Development
+2024-04-23 23:36:46.780 +05:30 [INF] Content root path: D:\TeachingSoftware\Backend
+2024-04-23 23:36:46.781 +05:30 [DBG] Hosting started
+2024-04-23 23:36:47.177 +05:30 [DBG] Connection id "0HN33O0I3094Q" accepted.
+2024-04-23 23:36:47.178 +05:30 [DBG] Connection id "0HN33O0I3094Q" received FIN.
+2024-04-23 23:36:47.179 +05:30 [DBG] Connection id "0HN33O0I3094Q" started.
+2024-04-23 23:36:47.195 +05:30 [DBG] Failed to authenticate HTTPS connection.
+System.IO.IOException: Received an unexpected EOF or 0 bytes from the transport stream.
+   at System.Net.Security.SslStream.ReceiveHandshakeFrameAsync[TIOAdapter](CancellationToken cancellationToken)
+   at System.Net.Security.SslStream.ForceAuthenticationAsync[TIOAdapter](Boolean receiveFirst, Byte[] reAuthenticationData, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Https.Internal.HttpsConnectionMiddleware.OnConnectionAsync(ConnectionContext context)
+2024-04-23 23:36:47.221 +05:30 [DBG] Connection id "0HN33O0I3094Q" stopped.
+2024-04-23 23:36:47.231 +05:30 [DBG] Connection id "0HN33O0I3094Q" sending FIN because: "The Socket transport's send loop completed gracefully."
+2024-04-23 23:36:47.422 +05:30 [DBG] Connection id "0HN33O0I3094R" accepted.
+2024-04-23 23:36:47.424 +05:30 [DBG] Connection id "0HN33O0I3094R" started.
+2024-04-23 23:36:47.494 +05:30 [DBG] Connection 0HN33O0I3094R established using the following protocol: "Tls13"
+2024-04-23 23:36:47.565 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7169/swagger/index.html - null null
+2024-04-23 23:36:47.605 +05:30 [DBG] Wildcard detected, all requests with hosts will be allowed.
+2024-04-23 23:36:47.704 +05:30 [DBG] Response markup is scheduled to include browser refresh script injection.
+2024-04-23 23:36:47.802 +05:30 [DBG] Response markup was updated to include browser refresh script injection.
+2024-04-23 23:36:47.806 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7169/swagger/index.html - 200 null text/html;charset=utf-8 242.2253ms
+2024-04-23 23:36:47.822 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7169/_vs/browserLink - null null
+2024-04-23 23:36:47.822 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7169/_framework/aspnetcore-browser-refresh.js - null null
+2024-04-23 23:36:47.849 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7169/_framework/aspnetcore-browser-refresh.js - 200 13750 application/javascript; charset=utf-8 30.8424ms
+2024-04-23 23:36:47.856 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7169/_vs/browserLink - 200 null text/javascript; charset=UTF-8 36.5642ms
+2024-04-23 23:36:48.036 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7169/swagger/v1/swagger.json - null null
+2024-04-23 23:36:48.163 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7169/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 127.6481ms
+2024-04-23 23:36:52.132 +05:30 [INF] Request starting HTTP/2 POST https://localhost:7169/api/BookFreeSession - application/json 116
+2024-04-23 23:36:52.178 +05:30 [DBG] POST requests are not supported
+2024-04-23 23:36:55.077 +05:30 [INF] Pipeline has started
+2024-04-23 23:36:55.081 +05:30 [DBG] Connection id "0HN33O0I3094R", Request id "0HN33O0I3094R:00000009": started reading request body.
+2024-04-23 23:36:55.082 +05:30 [DBG] Connection id "0HN33O0I3094R", Request id "0HN33O0I3094R:00000009": done reading request body.
+2024-04-23 23:36:55.105 +05:30 [DBG] 1 candidate(s) found for the request path '/api/BookFreeSession'
+2024-04-23 23:36:55.109 +05:30 [DBG] Endpoint 'Backend.Controllers.BookFreeSessionController.BookSession (Backend)' with route pattern 'api/BookFreeSession' is valid for the request path '/api/BookFreeSession'
+2024-04-23 23:36:55.111 +05:30 [DBG] Request matched endpoint 'Backend.Controllers.BookFreeSessionController.BookSession (Backend)'
+2024-04-23 23:36:55.114 +05:30 [INF] Executing endpoint 'Backend.Controllers.BookFreeSessionController.BookSession (Backend)'
+2024-04-23 23:36:55.143 +05:30 [INF] Route matched with {action = "BookSession", controller = "BookFreeSession"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult BookSession(Backend.Models.AnonymousUserRequest) on controller Backend.Controllers.BookFreeSessionController (Backend).
+2024-04-23 23:36:55.145 +05:30 [DBG] Execution plan of authorization filters (in the following order): ["None"]
+2024-04-23 23:36:55.146 +05:30 [DBG] Execution plan of resource filters (in the following order): ["None"]
+2024-04-23 23:36:55.148 +05:30 [DBG] Execution plan of action filters (in the following order): ["Microsoft.AspNetCore.Mvc.ModelBinding.UnsupportedContentTypeFilter (Order: -3000)","Microsoft.AspNetCore.Mvc.Infrastructure.ModelStateInvalidFilter (Order: -2000)"]
+2024-04-23 23:36:55.149 +05:30 [DBG] Execution plan of exception filters (in the following order): ["None"]
+2024-04-23 23:36:55.150 +05:30 [DBG] Execution plan of result filters (in the following order): ["Microsoft.AspNetCore.Mvc.Infrastructure.ClientErrorResultFilter (Order: -2000)"]
+2024-04-23 23:36:55.153 +05:30 [DBG] Executing controller factory for controller Backend.Controllers.BookFreeSessionController (Backend)
+2024-04-23 23:36:56.029 +05:30 [DBG] Executed controller factory for controller Backend.Controllers.BookFreeSessionController (Backend)
+2024-04-23 23:36:56.044 +05:30 [DBG] Attempting to bind parameter 'request' of type 'Backend.Models.AnonymousUserRequest' ...
+2024-04-23 23:36:56.047 +05:30 [DBG] Attempting to bind parameter 'request' of type 'Backend.Models.AnonymousUserRequest' using the name '' in request data ...
+2024-04-23 23:36:56.049 +05:30 [DBG] Selected input formatter 'Microsoft.AspNetCore.Mvc.Formatters.SystemTextJsonInputFormatter' for content type 'application/json'.
+2024-04-23 23:36:56.062 +05:30 [DBG] JSON input formatter threw an exception: The input does not contain any JSON tokens. Expected the input to start with a valid JSON token, when isFinalBlock is true. Path: $ | LineNumber: 0 | BytePositionInLine: 0.
+2024-04-23 23:36:56.063 +05:30 [DBG] Done attempting to bind parameter 'request' of type 'Backend.Models.AnonymousUserRequest'.
+2024-04-23 23:36:56.064 +05:30 [DBG] Done attempting to bind parameter 'request' of type 'Backend.Models.AnonymousUserRequest'.
+2024-04-23 23:36:56.065 +05:30 [DBG] Attempting to validate the bound parameter 'request' of type 'Backend.Models.AnonymousUserRequest' ...
+2024-04-23 23:36:56.073 +05:30 [DBG] Done attempting to validate the bound parameter 'request' of type 'Backend.Models.AnonymousUserRequest'.
+2024-04-23 23:36:56.076 +05:30 [DBG] The request has model state errors, returning an error response.
+2024-04-23 23:36:56.078 +05:30 [DBG] Request was short circuited at action filter 'Microsoft.AspNetCore.Mvc.Infrastructure.ModelStateInvalidFilter'.
+2024-04-23 23:36:56.081 +05:30 [DBG] List of registered output formatters, in the following order: ["Microsoft.AspNetCore.Mvc.Formatters.HttpNoContentOutputFormatter","Microsoft.AspNetCore.Mvc.Formatters.StringOutputFormatter","Microsoft.AspNetCore.Mvc.Formatters.StreamOutputFormatter","Microsoft.AspNetCore.Mvc.Formatters.SystemTextJsonOutputFormatter"]
+2024-04-23 23:36:56.083 +05:30 [DBG] No information found on request to perform content negotiation.
+2024-04-23 23:36:56.084 +05:30 [DBG] Attempting to select the first output formatter in the output formatters list which supports a content type from the explicitly specified content types '["application/problem+json","application/problem+xml","application/problem+json","application/problem+xml"]'.
+2024-04-23 23:36:56.087 +05:30 [DBG] Selected output formatter 'Microsoft.AspNetCore.Mvc.Formatters.SystemTextJsonOutputFormatter' and content type 'application/problem+json' to write the response.
+2024-04-23 23:36:56.091 +05:30 [INF] Executing BadRequestObjectResult, writing value of type 'Microsoft.AspNetCore.Mvc.ValidationProblemDetails'.
+2024-04-23 23:36:56.111 +05:30 [INF] Executed action Backend.Controllers.BookFreeSessionController.BookSession (Backend) in 956.8758ms
+2024-04-23 23:36:56.112 +05:30 [INF] Executed endpoint 'Backend.Controllers.BookFreeSessionController.BookSession (Backend)'
+2024-04-23 23:36:56.114 +05:30 [INF] HTTP POST /api/BookFreeSession responded 400 in 3915.9904 ms
+2024-04-23 23:36:56.115 +05:30 [INF] Request finished HTTP/2 POST https://localhost:7169/api/BookFreeSession - 400 null application/problem+json; charset=utf-8 3983.5158ms
+2024-04-23 23:36:57.343 +05:30 [DBG] Connection id "0HN33O0I3094R" received FIN.
+2024-04-23 23:36:57.349 +05:30 [DBG] The connection queue processing loop for 0HN33O0I3094R completed.
+2024-04-23 23:36:57.353 +05:30 [DBG] Connection id "0HN33O0I3094R" is closed. The last processed stream ID was 9.
+2024-04-23 23:36:57.355 +05:30 [DBG] Connection id "0HN33O0I3094R" sending FIN because: "The Socket transport's send loop completed gracefully."
+2024-04-23 23:36:57.358 +05:30 [DBG] Connection id "0HN33O0I3094R" stopped.

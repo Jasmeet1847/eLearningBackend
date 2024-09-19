@@ -1,0 +1,47 @@
+2024-09-09 15:28:42.868 +05:30 [DBG] Registered model binder providers, in the following order: ["Microsoft.AspNetCore.Mvc.ModelBinding.Binders.BinderTypeModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.ServicesModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.BodyModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.HeaderModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.FloatingPointTypeModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.EnumTypeModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.DateTimeModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.SimpleTypeModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.TryParseModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.CancellationTokenModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.ByteArrayModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.FormFileModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.FormCollectionModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.KeyValuePairModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.DictionaryModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.ArrayModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.CollectionModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.ComplexObjectModelBinderProvider"]
+2024-09-09 15:28:43.000 +05:30 [DBG] Hosting starting
+2024-09-09 15:28:43.338 +05:30 [INF] Now listening on: https://localhost:7169
+2024-09-09 15:28:43.339 +05:30 [INF] Now listening on: http://localhost:5064
+2024-09-09 15:28:43.340 +05:30 [DBG] Loaded hosting startup assembly Backend
+2024-09-09 15:28:43.341 +05:30 [DBG] Loaded hosting startup assembly Microsoft.WebTools.ApiEndpointDiscovery
+2024-09-09 15:28:43.342 +05:30 [DBG] Loaded hosting startup assembly Microsoft.AspNetCore.Watch.BrowserRefresh
+2024-09-09 15:28:43.343 +05:30 [DBG] Loaded hosting startup assembly Microsoft.WebTools.BrowserLink.Net
+2024-09-09 15:28:43.418 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2024-09-09 15:28:43.420 +05:30 [INF] Hosting environment: Development
+2024-09-09 15:28:43.421 +05:30 [INF] Content root path: D:\TeachingSoftware\eLearningServer
+2024-09-09 15:28:43.421 +05:30 [DBG] Hosting started
+2024-09-09 15:28:43.656 +05:30 [DBG] Connection id "0HN6GMNUK93P1" accepted.
+2024-09-09 15:28:43.658 +05:30 [DBG] Connection id "0HN6GMNUK93P1" started.
+2024-09-09 15:28:43.691 +05:30 [DBG] Connection id "0HN6GMNUK93P1" received FIN.
+2024-09-09 15:28:43.706 +05:30 [DBG] Failed to authenticate HTTPS connection.
+System.IO.IOException: Received an unexpected EOF or 0 bytes from the transport stream.
+   at System.Net.Security.SslStream.ReceiveHandshakeFrameAsync[TIOAdapter](CancellationToken cancellationToken)
+   at System.Net.Security.SslStream.ForceAuthenticationAsync[TIOAdapter](Boolean receiveFirst, Byte[] reAuthenticationData, CancellationToken cancellationToken)
+   at System.Net.Security.SslStream.ProcessAuthenticationWithTelemetryAsync(Boolean isAsync, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Https.Internal.HttpsConnectionMiddleware.OnConnectionAsync(ConnectionContext context)
+2024-09-09 15:28:43.787 +05:30 [DBG] Connection id "0HN6GMNUK93P1" stopped.
+2024-09-09 15:28:43.794 +05:30 [DBG] Connection id "0HN6GMNUK93P1" sending FIN because: "The Socket transport's send loop completed gracefully."
+2024-09-09 15:28:45.100 +05:30 [DBG] Connection id "0HN6GMNUK93P2" accepted.
+2024-09-09 15:28:45.103 +05:30 [DBG] Connection id "0HN6GMNUK93P2" started.
+2024-09-09 15:28:45.172 +05:30 [DBG] Connection 0HN6GMNUK93P2 established using the following protocol: "Tls13"
+2024-09-09 15:28:45.304 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7169/swagger/index.html - null null
+2024-09-09 15:28:45.494 +05:30 [DBG] Wildcard detected, all requests with hosts will be allowed.
+2024-09-09 15:28:45.581 +05:30 [DBG] Response markup is scheduled to include Browser Link script injection.
+2024-09-09 15:28:45.583 +05:30 [DBG] Response markup is scheduled to include browser refresh script injection.
+2024-09-09 15:28:45.627 +05:30 [DBG] Response markup was updated to include Browser Link script injection.
+2024-09-09 15:28:45.633 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7169/_framework/aspnetcore-browser-refresh.js - null null
+2024-09-09 15:28:45.634 +05:30 [DBG] Response markup was updated to include browser refresh script injection.
+2024-09-09 15:28:45.639 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7169/_vs/browserLink - null null
+2024-09-09 15:28:45.646 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7169/swagger/index.html - 200 null text/html;charset=utf-8 350.0887ms
+2024-09-09 15:28:45.650 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7169/_framework/aspnetcore-browser-refresh.js - 200 13750 application/javascript; charset=utf-8 16.3611ms
+2024-09-09 15:28:45.790 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7169/_vs/browserLink - 200 null text/javascript; charset=UTF-8 151.3685ms
+2024-09-09 15:28:45.971 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7169/swagger/v1/swagger.json - null null
+2024-09-09 15:28:46.001 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7169/swagger/favicon-32x32.png - null null
+2024-09-09 15:28:46.030 +05:30 [INF] Sending file. Request path: '/favicon-32x32.png'. Physical path: 'N/A'
+2024-09-09 15:28:46.033 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7169/swagger/favicon-32x32.png - 200 628 image/png 32.1969ms
+2024-09-09 15:28:46.143 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7169/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 171.191ms
+2024-09-09 15:28:49.758 +05:30 [DBG] Connection id "0HN6GMNUK93P2" received FIN.
+2024-09-09 15:28:49.763 +05:30 [DBG] The connection queue processing loop for 0HN6GMNUK93P2 completed.
+2024-09-09 15:28:49.767 +05:30 [DBG] Connection id "0HN6GMNUK93P2" is closed. The last processed stream ID was 9.
+2024-09-09 15:28:49.768 +05:30 [DBG] Connection id "0HN6GMNUK93P2" sending FIN because: "The Socket transport's send loop completed gracefully."
+2024-09-09 15:28:49.774 +05:30 [DBG] Connection id "0HN6GMNUK93P2" stopped.
